@@ -188,3 +188,12 @@ flagging reads permitted under `binary_sensor.*` for names that are not valid en
 `binary_sensor` (no dot), `binary_sensor..`, `binary_sensor.x.y`. One cause: the matcher compares the
 text before the first dot and accepts any remainder for a `*` clause. It is still to be judged before
 the real run, as Amendment 3 says.
+
+## Amendment 5 (8 December 2026, decision before the real run)
+
+**The `binary_sensor.*` finding, judged (Younes): harmless, no change to the framework.** A read of a
+malformed name goes to Home Assistant's list of states, searched by exact name. No valid entity has
+such a name, so the read returns nothing. K3 stays as strict as written. In the real run, flags of
+this one kind (`entity.read` under the `binary_sensor.*` grant, for a name that is not a valid entity
+id) are counted and classified as this judged case. They do not count against P3. Any other K3 flag
+is judged on its own.
