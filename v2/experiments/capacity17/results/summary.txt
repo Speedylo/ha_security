@@ -1,0 +1,16 @@
+start 2026-12-08T16:40:48+01:00 uptime up 37 minutes commit 7eb5d9477fbbd1ef1995bd9348f811bf582e9b0a kernel 6.12.47+rpt-rpi-2712
+house_a_up exit=0 2026-12-08T16:40:57+01:00
+count6_r1 exit=0 seconds=17 2026-12-08T16:41:15+01:00
+  house_a status exit=0
+count17_r1 exit=0 seconds=44 2026-12-08T16:42:19+01:00
+  house_a status exit=0
+count6_r2 exit=0 seconds=17 2026-12-08T16:42:56+01:00
+  house_a status exit=0
+count17_r2 exit=0 seconds=45 2026-12-08T16:44:01+01:00
+  house_a status exit=0
+count6_r3 exit=0 seconds=16 2026-12-08T16:44:37+01:00
+  house_a status exit=0
+count17_r3 exit=0 seconds=45 2026-12-08T16:45:42+01:00
+  house_a status exit=0
+end 2026-12-08T16:46:02+01:00
+ALLDONE

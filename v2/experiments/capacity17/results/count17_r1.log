@@ -1,0 +1,27 @@
+scale — 17 sandboxes, unstripped
+
+  sandbox 1: RSS  174.8 MB   PSS  157.2 MB   machine + 144.4 MB
+  sandbox 2: RSS  174.8 MB   PSS  145.8 MB   machine + 262.4 MB
+  sandbox 3: RSS  174.8 MB   PSS  141.1 MB   machine + 406.2 MB
+  sandbox 4: RSS  174.8 MB   PSS  138.5 MB   machine + 542.1 MB
+  sandbox 5: RSS  174.8 MB   PSS  136.9 MB   machine + 663.9 MB
+  sandbox 6: RSS  174.8 MB   PSS  135.8 MB   machine + 800.9 MB
+  sandbox 7: RSS  174.8 MB   PSS  134.9 MB   machine + 930.1 MB
+  sandbox 8: RSS  174.8 MB   PSS  134.3 MB   machine +1053.3 MB
+  sandbox 9: RSS  174.8 MB   PSS  133.8 MB   machine +1208.9 MB
+  sandbox 10: RSS  174.9 MB   PSS  133.4 MB   machine +1345.5 MB
+  sandbox 11: RSS  174.8 MB   PSS  133.0 MB   machine +1470.0 MB
+  sandbox 12: RSS  174.8 MB   PSS  132.7 MB   machine +1585.0 MB
+  sandbox 13: RSS  174.9 MB   PSS  132.5 MB   machine +1718.9 MB
+  sandbox 14: RSS  174.8 MB   PSS  132.3 MB   machine +1842.8 MB
+  sandbox 15: RSS  174.8 MB   PSS  132.1 MB   machine +2015.0 MB
+  sandbox 16: RSS  174.8 MB   PSS  131.9 MB   machine +2135.0 MB
+  sandbox 17: RSS  174.7 MB   PSS  131.7 MB   machine +2253.0 MB
+
+  sum of RSS              2970.1 MB
+  sum of PSS              2239.7 MB
+  PSS per sandbox          131.7 MB   <- the §6.3.2 figure's successor
+
+  4050 MB machine; in 60% of it (2430 MB), about 18 sandboxes fit
+
+wrote /home/younes/r2exp/cap17-20261208/v2/experiments/capacity17/results/count17_r1.json

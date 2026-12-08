@@ -1,0 +1,24 @@
+{
+  "argv": [
+    "scale.py",
+    "--count",
+    "17",
+    "--python",
+    "/home/younes/r2exp/ha314/bin/python",
+    "--profile",
+    "unstripped",
+    "--platform-deps",
+    "/home/younes/r2exp/t2/platform-deps-aug",
+    "--json",
+    "/home/younes/r2exp/cap17-20261208/v2/experiments/capacity17/results/count17_r1.json"
+  ],
+  "cwd": "/home/younes/r2exp/cap17-20261208/v2/experiments/unstrip",
+  "executable": "/usr/bin/python3",
+  "python": "3.13.5",
+  "host": "raspberrypi",
+  "machine": "aarch64",
+  "time": "2026-12-08T16:42:19+0100",
+  "commit": "7eb5d9477fbbd1ef1995bd9348f811bf582e9b0a",
+  "uncommitted_changes": false,
+  "resolve_before": "2026-10-06T00:00:00Z"
+}

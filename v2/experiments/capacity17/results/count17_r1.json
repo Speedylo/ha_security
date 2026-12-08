@@ -1,0 +1,40 @@
+{
+  "profile": "unstripped",
+  "setup_components": [
+    "http",
+    "websocket_api",
+    "frontend",
+    "lovelace",
+    "panel_custom",
+    "repairs",
+    "media_source",
+    "notify",
+    "mqtt",
+    "stream"
+  ],
+  "count": 17,
+  "per_sandbox_pss_mb": [
+    131.7,
+    131.7,
+    131.7,
+    131.7,
+    131.8,
+    131.7,
+    131.8,
+    131.8,
+    131.8,
+    131.8,
+    131.7,
+    131.8,
+    131.8,
+    131.8,
+    131.8,
+    131.8,
+    131.7
+  ],
+  "sum_rss_mb": 2970.1,
+  "sum_pss_mb": 2239.7,
+  "pss_per_sandbox_mb": 131.7,
+  "capacity": 18,
+  "mem_total_mb": 4050
+}
