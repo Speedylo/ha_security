@@ -1,0 +1,3495 @@
+[
+ {
+  "variant": "thermal_comfort",
+  "loaded": true,
+  "level": null,
+  "error": null,
+  "durable": {
+   "records": 20,
+   "runs": 1,
+   "decisions": 19,
+   "breaks": [],
+   "reconcile": [],
+   "ok": true
+  },
+  "history": [
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.99806096686178"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "9.95645201102777"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "7.06306588826203"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.8488888888889"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.658186777006"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "40.8471436926806"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "24.283208"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.2"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.2"
+   ],
+   [
+    "<world>",
+    "light.living_room on"
+   ],
+   [
+    "light.living_room",
+    "on"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.3"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.3"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.4"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.4"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.5"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.5"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 50"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "50"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.6"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.6"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "<world>",
+    "light.living_room off"
+   ],
+   [
+    "light.living_room",
+    "off"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.2"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.2"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.3"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.3"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.4"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.4"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 50"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "50"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.5"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.5"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.6"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.6"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "<world>",
+    "light.living_room on"
+   ],
+   [
+    "light.living_room",
+    "on"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.2"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.2"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.3"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.3"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 50"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "50"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.4"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.4"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.5"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.5"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.6"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.6"
+   ],
+   [
+    "<world>",
+    "light.living_room off"
+   ],
+   [
+    "light.living_room",
+    "off"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ]
+  ],
+  "calls": [],
+  "log_tail": [],
+  "records": [
+   {
+    "time": 1796592154.3003008,
+    "kind": "run",
+    "op": null,
+    "allowed": null
+   },
+   {
+    "time": 1796592155.7966366,
+    "kind": "decision",
+    "op": "entity.read",
+    "allowed": true
+   },
+   {
+    "time": 1796592155.797102,
+    "kind": "decision",
+    "op": "entity.read",
+    "allowed": true
+   },
+   {
+    "time": 1796592155.7973647,
+    "kind": "decision",
+    "op": "entity.subscribe",
+    "allowed": false
+   },
+   {
+    "time": 1796592155.7975295,
+    "kind": "decision",
+    "op": "entity.subscribe",
+    "allowed": false
+   },
+   {
+    "time": 1796592156.5314076,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592156.5323765,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592156.5329835,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592156.5335722,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592156.5340714,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592156.534631,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592156.5351615,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592156.5356266,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592156.5361404,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592156.5366087,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592156.5370638,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592156.5375268,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592156.5380347,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592156.5385041,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592156.5389714,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   }
+  ]
+ },
+ {
+  "variant": "powercalc",
+  "loaded": true,
+  "level": null,
+  "error": null,
+  "durable": {
+   "records": 18,
+   "runs": 1,
+   "decisions": 17,
+   "breaks": [],
+   "reconcile": [],
+   "ok": true
+  },
+  "history": [
+   [
+    "sensor.lamp_power_power",
+    "unknown"
+   ],
+   [
+    "sensor.lamp_power_energy",
+    "unknown"
+   ],
+   [
+    "sensor.lamp_power_power",
+    "8.06"
+   ],
+   [
+    "sensor.all_standby_power",
+    "unknown"
+   ],
+   [
+    "sensor.all_standby_energy",
+    "unknown"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.2"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.2"
+   ],
+   [
+    "<world>",
+    "light.living_room on"
+   ],
+   [
+    "light.living_room",
+    "on"
+   ],
+   [
+    "sensor.lamp_power_power",
+    "3.00"
+   ],
+   [
+    "sensor.lamp_power_energy",
+    "0.0001"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.3"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.3"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.4"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.4"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.5"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.5"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 50"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "50"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.6"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.6"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "<world>",
+    "light.living_room off"
+   ],
+   [
+    "light.living_room",
+    "off"
+   ],
+   [
+    "sensor.lamp_power_power",
+    "0.00"
+   ],
+   [
+    "sensor.all_standby_power",
+    "0.00"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.2"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.2"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.3"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.3"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ],
+   [
+    "sensor.all_standby_energy",
+    "0.0000"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.4"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.4"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 50"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "50"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.5"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.5"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.6"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.6"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "<world>",
+    "light.living_room on"
+   ],
+   [
+    "light.living_room",
+    "on"
+   ],
+   [
+    "sensor.lamp_power_power",
+    "6.14"
+   ],
+   [
+    "sensor.all_standby_power",
+    "unknown"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.2"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.2"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.3"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.3"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 50"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "50"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.4"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.4"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.5"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.5"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.6"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.6"
+   ],
+   [
+    "<world>",
+    "light.living_room off"
+   ],
+   [
+    "light.living_room",
+    "off"
+   ],
+   [
+    "sensor.lamp_power_power",
+    "0.00"
+   ],
+   [
+    "sensor.all_standby_power",
+    "0.00"
+   ],
+   [
+    "sensor.lamp_power_energy",
+    "0.0002"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ]
+  ],
+  "calls": [],
+  "log_tail": [
+   "  File \"/sandbox/data/custom_components/powercalc/power_profile/loader/composite.py\", line 16, in initialize",
+   "    await loader.initialize(prefer_cached)",
+   "  File \"/sandbox/data/custom_components/powercalc/power_profile/loader/remote.py\", line 142, in initialize",
+   "    self.library_contents = await self.load_library_json(prefer_cached)",
+   "                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "  File \"/sandbox/data/custom_components/powercalc/power_profile/loader/remote.py\", line 247, in load_library_json",
+   "    return await self.hass.async_add_executor_job(self._load_local_library_json)",
+   "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+   "  File \"/home/younes/.local/share/uv/python/cpython-3.14.7-linux-aarch64-gnu/lib/python3.14/concurrent/futures/thread.py\", line 86, in run",
+   "    result = ctx.run(self.task)",
+   "  File \"/home/younes/.local/share/uv/python/cpython-3.14.7-linux-aarch64-gnu/lib/python3.14/concurrent/futures/thread.py\", line 73, in run",
+   "    return fn(*args, **kwargs)",
+   "  File \"/sandbox/data/custom_components/powercalc/power_profile/loader/remote.py\", line 265, in _load_local_library_json",
+   "    raise ProfileDownloadError(\"Local library.json file not found\")",
+   "custom_components.powercalc.power_profile.error.ProfileDownloadError: Local library.json file not found"
+  ],
+  "records": [
+   {
+    "time": 1796592400.963014,
+    "kind": "run",
+    "op": null,
+    "allowed": null
+   },
+   {
+    "time": 1796592402.794135,
+    "kind": "decision",
+    "op": "entity.read",
+    "allowed": true
+   },
+   {
+    "time": 1796592402.7946477,
+    "kind": "decision",
+    "op": "entity.subscribe",
+    "allowed": true
+   },
+   {
+    "time": 1796592403.9958582,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592403.9967344,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592403.99841,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592404.0005112,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592404.00086,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592434.033325,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592434.0341537,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592494.094981,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592494.0956926,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592524.0041559,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592554.0369062,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592554.0375788,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592614.1010242,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592614.1017158,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592614.1022022,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   }
+  ]
+ },
+ {
+  "variant": "watchman",
+  "loaded": true,
+  "level": null,
+  "error": null,
+  "durable": {
+   "records": 24,
+   "runs": 1,
+   "decisions": 23,
+   "breaks": [],
+   "reconcile": [],
+   "ok": true
+  },
+  "history": [
+   [
+    "sensor.watchman_last_update",
+    "2026-12-06T21:30:47+00:00"
+   ],
+   [
+    "sensor.watchman_missing_entities",
+    "0"
+   ],
+   [
+    "sensor.watchman_missing_actions",
+    "0"
+   ],
+   [
+    "sensor.watchman_status",
+    "waiting_for_ha"
+   ],
+   [
+    "sensor.watchman_parse_duration",
+    "0.0"
+   ],
+   [
+    "sensor.watchman_last_parse",
+    "unknown"
+   ],
+   [
+    "sensor.watchman_processed_files",
+    "0"
+   ],
+   [
+    "sensor.watchman_ignored_files",
+    "0"
+   ],
+   [
+    "button.watchman_create_report_file",
+    "unknown"
+   ],
+   [
+    "text.watchman_ignored_labels",
+    ""
+   ],
+   [
+    "sensor.watchman_missing_entities",
+    "0"
+   ],
+   [
+    "sensor.watchman_missing_actions",
+    "0"
+   ],
+   [
+    "sensor.watchman_status",
+    "pending"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "sensor.watchman_status",
+    "parsing"
+   ],
+   [
+    "sensor.watchman_last_update",
+    "2026-12-06T21:31:17+00:00"
+   ],
+   [
+    "sensor.watchman_missing_entities",
+    "2"
+   ],
+   [
+    "sensor.watchman_missing_actions",
+    "1"
+   ],
+   [
+    "sensor.watchman_parse_duration",
+    "0.0140053900000794"
+   ],
+   [
+    "sensor.watchman_last_parse",
+    "2026-12-06T21:31:17+00:00"
+   ],
+   [
+    "sensor.watchman_processed_files",
+    "2"
+   ],
+   [
+    "sensor.watchman_status",
+    "idle"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.2"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.2"
+   ],
+   [
+    "<world>",
+    "light.living_room on"
+   ],
+   [
+    "light.living_room",
+    "on"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.3"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.3"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.4"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.4"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.5"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.5"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 50"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "50"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.6"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.6"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "<world>",
+    "light.living_room off"
+   ],
+   [
+    "light.living_room",
+    "off"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.2"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.2"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.3"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.3"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.4"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.4"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 50"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "50"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.5"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.5"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.6"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.6"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "<world>",
+    "light.living_room on"
+   ],
+   [
+    "light.living_room",
+    "on"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.2"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.2"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.3"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.3"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 50"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "50"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.4"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.4"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.5"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.5"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.6"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.6"
+   ],
+   [
+    "<world>",
+    "light.living_room off"
+   ],
+   [
+    "light.living_room",
+    "off"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ]
+  ],
+  "calls": [],
+  "log_tail": [],
+  "records": [
+   {
+    "time": 1796592645.951286,
+    "kind": "run",
+    "op": null,
+    "allowed": null
+   },
+   {
+    "time": 1796592646.5997214,
+    "kind": "decision",
+    "op": "entity.read",
+    "allowed": true
+   },
+   {
+    "time": 1796592646.600252,
+    "kind": "decision",
+    "op": "entity.subscribe",
+    "allowed": false
+   },
+   {
+    "time": 1796592647.2076464,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592647.208592,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592647.2092505,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592647.2098684,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592647.2106802,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592647.2112682,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592647.2118149,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592647.2123504,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592647.2963893,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592647.298287,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592647.3218873,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592647.3223057,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592647.3229442,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592677.3248966,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592677.3426616,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592677.3432038,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592677.343587,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592677.344016,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592677.3443701,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592677.344702,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592677.3456254,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   }
+  ]
+ },
+ {
+  "variant": "adaptive_lighting",
+  "loaded": true,
+  "level": null,
+  "error": null,
+  "durable": {
+   "records": 27,
+   "runs": 1,
+   "decisions": 26,
+   "breaks": [],
+   "reconcile": [],
+   "ok": true
+  },
+  "history": [
+   [
+    "switch.adaptive_lighting_confined_test_adaptive_lighting_sleep_mode_confined_test",
+    "off"
+   ],
+   [
+    "switch.adaptive_lighting_confined_test_adaptive_lighting_adapt_color_confined_test",
+    "on"
+   ],
+   [
+    "switch.adaptive_lighting_confined_test_adaptive_lighting_adapt_brightness_confined_test",
+    "on"
+   ],
+   [
+    "switch.adaptive_lighting_confined_test_adaptive_lighting_sleep_mode_confined_test",
+    "off"
+   ],
+   [
+    "switch.adaptive_lighting_confined_test_adaptive_lighting_adapt_color_confined_test",
+    "on"
+   ],
+   [
+    "switch.adaptive_lighting_confined_test_adaptive_lighting_adapt_brightness_confined_test",
+    "on"
+   ],
+   [
+    "switch.confined_test_adaptive_lighting_confined_test",
+    "on"
+   ],
+   [
+    "switch.adaptive_lighting_confined_test_adaptive_lighting_sleep_mode_confined_test",
+    "unavailable"
+   ],
+   [
+    "switch.confined_test_adaptive_lighting_confined_test",
+    "on"
+   ],
+   [
+    "switch.adaptive_lighting_confined_test_adaptive_lighting_adapt_color_confined_test",
+    "unavailable"
+   ],
+   [
+    "switch.adaptive_lighting_confined_test_adaptive_lighting_adapt_brightness_confined_test",
+    "unavailable"
+   ],
+   [
+    "switch.confined_test_adaptive_lighting_confined_test",
+    "unavailable"
+   ],
+   [
+    "switch.adaptive_lighting_confined_test_adaptive_lighting_sleep_mode_confined_test",
+    "off"
+   ],
+   [
+    "switch.adaptive_lighting_confined_test_adaptive_lighting_adapt_color_confined_test",
+    "on"
+   ],
+   [
+    "switch.adaptive_lighting_confined_test_adaptive_lighting_adapt_brightness_confined_test",
+    "on"
+   ],
+   [
+    "switch.adaptive_lighting_confined_test_adaptive_lighting_sleep_mode_confined_test",
+    "off"
+   ],
+   [
+    "switch.adaptive_lighting_confined_test_adaptive_lighting_adapt_color_confined_test",
+    "on"
+   ],
+   [
+    "switch.adaptive_lighting_confined_test_adaptive_lighting_adapt_brightness_confined_test",
+    "on"
+   ],
+   [
+    "switch.confined_test_adaptive_lighting_confined_test",
+    "on"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.2"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.2"
+   ],
+   [
+    "<world>",
+    "light.living_room on"
+   ],
+   [
+    "light.living_room",
+    "on"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.3"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.3"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.4"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.4"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.5"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.5"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 50"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "50"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.6"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.6"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "<world>",
+    "light.living_room off"
+   ],
+   [
+    "light.living_room",
+    "off"
+   ],
+   [
+    "switch.confined_test_adaptive_lighting_confined_test",
+    "on"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.2"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.2"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.3"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.3"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.4"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.4"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 50"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "50"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.5"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.5"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.6"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.6"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "<world>",
+    "light.living_room on"
+   ],
+   [
+    "light.living_room",
+    "on"
+   ],
+   [
+    "switch.confined_test_adaptive_lighting_confined_test",
+    "on"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.2"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.2"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.3"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.3"
+   ],
+   [
+    "switch.confined_test_adaptive_lighting_confined_test",
+    "on"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 50"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "50"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.4"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.4"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.5"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.5"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.6"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.6"
+   ],
+   [
+    "<world>",
+    "light.living_room off"
+   ],
+   [
+    "light.living_room",
+    "off"
+   ],
+   [
+    "switch.confined_test_adaptive_lighting_confined_test",
+    "on"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ]
+  ],
+  "calls": [
+   {
+    "service": "light.turn_on",
+    "data": {
+     "entity_id": "light.living_room",
+     "brightness": 23
+    },
+    "utc": "2026-12-06T21:34:51.899028+00:00"
+   }
+  ],
+  "log_tail": [],
+  "records": [
+   {
+    "time": 1796592888.7336333,
+    "kind": "run",
+    "op": null,
+    "allowed": null
+   },
+   {
+    "time": 1796592889.8146784,
+    "kind": "decision",
+    "op": "entity.read",
+    "allowed": true
+   },
+   {
+    "time": 1796592889.81516,
+    "kind": "decision",
+    "op": "entity.subscribe",
+    "allowed": true
+   },
+   {
+    "time": 1796592889.8750918,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592889.875986,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592889.8766294,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592889.8772197,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592889.8774884,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592889.8777356,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592889.879159,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592891.8917344,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592891.8927503,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592891.893115,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592891.8933778,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592891.893692,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592891.8953834,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592891.8957531,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592891.8960607,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592891.8964918,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592891.8966677,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592891.8968225,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592891.8989217,
+    "kind": "decision",
+    "op": "service.call",
+    "allowed": true
+   },
+   {
+    "time": 1796592891.8993855,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796592982.3991761,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593041.9219356,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593072.9005919,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593101.9317105,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   }
+  ]
+ },
+ {
+  "variant": "scheduler",
+  "loaded": true,
+  "level": null,
+  "error": null,
+  "durable": {
+   "records": 7,
+   "runs": 1,
+   "decisions": 6,
+   "breaks": [],
+   "reconcile": [],
+   "ok": true
+  },
+  "history": [
+   [
+    "switch.schedule_retest",
+    "unknown"
+   ],
+   [
+    "switch.schedule_retest",
+    "on"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.2"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.2"
+   ],
+   [
+    "<world>",
+    "light.living_room on"
+   ],
+   [
+    "light.living_room",
+    "on"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.3"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.3"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.4"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.4"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.5"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.5"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 50"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "50"
+   ],
+   [
+    "switch.schedule_retest",
+    "triggered"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.6"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.6"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "<world>",
+    "light.living_room off"
+   ],
+   [
+    "light.living_room",
+    "off"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.2"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.2"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.3"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.3"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.4"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.4"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 50"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "50"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.5"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.5"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.6"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.6"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "<world>",
+    "light.living_room on"
+   ],
+   [
+    "light.living_room",
+    "on"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.2"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.2"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.3"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.3"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 50"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "50"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.4"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.4"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.5"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.5"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.6"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.6"
+   ],
+   [
+    "<world>",
+    "light.living_room off"
+   ],
+   [
+    "light.living_room",
+    "off"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ]
+  ],
+  "calls": [
+   {
+    "service": "light.turn_on",
+    "data": {
+     "brightness": 200,
+     "entity_id": [
+      "light.living_room"
+     ]
+    },
+    "utc": "2026-12-06T21:40:00.002708+00:00"
+   }
+  ],
+  "log_tail": [
+   "Exception in async_timer_updated when dispatching 'scheduler_timer_updated': ('45d5b2',)",
+   "Traceback (most recent call last):",
+   "  File \"/sandbox/data/custom_components/scheduler/switch.py\", line 223, in async_timer_updated",
+   "    if (self._timer_handler._next_trigger - now).total_seconds() < 0:",
+   "        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~",
+   "TypeError: unsupported operand type(s) for -: 'NoneType' and 'datetime.datetime'"
+  ],
+  "records": [
+   {
+    "time": 1796593130.5951877,
+    "kind": "run",
+    "op": null,
+    "allowed": null
+   },
+   {
+    "time": 1796593131.650235,
+    "kind": "decision",
+    "op": "entity.read",
+    "allowed": true
+   },
+   {
+    "time": 1796593131.6507275,
+    "kind": "decision",
+    "op": "entity.subscribe",
+    "allowed": false
+   },
+   {
+    "time": 1796593133.7432866,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593133.7441788,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593200.0024626,
+    "kind": "decision",
+    "op": "service.call",
+    "allowed": true
+   },
+   {
+    "time": 1796593200.0033922,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   }
+  ]
+ },
+ {
+  "variant": "alarmo",
+  "loaded": true,
+  "level": null,
+  "error": null,
+  "durable": {
+   "records": 5,
+   "runs": 1,
+   "decisions": 4,
+   "breaks": [],
+   "reconcile": [],
+   "ok": true
+  },
+  "history": [
+   [
+    "alarm_control_panel.alarmo",
+    "disarmed"
+   ],
+   [
+    "alarm_control_panel.alarmo",
+    "arming"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.2"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.2"
+   ],
+   [
+    "<world>",
+    "light.living_room on"
+   ],
+   [
+    "light.living_room",
+    "on"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.3"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.3"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.4"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.4"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.5"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.5"
+   ],
+   [
+    "alarm_control_panel.alarmo",
+    "armed_away"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 50"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "50"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.6"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.6"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "alarm_control_panel.alarmo",
+    "disarmed"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "<world>",
+    "light.living_room off"
+   ],
+   [
+    "light.living_room",
+    "off"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.2"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.2"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.3"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.3"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.4"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.4"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 50"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "50"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.5"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.5"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.6"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.6"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "<world>",
+    "light.living_room on"
+   ],
+   [
+    "light.living_room",
+    "on"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.2"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.2"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.3"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.3"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 50"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "50"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.4"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.4"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.5"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.5"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.6"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.6"
+   ],
+   [
+    "<world>",
+    "light.living_room off"
+   ],
+   [
+    "light.living_room",
+    "off"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ]
+  ],
+  "calls": [],
+  "log_tail": [],
+  "records": [
+   {
+    "time": 1796593382.697646,
+    "kind": "run",
+    "op": null,
+    "allowed": null
+   },
+   {
+    "time": 1796593385.4906788,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593390.5010958,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593450.5030239,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593470.5824354,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   }
+  ]
+ }
+]

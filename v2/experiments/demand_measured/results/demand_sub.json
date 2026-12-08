@@ -1,0 +1,8652 @@
+[
+ {
+  "variant": "thermal_comfort",
+  "loaded": true,
+  "level": null,
+  "error": null,
+  "durable": {
+   "records": 710,
+   "runs": 1,
+   "decisions": 709,
+   "breaks": [],
+   "reconcile": [],
+   "ok": true
+  },
+  "history": [
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.99806096686178"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "9.95645201102777"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "7.06306588826203"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.8488888888889"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.658186777006"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "40.8471436926806"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "24.283208"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.79166986647676"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "9.5903900625756"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "6.75792604711432"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.4088888888889"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.091455348996"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "39.9651477761865"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "23.71772"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.24219049982196"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "8.63306102067975"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "5.80059700521861"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.3305555555556"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "21.6725573376889"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "38.7745471481237"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "23.50355"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.29019959053434"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "8.72388678224104"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "5.87621675912544"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.4405555555556"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "21.8112583417508"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "38.9864449040313"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "23.641655"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.47442624810177"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "9.04932631243767"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "6.20165628932193"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.4666666666667"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "21.9517042416615"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "39.3856443209086"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "23.714134"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.2"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.2"
+   ],
+   [
+    "<world>",
+    "light.living_room on"
+   ],
+   [
+    "light.living_room",
+    "on"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.52374945563623"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "9.14038400130451"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "6.27749162568176"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.5766666666667"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.091502482554"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "39.6007102322794"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "23.853328"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.70904835684571"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "9.45987539668474"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "6.59698302106204"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.6027777777778"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.2328990980878"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "40.0026558894292"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "23.926896"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.3"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.3"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.75969748898868"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "9.55116097131528"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "6.67302989643912"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.7127777777778"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.373806156591"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "40.2209248080104"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "24.067179"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.94607403130758"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "9.86494243316987"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "6.98681135829378"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.7388888888889"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.5161592366095"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "40.6256365784338"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "24.141836"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.4"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.4"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.99806096686178"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "9.95645201102777"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "7.06306588826203"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.8488888888889"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.658186777006"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "40.8471436926806"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "24.283208"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "9.18552057033807"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "10.2647474936125"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "very_comfortable"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "7.37136137084678"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.875"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.801502090911"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "41.2546416262225"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "24.358954"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.5"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.5"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "9.23885725942094"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "10.3564773417974"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "very_comfortable"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "7.44781982062113"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.985"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.9446618615256"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "41.479422465172"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "24.501415"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 50"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "50"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "9.42740536675606"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "10.6594976756539"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "very_comfortable"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "7.7508401544776"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "21.0111111111111"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "23.088945200314"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "41.8897267906236"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "24.57825"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.6"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.6"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "9.48210383109902"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "10.7514442022612"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "very_comfortable"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "7.82749893027267"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "21.1211111111111"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "23.2332490340541"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "42.1178172278242"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "24.7218"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.53389344798912"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "9.17795317239162"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "6.25400790040305"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.9905555555555"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.5079871310467"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "40.0553551276357"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "24.33218"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.24219049982196"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "8.63306102067975"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "5.80059700521861"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.3305555555556"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "21.6725573376889"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "38.7745471481237"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "23.50355"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.42535028870689"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "8.95826454403884"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "6.12580052857766"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.3566666666667"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "21.8121244774796"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "39.1712169257134"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "23.57494"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "<world>",
+    "light.living_room off"
+   ],
+   [
+    "light.living_room",
+    "off"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.47442624810177"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "9.04932631243767"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "6.20165628932193"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.4666666666667"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "21.9517042416615"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "39.3856443209086"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "23.714134"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.6586529056692"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "9.36858581133681"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "6.52091578822115"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.4927777777778"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.0922165081122"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "39.7850432804761"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "23.786613"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.2"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.2"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.70904835684571"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "9.45987539668474"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "6.59698302106204"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.6027777777778"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.2328990980878"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "40.0026558894292"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "23.926896"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.89434725805519"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "9.77342891239593"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "6.91053653677324"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.6288888888889"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.3743622139339"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "40.4048037648384"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "24.000464"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.3"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.3"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.94607403130758"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "9.86494243316987"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "6.98681135829378"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.7388888888889"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.5161592366095"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "40.6256365784338"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "24.141836"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "9.13245057362649"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "10.1730137693341"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "very_comfortable"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "7.29488269445795"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.765"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.6585789449156"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "41.0305532788257"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "24.216493"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.4"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.4"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "9.18552057033807"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "10.2647474936125"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "very_comfortable"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "7.37136137084678"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.875"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.801502090911"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "41.2546416262225"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "24.358954"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 50"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "50"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "9.37298017381436"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "10.5675473388285"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "very_comfortable"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "7.67416121606277"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.9011111111111"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.9448841561286"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "41.6623472380945"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "24.4347"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.5"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.5"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "9.42740536675606"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "10.6594976756539"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "very_comfortable"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "7.7508401544776"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "21.0111111111111"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "23.088945200314"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "41.8897267906236"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "24.57825"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.48466483008046"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "9.08714823352759"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "6.17849071235128"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.8805555555556"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.3682081229934"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "39.8403065682915"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "24.194075"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.6"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.6"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.53389344798912"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "9.17795317239162"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "6.25400790040305"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.9905555555555"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.5079871310467"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "40.0553551276357"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "24.33218"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.7235355246111"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "9.50457386002886"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "6.58062858804033"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "21.0166666666667"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.6529011176056"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "40.4674222916027"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "24.410104"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "<world>",
+    "light.living_room on"
+   ],
+   [
+    "light.living_room",
+    "on"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.42535028870689"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "8.95826454403884"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "6.12580052857766"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.3566666666667"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "21.8121244774796"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "39.1712169257134"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "23.57494"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.60851007759182"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "9.27729222036956"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "6.44482820490839"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.3827777777778"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "21.9517573206312"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "39.5680837527791"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "23.64633"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.6586529056692"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "9.36858581133681"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "6.52091578822115"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.4927777777778"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.0922165081122"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "39.7850432804761"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "23.786613"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.84287956323663"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "9.68191145382397"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "6.83424143070829"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.5188888888889"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.2327946147174"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "40.1846419323854"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "23.859092"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.2"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.2"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.89434725805519"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "9.77342891239593"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "6.91053653677324"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.6288888888889"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.3743622139339"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "40.4048037648384"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "24.000464"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "9.07964615926468"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "10.0812761740992"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "very_comfortable"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "7.21838379847651"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.655"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.5158913008095"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "40.8071540111491"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "24.074032"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.3"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.3"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "9.13245057362649"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "10.1730137693341"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "very_comfortable"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "7.29488269445795"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.765"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.6585789449156"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "41.0305532788257"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "24.216493"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 50"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "50"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "9.3188271159454"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "10.475593196941"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "very_comfortable"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "7.597462122065"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.7911111111111"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.8010647500591"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "41.4356750648783"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "24.29115"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.4"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.4"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "9.37298017381436"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "10.5675473388285"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "very_comfortable"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "7.67416121606277"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.9011111111111"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.9448841561286"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "41.6623472380945"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "24.4347"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.43568215643292"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "8.99633912004063"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "6.10295299727488"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.7705555555555"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.2286467683596"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "39.6258943764296"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "24.05597"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.5"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.5"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.48466483008046"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "9.08714823352759"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "6.17849071235128"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.8805555555556"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.3682081229934"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "39.8403065682915"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "24.194075"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.67321293741558"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "9.41353253999228"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "6.50487501881594"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.9066666666667"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.5122185073951"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "40.2497706547307"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "24.27091"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.6"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.6"
+   ],
+   [
+    "<world>",
+    "light.living_room off"
+   ],
+   [
+    "light.living_room",
+    "off"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.7235355246111"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "9.50457386002886"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "6.58062858804033"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "21.0166666666667"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.6529011176056"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "40.4674222916027"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "24.410104"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.91317760123308"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "9.82499357997695"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "6.90104830798839"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "21.0427777777778"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.7978848666932"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "40.8797019191572"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "24.488028"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.60851007759182"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "9.27729222036956"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "6.44482820490839"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.3827777777778"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "21.9517573206312"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "39.5680837527791"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "23.64633"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.79166986647676"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "9.5903900625756"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "6.75792604711432"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.4088888888889"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.091455348996"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "39.9651477761865"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "23.71772"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "8.84287956323663"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "9.68191145382397"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "6.83424143070829"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.5188888888889"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.2327946147174"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "40.1846419323854"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "23.859092"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ],
+   [
+    "sensor.living_room_absolute_humidity",
+    "9.02710622080406"
+   ],
+   [
+    "sensor.living_room_dew_point",
+    "9.98953471304886"
+   ],
+   [
+    "sensor.living_room_dew_point_perception",
+    "dry"
+   ],
+   [
+    "sensor.living_room_frost_point",
+    "7.14186468993319"
+   ],
+   [
+    "sensor.living_room_frost_risk",
+    "no_risk"
+   ],
+   [
+    "sensor.living_room_heat_index",
+    "20.545"
+   ],
+   [
+    "sensor.living_room_humidex",
+    "22.3734380402699"
+   ],
+   [
+    "sensor.living_room_humidex_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_moist_air_enthalpy",
+    "40.5844404264379"
+   ],
+   [
+    "sensor.living_room_relative_strain_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_scharlau_perception",
+    "comfortable"
+   ],
+   [
+    "sensor.living_room_winter_scharlau_perception",
+    "outside_calculable_range"
+   ],
+   [
+    "sensor.living_room_summer_simmer_index",
+    "23.931571"
+   ],
+   [
+    "sensor.living_room_summer_simmer_perception",
+    "slightly_cool"
+   ],
+   [
+    "sensor.living_room_thoms_discomfort_perception",
+    "no_discomfort"
+   ]
+  ],
+  "calls": [],
+  "log_tail": [],
+  "records": [
+   {
+    "time": 1796593637.2718055,
+    "kind": "run",
+    "op": null,
+    "allowed": null
+   },
+   {
+    "time": 1796593637.918736,
+    "kind": "decision",
+    "op": "entity.read",
+    "allowed": true
+   },
+   {
+    "time": 1796593637.9192672,
+    "kind": "decision",
+    "op": "entity.read",
+    "allowed": true
+   },
+   {
+    "time": 1796593637.9195955,
+    "kind": "decision",
+    "op": "entity.subscribe",
+    "allowed": true
+   },
+   {
+    "time": 1796593637.919819,
+    "kind": "decision",
+    "op": "entity.subscribe",
+    "allowed": true
+   },
+   {
+    "time": 1796593638.3268614,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593638.327914,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593638.3286111,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593638.3292909,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593638.3298795,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593638.330545,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593638.331176,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593638.3317387,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593638.3323584,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593638.3329332,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593638.333504,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593638.3340685,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593638.334716,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593638.3352914,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593638.3358645,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593648.3482158,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593648.3486466,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593648.3489747,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593648.349251,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593648.3495164,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593648.3497832,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593648.350034,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593648.3502927,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593648.3505595,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593648.3508182,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593648.3510704,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593648.3513246,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593648.3515642,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593648.3518066,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593648.3520484,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593653.359707,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593653.3601525,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593653.3604677,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593653.3607383,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593653.3609967,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593653.3612504,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593653.3615038,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593653.361761,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593653.3620026,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593653.3622468,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593653.3625166,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593653.3627582,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593653.3629918,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593653.363234,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593653.363483,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593658.3703983,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593658.3708217,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593658.371111,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593658.3713784,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593658.3716328,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593658.3718758,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593658.372113,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593658.372358,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593658.3731937,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593658.3734508,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593658.3736966,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593658.3739336,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593658.3741646,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593658.3744369,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593658.3746805,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593663.381551,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593663.3819711,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593663.3822536,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593663.382526,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593663.3827803,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593663.3830206,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593663.3832524,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593663.383496,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593663.383727,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593663.3839805,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593663.3842247,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593663.3844626,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593663.3846955,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593663.3849359,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593663.385179,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593668.392092,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593668.3925927,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593668.3929977,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593668.393359,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593668.3937237,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593668.3940735,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593668.3944492,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593668.3948174,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593668.3951697,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593668.3955255,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593668.3958843,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593668.3962336,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593668.3965805,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593668.39693,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593668.3972824,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593673.4044042,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593673.404914,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593673.405302,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593673.405674,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593673.4060304,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593673.4063962,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593673.4067636,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593673.407121,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593673.4074607,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593673.4078126,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593673.408159,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593673.4085083,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593673.408844,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593673.4092054,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593673.4095483,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593678.4165087,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593678.4170153,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593678.4173932,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593678.4177449,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593678.4180973,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593678.4184618,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593678.418814,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593678.4191632,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593678.419519,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593678.4198601,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593678.420215,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593678.4205697,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593678.4209251,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593678.4212687,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593678.4216142,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593683.4262807,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593683.4268308,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593683.427234,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593683.4275982,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593683.4279644,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593683.4283195,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593683.428664,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593683.4290252,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593683.4293756,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593683.4297283,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593683.430086,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593683.4304512,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593683.4307976,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593683.4311504,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593683.4315033,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593688.4386723,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593688.4391882,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593688.4395812,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593688.439951,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593688.4403136,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593688.4406652,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593688.4410195,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593688.4413862,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593688.4417262,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593688.4420798,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593688.442437,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593688.4427958,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593688.4431381,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593688.4434817,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593688.4438305,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593693.4500732,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593693.4506125,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593693.4510047,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593693.4513836,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593693.451742,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593693.4521008,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593693.4524431,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593693.452799,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593693.4531498,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593693.4535012,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593693.4538558,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593693.4542074,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593693.4545567,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593693.45492,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593693.4552722,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593698.4628296,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593698.463397,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593698.4637976,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593698.4641724,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593698.4645298,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593698.4648848,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593698.4652255,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593698.4655828,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593698.4659226,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593698.4662733,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593698.4666348,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593698.4669833,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593698.467323,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593698.4676867,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593698.4680305,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593703.4750144,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593703.4755225,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593703.4759202,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593703.47628,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593703.476643,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593703.4769917,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593703.4773386,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593703.4776902,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593703.4780345,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593703.4784064,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593703.4787707,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593703.4791365,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593703.4794776,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593703.4805324,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593703.4809084,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593708.4879131,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593708.488429,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593708.4888167,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593708.4891758,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593708.4895327,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593708.4898794,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593708.4902346,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593708.490607,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593708.4909518,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593708.491308,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593708.4916625,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593708.4920173,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593708.492366,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593708.4927158,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593708.493067,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593713.5002189,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593713.5007424,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593713.501133,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593713.5014982,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593713.5018713,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593713.502223,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593713.5026023,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593713.5029676,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593713.5033145,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593713.5036721,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593713.5040236,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593713.5043778,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593713.5047202,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593713.5050776,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593713.5054321,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593718.5125096,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593718.5130248,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593718.5134113,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593718.5137691,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593718.5141287,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593718.514488,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593718.51484,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593718.5151985,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593718.515541,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593718.5158916,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593718.5162373,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593718.5165865,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593718.5169308,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593718.5172875,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593718.5176558,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593723.5247378,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593723.5252461,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593723.5256386,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593723.5260007,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593723.5263727,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593723.5267167,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593723.527067,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593723.5274274,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593723.527768,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593723.5281153,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593723.5284593,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593723.5288122,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593723.5291524,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593723.5295074,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593723.5298505,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593728.5368679,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593728.537381,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593728.537765,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593728.5381224,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593728.5384967,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593728.5388553,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593728.5392103,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593728.5395687,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593728.5399191,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593728.5402706,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593728.5406194,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593728.5409703,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593728.5413158,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593728.5416722,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593728.5420208,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593733.5490844,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593733.549591,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593733.5499713,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593733.5503423,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593733.5506983,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593733.5510426,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593733.5513928,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593733.5517483,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593733.5520864,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593733.5524375,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593733.5527823,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593733.5531495,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593733.5534976,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593733.5538526,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593733.554197,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593738.56181,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593738.562334,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593738.562739,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593738.5630972,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593738.563451,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593738.5637925,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593738.5641444,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593738.564499,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593738.5648425,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593738.5651932,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593738.5655398,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593738.5658915,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593738.5662382,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593738.5666032,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593738.566957,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593743.574145,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593743.574691,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593743.5750878,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593743.5754552,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593743.5758193,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593743.5761695,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593743.5765336,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593743.5768926,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593743.5772517,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593743.577615,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593743.577969,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593743.5783336,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593743.5786922,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593743.5790517,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593743.5794003,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593748.586459,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593748.5869825,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593748.5873795,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593748.5877442,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593748.5881042,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593748.5884538,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593748.5888119,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593748.5891764,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593748.589525,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593748.5898845,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593748.5902333,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593748.5905995,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593748.590939,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593748.591297,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593748.5916452,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593753.5986786,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593753.5991867,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593753.5995786,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593753.5999348,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593753.6002963,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593753.6006439,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593753.601012,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593753.6013694,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593753.6017106,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593753.6020641,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593753.6024187,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593753.6027694,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593753.6031063,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593753.6034617,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593753.6038146,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593758.6108084,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593758.6113188,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593758.6117096,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593758.6120691,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593758.6124315,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593758.6135936,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593758.6139524,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593758.6143105,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593758.6146672,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593758.6150231,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593758.6153698,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593758.6157188,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593758.6160567,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593758.616409,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593758.6167505,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593763.6237707,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593763.6242871,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593763.6246758,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593763.6250322,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593763.6253855,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593763.625741,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593763.6260812,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593763.6264486,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593763.6267884,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593763.6271408,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593763.62749,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593763.6278405,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593763.6281774,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593763.6285326,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593763.6288755,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593768.6358128,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593768.636318,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593768.636703,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593768.6370556,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593768.637409,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593768.63775,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593768.6381035,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593768.638464,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593768.6388097,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593768.6391532,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593768.6395233,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593768.6398664,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593768.640209,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593768.6405542,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593768.640917,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593773.6480114,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593773.6485152,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593773.6488924,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593773.6492603,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593773.6496124,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593773.6499538,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593773.6503065,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593773.6506689,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593773.6510124,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593773.651355,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593773.651704,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593773.6520479,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593773.6524017,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593773.6527476,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593773.6530943,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593778.6608655,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593778.661391,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593778.6617875,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593778.6621568,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593778.6625524,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593778.6629217,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593778.6632764,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593778.6636355,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593778.6639917,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593778.6643488,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593778.6647186,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593778.6650825,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593778.6654408,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593778.6657953,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593778.6661513,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593783.6732562,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593783.6737742,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593783.6741617,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593783.6745381,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593783.6748953,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593783.6752434,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593783.675598,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593783.675957,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593783.6763,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593783.6766539,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593783.677002,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593783.6773531,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593783.6776931,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593783.6780624,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593783.6784189,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593788.6854317,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593788.685944,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593788.686349,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593788.6867094,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593788.6870687,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593788.6874151,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593788.6877737,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593788.6881378,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593788.6884813,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593788.688833,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593788.6891828,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593788.6895332,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593788.689872,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593788.690225,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593788.690581,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593793.6975698,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593793.6980813,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593793.6984918,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593793.6988516,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593793.6992064,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593793.6995533,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593793.6999097,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593793.7002683,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593793.7006235,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593793.7009742,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593793.7013195,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593793.7016685,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593793.7020059,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593793.7023702,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593793.7027147,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593798.7096875,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593798.7101967,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593798.7105987,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593798.7109597,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593798.7113125,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593798.711657,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593798.71201,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593798.7123587,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593798.712703,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593798.7130463,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593798.7134,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593798.713745,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593798.7140908,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593798.7144525,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593798.714815,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593803.7219281,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593803.7224584,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593803.7228625,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593803.7232208,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593803.7235758,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593803.7239163,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593803.7242672,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593803.7246163,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593803.724961,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593803.725316,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593803.72567,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593803.7260265,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593803.7263865,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593803.7267435,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593803.7270906,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593808.7342412,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593808.7347825,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593808.7351878,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593808.735558,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593808.7359283,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593808.736278,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593808.7366297,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593808.7369907,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593808.737336,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593808.7376902,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593808.7380395,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593808.7384198,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593808.7387686,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593808.7391193,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593808.7394698,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593813.7474723,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593813.7480438,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593813.7484534,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593813.7488225,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593813.7491784,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593813.7495337,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593813.7498744,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593813.7502313,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593813.7505863,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593813.7509391,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593813.751287,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593813.751639,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593813.7519743,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593813.752328,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593813.753316,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593818.760253,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593818.7607598,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593818.7611463,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593818.761504,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593818.7618594,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593818.7622201,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593818.7627852,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593818.7631624,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593818.7635067,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593818.7638638,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593818.7642157,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593818.7645705,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593818.764912,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593818.7652662,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593818.7656128,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593823.7725716,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593823.7730813,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593823.7734692,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593823.7738235,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593823.7741778,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593823.7745423,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593823.7748954,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593823.7752526,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593823.775594,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593823.775948,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593823.7762976,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593823.7766528,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593823.776994,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593823.7773466,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593823.7776926,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593828.7846518,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593828.7851617,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593828.7855413,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593828.7858984,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593828.786253,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593828.7866142,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593828.7869682,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593828.7873275,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593828.7876716,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593828.7880244,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593828.788372,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593828.7887409,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593828.7890813,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593828.7894387,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593828.789785,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593833.7967682,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593833.797275,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593833.7976544,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593833.7980115,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593833.7983851,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593833.7987301,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593833.7990856,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593833.7994437,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593833.7997851,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593833.8001523,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593833.8005002,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593833.8008506,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593833.801189,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593833.8015423,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593833.801891,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593838.8089206,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593838.809419,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593838.8097901,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593838.8101358,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593838.8104982,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593838.8108382,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593838.8111749,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593838.8115087,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593838.8118358,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593838.8121645,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593838.8125002,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593838.8128266,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593838.813152,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593838.8134887,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593838.8138149,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593843.8207817,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593843.821295,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593843.8216846,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593843.822047,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593843.8224373,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593843.8227859,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593843.8231428,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593843.823502,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593843.8238482,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593843.8242044,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593843.824555,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593843.824909,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593843.8252492,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593843.8256078,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593843.8259525,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593848.8329406,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593848.8334491,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593848.8338304,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593848.834185,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593848.8345537,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593848.834895,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593848.8352487,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593848.8355973,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593848.835941,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593848.836285,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593848.836637,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593848.8369782,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593848.837321,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593848.8376777,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593848.838041,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593853.845149,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593853.84566,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593853.8460624,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593853.8464346,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593853.8467877,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593853.8471305,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593853.847483,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593853.8478336,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593853.8481793,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593853.848525,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593853.8488781,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593853.8492222,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593853.8495667,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593853.8499131,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593853.8544242,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593858.8617797,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593858.8622732,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593858.8626857,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593858.8630462,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593858.8634005,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593858.8637474,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593858.8641026,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593858.864472,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593858.8648205,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593858.8651738,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593858.8655357,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593858.8658922,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593858.8662403,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593858.866606,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593858.8669574,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593863.8740726,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593863.8745956,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593863.8749886,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593863.8753443,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593863.8757,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593863.8760443,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593863.8763993,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593863.8767607,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593863.8771055,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593863.8774574,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593863.8778074,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593863.878161,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593863.8785126,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593863.8788838,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593863.879238,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593868.8935177,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593868.8941004,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593868.8945336,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593868.8949049,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593868.8952708,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593868.895632,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593868.8959749,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593868.8963327,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593868.8966744,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593868.8970273,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593868.8973749,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593868.8977242,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593868.8980637,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593868.8984282,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593868.8987744,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593873.9058077,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593873.9063437,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593873.906744,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593873.9071076,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593873.90747,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593873.9078195,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593873.9081774,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593873.9085407,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593873.9088857,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593873.9092412,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593873.9095922,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593873.9099593,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593873.910301,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593873.910669,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593873.9110165,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   }
+  ]
+ },
+ {
+  "variant": "watchman",
+  "loaded": true,
+  "level": null,
+  "error": null,
+  "durable": {
+   "records": 25,
+   "runs": 1,
+   "decisions": 24,
+   "breaks": [],
+   "reconcile": [],
+   "ok": true
+  },
+  "history": [
+   [
+    "text.watchman_ignored_labels",
+    ""
+   ],
+   [
+    "sensor.watchman_last_update",
+    "2026-12-06T21:51:20+00:00"
+   ],
+   [
+    "sensor.watchman_missing_entities",
+    "0"
+   ],
+   [
+    "sensor.watchman_missing_actions",
+    "0"
+   ],
+   [
+    "sensor.watchman_status",
+    "waiting_for_ha"
+   ],
+   [
+    "sensor.watchman_parse_duration",
+    "0.0"
+   ],
+   [
+    "sensor.watchman_last_parse",
+    "unknown"
+   ],
+   [
+    "sensor.watchman_processed_files",
+    "0"
+   ],
+   [
+    "sensor.watchman_ignored_files",
+    "0"
+   ],
+   [
+    "button.watchman_create_report_file",
+    "unknown"
+   ],
+   [
+    "sensor.watchman_last_update",
+    "2026-12-06T21:51:21+00:00"
+   ],
+   [
+    "sensor.watchman_missing_entities",
+    "0"
+   ],
+   [
+    "sensor.watchman_missing_actions",
+    "0"
+   ],
+   [
+    "sensor.watchman_status",
+    "pending"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "sensor.watchman_status",
+    "parsing"
+   ],
+   [
+    "sensor.watchman_last_update",
+    "2026-12-06T21:51:51+00:00"
+   ],
+   [
+    "sensor.watchman_missing_entities",
+    "2"
+   ],
+   [
+    "sensor.watchman_missing_actions",
+    "1"
+   ],
+   [
+    "sensor.watchman_parse_duration",
+    "0.00912938700002996"
+   ],
+   [
+    "sensor.watchman_last_parse",
+    "2026-12-06T21:51:51+00:00"
+   ],
+   [
+    "sensor.watchman_processed_files",
+    "2"
+   ],
+   [
+    "sensor.watchman_status",
+    "idle"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.2"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.2"
+   ],
+   [
+    "<world>",
+    "light.living_room on"
+   ],
+   [
+    "light.living_room",
+    "on"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.3"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.3"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.4"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.4"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.5"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.5"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 50"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "50"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.6"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.6"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "<world>",
+    "light.living_room off"
+   ],
+   [
+    "light.living_room",
+    "off"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.2"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.2"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.3"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.3"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.4"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.4"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 50"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "50"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.5"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.5"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.6"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.6"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "<world>",
+    "light.living_room on"
+   ],
+   [
+    "light.living_room",
+    "on"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.2"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.2"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.3"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.3"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 50"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "50"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.4"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.4"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.5"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.5"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.6"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.6"
+   ],
+   [
+    "<world>",
+    "light.living_room off"
+   ],
+   [
+    "light.living_room",
+    "off"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ]
+  ],
+  "calls": [],
+  "log_tail": [],
+  "records": [
+   {
+    "time": 1796593879.787218,
+    "kind": "run",
+    "op": null,
+    "allowed": null
+   },
+   {
+    "time": 1796593880.4306893,
+    "kind": "decision",
+    "op": "entity.read",
+    "allowed": true
+   },
+   {
+    "time": 1796593880.4311543,
+    "kind": "decision",
+    "op": "entity.subscribe",
+    "allowed": true
+   },
+   {
+    "time": 1796593881.0923712,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593881.0944808,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593881.095474,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593881.0962803,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593881.1002488,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593881.1029804,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593881.103727,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593881.1043177,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593881.104866,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593881.1060417,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593881.1101062,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593881.110623,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593881.1109643,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593881.1116018,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593911.1126268,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593911.1243618,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593911.1247568,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593911.125008,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593911.1252823,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593911.1255157,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593911.1257284,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796593911.126366,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   }
+  ]
+ },
+ {
+  "variant": "scheduler",
+  "loaded": true,
+  "level": null,
+  "error": null,
+  "durable": {
+   "records": 7,
+   "runs": 1,
+   "decisions": 6,
+   "breaks": [],
+   "reconcile": [],
+   "ok": true
+  },
+  "history": [
+   [
+    "switch.schedule_retest",
+    "unknown"
+   ],
+   [
+    "switch.schedule_retest",
+    "on"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.2"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.2"
+   ],
+   [
+    "<world>",
+    "light.living_room on"
+   ],
+   [
+    "light.living_room",
+    "on"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.3"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.3"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.4"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.4"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.5"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.5"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 50"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "50"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.6"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.6"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "<world>",
+    "light.living_room off"
+   ],
+   [
+    "light.living_room",
+    "off"
+   ],
+   [
+    "switch.schedule_retest",
+    "triggered"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.2"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.2"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.3"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.3"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.4"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.4"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 50"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "50"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.5"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.5"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.6"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.6"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "<world>",
+    "light.living_room on"
+   ],
+   [
+    "light.living_room",
+    "on"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.2"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.2"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.3"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.3"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 50"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "50"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.4"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.4"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 45"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "45"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.5"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.5"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 46"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "46"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.6"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.6"
+   ],
+   [
+    "<world>",
+    "light.living_room off"
+   ],
+   [
+    "light.living_room",
+    "off"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 47"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "47"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.0"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.0"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 48"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "48"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_temperature 21.1"
+   ],
+   [
+    "sensor.living_room_temperature",
+    "21.1"
+   ],
+   [
+    "<world>",
+    "sensor.living_room_humidity 49"
+   ],
+   [
+    "sensor.living_room_humidity",
+    "49"
+   ]
+  ],
+  "calls": [
+   {
+    "service": "light.turn_on",
+    "data": {
+     "brightness": 200,
+     "entity_id": [
+      "light.living_room"
+     ]
+    },
+    "utc": "2026-12-06T21:57:00.002979+00:00"
+   }
+  ],
+  "log_tail": [
+   "Exception in async_timer_updated when dispatching 'scheduler_timer_updated': ('ea249e',)",
+   "Traceback (most recent call last):",
+   "  File \"/sandbox/data/custom_components/scheduler/switch.py\", line 223, in async_timer_updated",
+   "    if (self._timer_handler._next_trigger - now).total_seconds() < 0:",
+   "        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~",
+   "TypeError: unsupported operand type(s) for -: 'NoneType' and 'datetime.datetime'"
+  ],
+  "records": [
+   {
+    "time": 1796594121.8339028,
+    "kind": "run",
+    "op": null,
+    "allowed": null
+   },
+   {
+    "time": 1796594122.8997052,
+    "kind": "decision",
+    "op": "entity.read",
+    "allowed": true
+   },
+   {
+    "time": 1796594122.9001422,
+    "kind": "decision",
+    "op": "entity.subscribe",
+    "allowed": true
+   },
+   {
+    "time": 1796594124.992026,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796594124.9929109,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   },
+   {
+    "time": 1796594220.00275,
+    "kind": "decision",
+    "op": "service.call",
+    "allowed": true
+   },
+   {
+    "time": 1796594220.0036304,
+    "kind": "decision",
+    "op": "entity.publish",
+    "allowed": true
+   }
+  ]
+ }
+]

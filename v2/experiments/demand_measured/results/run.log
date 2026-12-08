@@ -1,0 +1,7 @@
+  thermal_comfort      loaded 20 records
+  powercalc            loaded 18 records
+  watchman             loaded 24 records
+  adaptive_lighting    loaded 27 records
+  scheduler            loaded 7 records
+  alarmo               loaded 5 records
+wrote /home/younes/r2exp/demand-20261206/demand.json
