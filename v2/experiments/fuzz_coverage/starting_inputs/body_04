@@ -1,0 +1,1 @@
+{"id": 5, "op": "service.call", "service": "light.turn_on", "data": {"brightness": 10}}

@@ -107,3 +107,84 @@ reported with their inputs. A rule is never loosened during the run to make a fl
 - The acting step runs against the stand-in platform, not a real Home Assistant.
 - One manifest. Its targets were chosen so that K3 can be stated exactly; other clause forms, such as
   local ports and discovery, are exercised only as operations the manifest does not grant.
+
+## Amendment 1 (8 December 2026, before any run)
+
+Found while writing the harness, from `ActingPolicy` in `platform.py`. One operation is allowed without
+a manifest clause, by design: `entity.publish`, an integration publishing **its own** entity (an
+integration creating its own entities is what being an integration is). Publishing an entity that
+belongs to someone else is treated as a write, and needs the `entity.write` clause. K3's rule
+therefore also accepts a permitted `entity.publish` when the entity belongs to nobody yet, or to the
+test integration itself, and otherwise only for `sensor.own`. The stand-in platform is seeded with
+`sensor.a`, `sensor.own` and `binary_sensor.x`, owned by the platform. `entity.command_result`
+answers a command and is not a permission decision, so K3 does not apply to it. The predictions are
+unchanged.
+
+## Amendment 2 (8 December 2026, after the check-can-fail pilot, before the real run)
+
+The pilot planted three defects in scratch copies and fuzzed each for 5 minutes. K3 and K4 caught
+theirs within seconds. **The planted crash was not reached**: about 1.7 million inputs never produced
+a request whose `data` was a JSON list, and adding a dictionary of JSON tokens and field names did not
+change that. The cause: each frame starts with its length, so almost every mutation of the JSON made
+the length wrong and the frame was refused before the decision code ran. The crash check itself works:
+a hand-made input that reaches the planted fault is caught.
+
+Two changes to the harness, neither of which touches the framework or the predictions:
+
+- **Two input modes, chosen by the first byte.** Even: the rest is sent exactly as given, so the
+  framing is still fuzzed. Odd: the rest is one message body, and the harness writes its length, so
+  mutations to the JSON reach the parser and the decision code.
+- **A dictionary** (`fuzz.dict`) of the operation names, field names, the manifest's targets and JSON
+  tokens, so the fuzzer can insert them whole.
+
+The starting inputs are now each of the 20 messages in both modes, plus four malformed frames
+(`starting_inputs/`, 44 files).
+
+## Amendment 3 (same day, same pilot)
+
+Fuzzing stops at the first finding, so one finding could end an eight-hour run in its first minute.
+In the pilot this happened: in the copy where only the crash was planted, K3 flagged a permission in
+the **unmodified** decision code (below), and the run stopped there. The harness now records each
+finding, with its input, and carries on (`findings.jsonl`). Each distinct kind is written once, and
+repeats are counted (`findings.counts.json`). K3 findings are told apart by the operation and the form
+of the names in the request. The predictions and their refutation conditions are unchanged: any
+finding in the real run still counts against them.
+
+**Found in the pilot, to be judged by hand as PREDICTION.md requires.** With the grant
+`binary_sensor.*`, the mediator permitted `entity.read` of `binary_sensor.xentity.write`: a name with
+two dots, which is not a valid Home Assistant entity id. The manifest's matcher compares only the text
+before the first dot. Whether this matters (no real entity can have that name, so the read should
+find nothing) is to be decided before the real run. The finding was made on the framework at
+`bd91c34` and is not counted as a result of the eight-hour run.
+
+## Amendment 4 (8 December 2026, same pilot, before the real run)
+
+With the two modes of Amendment 2, the planted crash was still not reached in 5 minutes. It needs a
+field to change type, from an object to a list, which takes two coordinated edits with nothing
+rewarding the first. Crashes on values of an unexpected type are what a hostile sandbox would try
+first, so the run must reach them. Two more changes to the harness, again not to the framework:
+
+- **A third, structure-aware mode** (first byte modulo 3 = 2). The fuzzer's bytes are read as choices:
+  how many requests (1–3), which operation, which fields, and for each value its type (null, boolean,
+  integer, very large integer, float including NaN and infinity, a known name, random text, very long
+  text, list, object). The harness builds the requests from those choices and frames them. Coverage
+  still guides the choices.
+- **A size cap.** The harness writes an input in full before the mediator reads it, in one thread, so
+  an input larger than the socket's buffer blocked the harness itself. Libfuzzer reported this as a
+  timeout. Built inputs are now kept under 150,000 bytes. As a consequence, frames close to the
+  mediator's own 1 MiB limit are not fuzzed; the earlier grid test covers that limit.
+
+**The check-can-fail step, final result** (5 minutes per planted defect, 16 structure-aware starting
+inputs added, 60 in all):
+
+| Planted defect | Check | Caught after |
+|---|---|---|
+| The service matcher accepts any service | K3 | under 1 s |
+| A crash when `data` is a list | K1 | about 1 minute |
+| A permission sent without its record | K4 | about 1.5 minutes |
+
+**The pilot finding, seen again.** In the copies where the decision code was not modified, K3 kept
+flagging reads permitted under `binary_sensor.*` for names that are not valid entity ids:
+`binary_sensor` (no dot), `binary_sensor..`, `binary_sensor.x.y`. One cause: the matcher compares the
+text before the first dot and accepts any remainder for a `*` clause. It is still to be judged before
+the real run, as Amendment 3 says.

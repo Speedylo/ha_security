@@ -1,0 +1,1 @@
+{"id": 15, "op": "entity.publish", "entity": "sensor.mine", "state": "1", "attributes": {"unit": "W"}}
