@@ -249,6 +249,83 @@ def g2(root: Path, token: str, after_loss: float, cap: int) -> dict:
     return out
 
 
+def diagnose(root: Path, variant: str, top: int, reads: int) -> dict:
+    """Why G1 stopped on 9 Dec (mediator_error PlatformLost "timed out" after 103 names, 2 KB).
+
+    grower: the grower alone, to `top` names, no neighbour reads.
+    neighbour: the neighbour alone, `reads` reads, no grower.
+    both: G1's overlap (neighbour reads in a thread while the grower subscribes), with every
+      platform.pump() and platform.call() timed, and whether a call was in progress.
+    """
+    rig = Rig(root)
+    trace: list[dict] = []
+    real_pump, real_call = rig.platform.pump, rig.platform.call
+
+    def pump() -> None:
+        t = time.perf_counter()
+        try:
+            real_pump()
+        finally:
+            trace.append({"what": "pump", "t": round(time.time(), 3),
+                          "ms": round((time.perf_counter() - t) * 1000, 2)})
+
+    def call(message: dict) -> object:
+        t = time.perf_counter()
+        try:
+            return real_call(message)
+        finally:
+            trace.append({"what": message.get("type"), "t": round(time.time(), 3),
+                          "ms": round((time.perf_counter() - t) * 1000, 2)})
+
+    rig.platform.pump, rig.platform.call = pump, call  # type: ignore[method-assign]
+    out: dict = {"variant": variant}
+    try:
+        done = threading.Event()
+        got: list[tuple[float, bool]] = []
+
+        def neighbour() -> None:
+            for _ in range(reads):
+                if done.is_set() or rig.error:
+                    break
+                got.append(rig.read())
+
+        reader = None
+        if variant in ("neighbour", "both"):
+            reader = threading.Thread(target=neighbour, daemon=True); reader.start()
+        subs: list[float] = []
+        refused = 0
+        if variant in ("grower", "both"):
+            for i in range(1, top + 1):
+                if rig.error:
+                    break
+                seconds, answer = rig.subscribe(f"binary_sensor.g{i}")
+                subs.append(seconds)
+                if not answer.get("ok"):
+                    refused += 1
+                    out.setdefault("first_refusal", {"i": i, "answer": answer})
+                    if refused >= 5:
+                        break
+                if variant == "both" and reader is not None and not reader.is_alive():
+                    break
+        if reader is not None:
+            if variant == "neighbour":
+                reader.join(timeout=900)
+            done.set(); reader.join(timeout=60)
+        out["subscribes"] = len(subs)
+        out["subscribe"] = summary(subs) if subs else None
+        out["reads"] = (summary([s for s, _ in got]) | {"answered": sum(ok for _, ok in got)}
+                        if got else None)
+        out["mediator_error"] = rig.error
+        slow = [e for e in trace if e["ms"] > 1000]
+        out["pumps"] = sum(e["what"] == "pump" for e in trace)
+        out["calls"] = sum(e["what"] != "pump" for e in trace)
+        out["slow"] = slow[:20]
+        out["chain_breaks"] = len(rig.log.verify())
+    finally:
+        rig.close()
+    return out
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--g1", action="store_true")
@@ -256,6 +333,9 @@ def main() -> int:
     ap.add_argument("--top", type=int, default=10000, help="G1's last checkpoint")
     ap.add_argument("--after-loss", type=float, default=60.0)
     ap.add_argument("--cap", type=int, default=8, help="G2's most long names")
+    ap.add_argument("--diagnose", choices=["grower", "neighbour", "both"],
+                    help="one of the three runs that look for why G1 stopped (9 Dec)")
+    ap.add_argument("--reads", type=int, default=3000, help="--diagnose: neighbour reads")
     ap.add_argument("--json", type=Path, required=True)
     ap.add_argument("--poll-rest", type=float, metavar="SECONDS",
                     help="only time REST GET /api/states every second for this long (S4)")
@@ -290,6 +370,8 @@ def main() -> int:
     house_a.request("POST", f"/api/states/{SENSOR}", {"state": "21.5"}, token=token)
     result: dict = {"host": os.uname().nodename, "started": time.strftime("%Y-%m-%dT%H:%M:%S%z")}
     with tempfile.TemporaryDirectory() as tmp:
+        if args.diagnose:
+            result["diagnose"] = diagnose(Path(tmp) / "d", args.diagnose, args.top, args.reads)
         if args.g1:
             result["g1"] = g1(Path(tmp) / "g1", args.top)
         if args.g2:
