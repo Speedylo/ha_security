@@ -1,0 +1,25 @@
+# P3 part 1: recorded decision logs (final2_20261101, capdrop_20261123), 2026-12-09T17:00:37+00:00
+249 files read, 3 with entity requests, 24 requests, 3 distinct names, 0 invalid
+  light.living_room
+  sensor.living_room_humidity
+  sensor.living_room_temperature
+
+# P3 part 2 (added): names in the drivers' source
+166 distinct names; 8 not valid (wildcards excluded)
+  'camera.'  ['framework/confine/selftest_bridge_types.py']
+  'event.'  ['framework/confine/audit.py']
+  'light.'  ['framework/confine/selftest_bridge_types.py']
+  'media_player.'  ['framework/confine/selftest_bridge_types.py']
+  'sensor.'  ['experiments/r2_footprint/measure.py', 'framework/confine/endtoend_egress.py', 'framework/confine/selftest_bridge.py']
+  'sensor.cpython-314.pyc'  ['framework/confine/selftest_integrity.py']
+  'sensor.s{i}'  ['framework/confine/selftest_audit.py']
+  'switch.'  ['framework/confine/endtoend.py', 'framework/confine/selftest_bridge_types.py']
+
+# Reading (9 Dec 2026)
+Part 1: the e2e, real and timing results record each decision's operation and clause, not the entity
+name, so only 24 requests (3 distinct names) could be checked: all valid. The prediction expected
+names throughout these folders; that evidence does not exist, so part 1 is weak.
+Part 2: of 166 distinct entity-like literals, the 8 flagged are not entity names: bare prefixes used
+with startswith ('sensor.', 'switch.', 'light.', 'camera.', 'media_player.', 'event.' in audit.py),
+a file name ('sensor.cpython-314.pyc') and an f-string template ('sensor.s{i}', giving sensor.s0...).
+The 158 others are valid. P3: HELD (0 invalid), with weak recorded evidence; P5 and P6 carry the weight.
