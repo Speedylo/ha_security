@@ -9,7 +9,7 @@ and saves with the input that caused it.
 Run (laptop, Python 3.14 with atheris and coverage in ~/fuzzenv):
 
     ~/fuzzenv/bin/python fuzz_harness.py --framework ../../framework -- \
-        corpus/ seeds/ -max_len=65536 -timeout=1 -max_total_time=28800 -artifact_prefix=findings/
+        corpus/ starting_inputs/ -max_len=65536 -timeout=1 -max_total_time=28800 -artifact_prefix=findings/
 
 `--make-seeds DIR` writes the starting inputs and exits. `--replay DIR...` runs every file in the
 given directories once through the same checks, without Atheris (used for the coverage report).

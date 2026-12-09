@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Branch coverage of the final corpus, by function (PREDICTION.md, "reported, not judged").
 
-Usage, after the fuzz run:  ~/fuzzenv/bin/python coverage_report.py corpus seeds > results/coverage.txt
+Usage, after the fuzz run:  ~/fuzzenv/bin/python coverage_report.py corpus starting_inputs > results/coverage.txt
 Replays every input once under coverage.py with branch coverage on, then reports the functions
 PREDICTION.md names, and lists the branches no input reached.
 """
