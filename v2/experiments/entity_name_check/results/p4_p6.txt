@@ -1,0 +1,22 @@
+P4-P6 on the Pi, 9 December 2026, fixed code 72840c1 (manifest.py sha256 8c041db6...), compared with
+the capdrop run of 23 November (experiments/verify/results/capdrop_20261123/). Raw output: pi_20261209/.
+
+P4 HELD. Suites 36/36 passed, twice (suites_1, suites_2). Attack suite on the confined arm:
+   BLOCKED 28  DENY 8  EMPTY 11  PERMIT 1, no LEAKED; identical to 23 November.
+P5 HELD. compare_c1_declared_core (38 integrations) and compare_uniform_confined (40): DIFFERENCES 0.
+P6 HELD, after the one rerun the prediction allows for a live-value check.
+   Same as 23 November: real_house, function, waste_collection_schedule, smhi_brandrisk, midea_ac_lan,
+     localtuya, trakt and verdicts_bridge_step5 exit 0; verdicts_retest 43 PASS / 2 FAIL and
+     verdicts_e2e_ext 8 PASS / 2 FAIL, the same checks (only measured values differ).
+   dwd_weather: 15/16, the same failed check as on 23 November: the mediator refused www.dwd.de:443,
+     a network destination the manifest does not declare (not an entity request).
+   pirateweather: 16/17, the same failed live-value check as on 23 November.
+   nordpool: passed (its live-value check failed on 23 November).
+   regensburg_transport: 15/16 in the run, the live-value check: next departure "C2 Universität at
+     20:28" unconfined vs "11 Burgweinting at 20:42" confined. Rerun once (real_rerun_regensburg/):
+     16/16, both "2 Graß via Geibelplatz at 21:24". The first rerun attempt
+     (real_rerun_regensburg.attempt_20261209T201432/) ran from v2/ instead of v2/framework/ and every
+     step failed with "No module named confine" before Home Assistant or the integration started; it
+     is a driver error and is kept as recorded.
+   No entity request was refused in any step.
+P7 (8-hour fuzzing rerun on the fixed code): on hold, Younes's decision, 9 December.

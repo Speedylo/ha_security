@@ -1,0 +1,22 @@
+{
+  "argv": [
+    "/home/younes/r2exp/entfix-20261209/clone/v2/framework/confine/endtoend_oauth.py",
+    "--corpus",
+    "/home/younes/r2exp/corpus_uniform",
+    "--python",
+    "/home/younes/r2exp/ha314/bin/python",
+    "--platform",
+    "real",
+    "--json",
+    "/home/younes/r2exp/entfix-20261209/out/real/oauth_trakt.json"
+  ],
+  "cwd": "/home/younes/r2exp/entfix-20261209/clone/v2/framework",
+  "executable": "/usr/bin/python3",
+  "python": "3.13.5",
+  "host": "raspberrypi",
+  "machine": "aarch64",
+  "time": "2026-12-09T20:11:30+0100",
+  "commit": "72840c1401a3b7f57782d12fd901b79ce51ef44d",
+  "uncommitted_changes": false,
+  "resolve_before": "2026-10-06T00:00:00Z"
+}
