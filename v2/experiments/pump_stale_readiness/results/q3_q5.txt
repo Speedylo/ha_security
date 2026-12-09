@@ -1,0 +1,29 @@
+Q3-Q5 on the Pi, 9-10 December 2026, fixed code (42628d0; run from 0356d45; real_platform.py sha256
+1fc87637...). Compared with the entity-name run of 9 December
+(experiments/entity_name_check/results/p4_p6.txt). Raw output: pi_20261209/.
+
+Q3 HELD. Suites 37/37 passed, twice (selftest_pump included; the socket-pinning check passed both
+   times). Attack suite: BLOCKED 28  DENY 8  EMPTY 11  PERMIT 1, no LEAKED, in both rounds; identical.
+Q4 HELD. Real (A), diagnose.sh:
+   both:      2,000 subscribes (median 5.4 ms), 1,963 neighbour reads all answered (median 5.1 ms),
+              no pump() or call over 1 s, no mediator error, 0 chain breaks.
+              Before the fix: stopped at the 2nd subscribe, pump() 30,014 ms, PlatformLost.
+   grower:    2,000 subscribes (median 4.8 ms), clean.   neighbour: 3,000 reads (median 0.35 ms), clean.
+   "dirty after=7" in the later summaries is diagnose.sh's own output written inside the clone.
+Q5 NOT CONFIRMED for one integration; the other fourteen as on 9 December.
+   Same: real_house, function, nordpool, waste_collection_schedule, smhi_brandrisk, midea_ac_lan,
+     localtuya, trakt, verdicts_bridge_step5 exit 0; verdicts_retest 43/2 and verdicts_e2e_ext 8/2,
+     the same failed checks (scheduler P4 both arms; WET date P7 both arms).
+   dwd_weather 15/16: the same refused undeclared destination www.dwd.de:443.
+   pirateweather: passed (failed its live-value check on 9 Dec afternoon).
+   regensburg_transport: run 15/16 at 23:14, live-value check (next departure "1 Ostpreußenstraße at
+     0:16" confined vs "1 Prüfening via Rennplatz..." unconfined). The one rerun allowed
+     (real_rerun_regensburg/, 23:52-00:03): 13/16. The confined integration loaded, its declared
+     destination was granted, nothing it asked for was refused, and its publishes were accepted, but
+     the value it published for the next departure was "unavailable" (delay "0"), while the
+     unconfined arm showed "2 Schwabenstraße at 1:02". The three failed checks all follow from that
+     one value. Read as: the integration found no departure in its window just after midnight; not
+     established. The rule allowed one rerun; it is spent, so Q5 is recorded as not confirmed for
+     regensburg_transport, pending Younes's decision.
+   drivers/rerun_regensburg.sh is a copy of entity_name_check's; its header note about a failed first
+   attempt belongs to that run, not this one.

@@ -1,0 +1,22 @@
+{
+ "host": "raspberrypi",
+ "started": "2026-12-09T21:43:08+0100",
+ "diagnose": {
+  "variant": "neighbour",
+  "subscribes": 0,
+  "subscribe": null,
+  "reads": {
+   "n": 3000,
+   "median_ms": 0.352,
+   "p95_ms": 0.371,
+   "max_ms": 5.141,
+   "answered": 3000
+  },
+  "mediator_error": null,
+  "pumps": 0,
+  "calls": 3000,
+  "slow": [],
+  "chain_breaks": 0
+ },
+ "ended": "2026-12-09T21:43:09+0100"
+}

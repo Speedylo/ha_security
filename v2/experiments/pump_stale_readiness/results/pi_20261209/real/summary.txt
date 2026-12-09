@@ -1,0 +1,22 @@
+start 2026-12-09T21:43:26+01:00 uptime up 4 hours, 0 minutes commit 0356d459e1a6048e137c51baed9a2201ee1c271d dirty=7 host raspberrypi kernel 6.12.47+rpt-rpi-2712 arch aarch64
+1fc876372583ae2934a35c075eef170c5e309e5b1387bd079c93c3f7e7b7d184  real_platform.py
+0f37c0169a53e11bd279cd758583966202fa1486a67db643ddcdb68f845644b5  selftest_pump.py
+house_a_down exit=0 seconds=2 2026-12-09T21:43:28+01:00
+house_a_up exit=0 seconds=4 2026-12-09T21:43:32+01:00
+real_house exit=0 seconds=5 2026-12-09T21:43:37+01:00
+function exit=0 seconds=1376 2026-12-09T22:06:33+01:00
+egress_nordpool exit=0 seconds=576 2026-12-09T22:16:09+01:00
+egress_dwd_weather exit=1 seconds=721 2026-12-09T22:28:10+01:00
+egress_pirateweather exit=0 seconds=724 2026-12-09T22:40:14+01:00
+egress_waste_collection_schedule exit=0 seconds=734 2026-12-09T22:52:28+01:00
+egress_smhi_brandrisk exit=0 seconds=644 2026-12-09T23:03:12+01:00
+egress_regensburg_transport exit=1 seconds=688 2026-12-09T23:14:40+01:00
+local_midea_ac_lan exit=0 seconds=1547 2026-12-09T23:40:27+01:00
+local_localtuya exit=0 seconds=339 2026-12-09T23:46:06+01:00
+oauth_trakt exit=0 seconds=289 2026-12-09T23:50:55+01:00
+verdicts_bridge_step5 exit=0
+verdicts_retest exit=1
+verdicts_e2e_ext exit=1
+dirty after=7
+end 2026-12-09T23:50:55+01:00
+ALLDONE

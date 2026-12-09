@@ -1,0 +1,9 @@
+start 2026-12-09T23:52:01+01:00 uptime up 6 hours, 8 minutes commit 0356d459e1a6048e137c51baed9a2201ee1c271d dirty=7 host raspberrypi kernel 6.12.47+rpt-rpi-2712 arch aarch64
+1fc876372583ae2934a35c075eef170c5e309e5b1387bd079c93c3f7e7b7d184  real_platform.py
+0f37c0169a53e11bd279cd758583966202fa1486a67db643ddcdb68f845644b5  selftest_pump.py
+house_a_down exit=0 seconds=2 2026-12-09T23:52:03+01:00
+house_a_up exit=0 seconds=4 2026-12-09T23:52:07+01:00
+egress_regensburg_transport exit=1 seconds=693 2026-12-10T00:03:40+01:00
+dirty after=7
+end 2026-12-10T00:03:40+01:00
+ALLDONE

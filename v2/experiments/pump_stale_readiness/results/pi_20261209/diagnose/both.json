@@ -1,0 +1,27 @@
+{
+ "host": "raspberrypi",
+ "started": "2026-12-09T21:43:15+0100",
+ "diagnose": {
+  "variant": "both",
+  "subscribes": 2000,
+  "subscribe": {
+   "n": 2000,
+   "median_ms": 5.398,
+   "p95_ms": 9.567,
+   "max_ms": 11.852
+  },
+  "reads": {
+   "n": 1963,
+   "median_ms": 5.148,
+   "p95_ms": 9.971,
+   "max_ms": 19.263,
+   "answered": 1963
+  },
+  "mediator_error": null,
+  "pumps": 1592,
+  "calls": 5962,
+  "slow": [],
+  "chain_breaks": 0
+ },
+ "ended": "2026-12-09T21:43:26+0100"
+}
