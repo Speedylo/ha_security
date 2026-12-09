@@ -73,3 +73,13 @@ Not yet established: whether any evaluated run put several sandboxes on one medi
 the real (A), the only setting where this case can occur (the stand-in platform has no socket to
 wait on). To be checked before the paper text is written. Whether and how the paper mentions the
 defect and the fix is Younes's decision.
+
+## Amendment 1 (9 December 2026, after Q2, before any Pi run)
+
+- **Q3 counts 37 suites, not 36.** `experiments/selftests/suites_all.sh` runs every
+  `selftest_*.py`, which now includes `selftest_pump`. Q3 is 37/37, twice.
+- **The flaky socket-pinning check.** Q2 found that `selftest_socket_pinning`'s TCP check fails
+  on and off on the laptop with and without the fix (`results/q2_laptop.txt`): both sends reach the
+  pinned peer and arrive in one read. It passed on the Pi on 23 November and 9 December. If it
+  fails there now on that check alone, and its output shows both strings at the pinned peer, it is
+  recorded as that pre-existing flake, not as a Q3 failure. Any other failure counts.
