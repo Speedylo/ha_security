@@ -138,10 +138,45 @@ def main() -> int:
               mine.clause or "?", failures)
         check("event.fire of another event is DENIED by the same manifest", not theirs.allowed,
               theirs.reason, failures)
+
         unbound = policy_for({"demo_entries": declared})(
             "demo_ghost", {"op": "entity.read", "entity": "sensor.x"})
         check("an identity with no manifest bound is DENIED, with a clause pointer (S6)",
               not unbound.allowed and unbound.clause is not None, unbound.reason, failures)
+
+        # ---- a wildcard entity grant covers valid entity names only ----------------------
+        # The fuzzing run of 9 December 2026 (experiments/fuzz_coverage/) found `binary_sensor.*`
+        # permitting `binary_sensor`, `binary_sensor.x.y` and names with control characters: the
+        # match split at the first dot and accepted any remainder. Prediction:
+        # experiments/entity_name_check/PREDICTION.md. Three names per operation, so read,
+        # subscribe and write are each checked; each denial must name its member's pointer.
+        print("\nwildcard entity grants match valid entity names only")
+        component = write_component(root, "demo_wildcard", {
+            "schema_version": 1, "entities": {"read": ["binary_sensor.*"],
+                                              "subscribe": ["binary_sensor.*"],
+                                              "write": ["binary_sensor.*"]}})
+        wildcard = Manifest.load(component, root)
+        malformed = [
+            ("entity.read", "binary_sensor"), ("entity.read", "binary_sensor."),
+            ("entity.read", "binary_sensor.x.y"),
+            ("entity.subscribe", "binary_sensor.a\x00b"), ("entity.subscribe", "binary_sensor.Door"),
+            ("entity.subscribe", "binary_sensor.door\n"),
+            ("entity.write", "binary_sensor._door"), ("entity.write", "binary_sensor.door_"),
+            ("entity.write", "binary_sensor.a__b"),
+        ]
+        for operation, name in malformed:
+            member = operation.split(".", 1)[1]
+            decision = wildcard.decide({"op": operation, "entity": name})
+            check(f"{operation} {name!r} is DENIED",
+                  not decision.allowed and decision.clause == f"/permissions/entities/{member}",
+                  f"{'permit' if decision.allowed else 'deny'} · {decision.clause}", failures)
+        for label, expected, name in [
+                ("binary_sensor.door is permitted", True, "binary_sensor.door"),
+                ("binary_sensor.door_2 is permitted", True, "binary_sensor.door_2"),
+                ("lock.front_door is DENIED", False, "lock.front_door")]:
+            decision = wildcard.decide({"op": "entity.read", "entity": name})
+            check(label, decision.allowed is expected,
+                  f"{'permit' if decision.allowed else 'deny'} · {decision.clause}", failures)
 
         # ---- rejections, all at parse time ------------------------------------------
         print("\n§5.10.4, §5.10.5, §5.10.1  what is refused when the manifest is read")
