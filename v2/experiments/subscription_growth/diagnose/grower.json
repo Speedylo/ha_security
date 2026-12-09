@@ -1,0 +1,21 @@
+{
+ "host": "raspberrypi",
+ "started": "2026-12-09T21:13:50+0100",
+ "diagnose": {
+  "variant": "grower",
+  "subscribes": 2000,
+  "subscribe": {
+   "n": 2000,
+   "median_ms": 4.969,
+   "p95_ms": 8.998,
+   "max_ms": 12.548
+  },
+  "reads": null,
+  "mediator_error": null,
+  "pumps": 1886,
+  "calls": 3999,
+  "slow": [],
+  "chain_breaks": 0
+ },
+ "ended": "2026-12-09T21:14:00+0100"
+}

@@ -1,0 +1,39 @@
+{
+ "host": "raspberrypi",
+ "started": "2026-12-09T21:14:15+0100",
+ "diagnose": {
+  "variant": "both",
+  "first_refusal": {
+   "i": 2,
+   "answer": {
+    "error": "TimeoutError: timed out"
+   }
+  },
+  "subscribes": 2,
+  "subscribe": {
+   "n": 2,
+   "median_ms": 30030.792,
+   "p95_ms": 1.505,
+   "max_ms": 60060.078
+  },
+  "reads": {
+   "n": 8,
+   "median_ms": 5005.079,
+   "p95_ms": 5005.113,
+   "max_ms": 5005.116,
+   "answered": 2
+  },
+  "mediator_error": "PlatformLost: the connection to (A) failed: timed out",
+  "pumps": 1,
+  "calls": 3,
+  "slow": [
+   {
+    "what": "pump",
+    "t": 1796847285.255,
+    "ms": 30014.43
+   }
+  ],
+  "chain_breaks": 0
+ },
+ "ended": "2026-12-09T21:15:15+0100"
+}
