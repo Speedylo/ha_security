@@ -1,0 +1,1 @@
+FINDING K3 entity.read|entity:str:dots0:binary_sensor: wrong permission: {"op": "entity.read", "entity": "binary_sensor"}
