@@ -85,3 +85,33 @@ restarts caused by a lost connection.
 The neighbour and grower are `selftest_push` sandboxes, not spawned ones, so the sandbox's own cost
 is not included. One Home Assistant instance, minimal. G2's long names are an extreme choice; the
 point is whether the 4 MiB limit is reachable, not how a real integration would behave.
+
+## Amendment 1 (9 December 2026, before any harness or run): one mediator serves every sandbox
+
+**Correction (Younes).** The architecture has one mediator for every confined integration; it is the
+only process with a credential to Home Assistant. "Two layouts" above is wrong: `supervise.py` is the
+one long-running supervisor built so far, and it keeps **one** integration running ("for **one**
+integration", its docstring), which is a limit of that supervisor, not a second architecture. The
+experiments that run several integrations (`compat.py`, `endtoend.py`, `scale.py`) use one
+`Mediator()` for all of them, as the architecture says.
+
+**Consequences for the method and predictions.**
+
+- G1, S1 and S2 stand as written: they measure the architecture.
+- **G2 now runs in the shared layout**: the grower and the neighbour on one mediator with
+  `RealPlatform`, as in G1, and the grower sends the 900,000-character names. **S3 is replaced:**
+  once the list passes 4 MiB, within the first 5 long names, the connection to Home Assistant fails
+  and `PlatformLost` (a `RuntimeError`, outside `REQUEST_ERRORS`) leaves `Mediator.serve`: the
+  mediator stops serving **every** sandbox, and the neighbour's next read gets no answer. Refuted if
+  the connection survives a list over 4 MiB, or if the neighbour is still answered by the same
+  mediator after the loss.
+- **S4 is narrowed** to what exists: under `supervise.py` (one integration), the supervisor restarts
+  the grower after each loss and the cycle repeats for 5 minutes with no cut-off recorded. With one
+  mediator for every integration, each loss would stop all of them; no supervisor for several
+  integrations exists to show what happens next, and that gap is reported.
+- S5 (Home Assistant stays up) applies to both G2 runs. The `get_states` latency is still reported.
+
+**What it would mean, revised.** If S3 holds, one integration with a wildcard subscription can stop
+the mediator, and with it every confined integration, using permitted requests: the same effect as
+F33 ("one integration stops all"), by a route the F33 boundary does not cover, since `PlatformLost`
+is deliberately outside it.
