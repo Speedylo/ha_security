@@ -25,6 +25,7 @@ constructed by whichever branch decided, not looked up afterwards.
 from __future__ import annotations
 
 import json
+import re
 from collections.abc import Callable
 from dataclasses import dataclass, replace
 from enum import Enum
@@ -36,6 +37,16 @@ from .mediator import Decision
 from .sandbox import GrantRefused, reject_forbidden
 
 SCHEMA_VERSION = 1
+
+# Home Assistant's own rule for an entity name (`VALID_ENTITY_ID` in `homeassistant/core.py`,
+# 2026.8.3): two slugs of lowercase letters, digits and underscores, neither starting nor ending
+# with an underscore, no double underscore, joined by exactly one dot. Copied rather than imported,
+# because the mediator runs outside Home Assistant, and applied with `fullmatch`: Home Assistant's
+# `match` with `$` also accepts a trailing newline. Until 2026-12-09 a wildcard clause such as
+# `binary_sensor.*` also matched `binary_sensor` and `binary_sensor.x.y`, names no entity can have
+# (experiments/entity_name_check/PREDICTION.md).
+_SLUG = r"(?!_)[\da-z_]+(?<!_)"
+VALID_ENTITY_ID = re.compile(r"(?!.+__)" + _SLUG + r"\." + _SLUG)
 
 
 class Provenance(Enum):
@@ -427,6 +438,10 @@ class Manifest:
         target = self._target_of(operation, request)
         if target is None:
             return Decision(False, f"{operation} names no target", clause=pointer)
+        if capability == "entities" and not (isinstance(target, str)
+                                             and VALID_ENTITY_ID.fullmatch(target)):
+            # Before any clause is tried, so a wildcard can only ever cover real entity names.
+            return Decision(False, f"{target!r} is not a valid entity id", clause=pointer)
 
         if capability == "config_entries":
             allowed = clauses is True
