@@ -1,0 +1,53 @@
+55 mutants, 54 apply exactly once; not: ['M50']
+unmutated copy: exit 0 · 6/6 checks passed
+M52 applied:    exit 1 · 3/6 checks passed
+selftest_adversary               before=1        fixed=1         | 
+selftest_adversary_baseline      before=0        fixed=0         |        confined arm's block is now a comparison rather than an assertion.
+selftest_approval                before=0        fixed=0         | 20/20 checks passed
+selftest_audit                   before=0        fixed=0         |        tampering is detected, and the two chains fail independently.
+selftest_bridge                  before=1        fixed=1         | 
+selftest_bridge_types            before=2        fixed=2         | (A) is not running: python3 -m confine.house_a up --fresh
+selftest_c3                      before=0        fixed=0         |        reads behaviour and the manifest was never believed.
+selftest_channel                 before=1        fixed=1         |   ok    a frame shorter than its declared length is refused, even when what came is valid 
+selftest_commands                before=0        fixed=0         | 268/268 checks passed
+selftest_describe                before=0        fixed=0         |        shown at the same weight as the grants, and no digest is presented.
+selftest_display                 before=2        fixed=2         | (A) is not running: python3 -m confine.house_a up --fresh
+selftest_egress                  before=0        fixed=0         | 23/23 checks passed
+selftest_egress_sandboxed        before=2        fixed=2         | 
+selftest_egress_shim             before=0        fixed=0         | 7/7 checks passed
+selftest_fdpass                  before=1        fixed=1         | [  ok  ] 1b. a descriptor arrived — fd=7
+selftest_flood                   before=0        fixed=0         | 36/36 passed
+selftest_gc                      before=2        fixed=2         | 
+selftest_house_a                 before=0        fixed=0         | 4/4 checks passed
+selftest_install                 before=2        fixed=2         | 
+selftest_integrity               before=0        fixed=0         | 15/15 checks passed
+selftest_keep                    before=1        fixed=1         | FAIL  (A) is not up: run `python3 -m confine.house_a up` first
+selftest_local_tcp               before=0        fixed=0         | 17/17 checks passed
+selftest_netshape                before=0        fixed=0         | 13/13 checks passed
+selftest_policy                  before=0        fixed=0         |        configuration root is refused at parse time, and every decision names a clause.
+selftest_pump                    before=1        fixed=0          (the new test: fails before, passes after)  | 6/6 checks passed
+selftest_push                    before=0        fixed=0         | 28/28 checks passed
+selftest_queries                 before=0        fixed=0         | 49/49 checks passed
+selftest_reads                   before=2        fixed=2         | 
+selftest_real_house              before=2        fixed=2         | (A) is not running: python3 -m confine.house_a up --fresh
+selftest_real_platform           before=2        fixed=2         | (A) is not running: python3 -m confine.house_a up --fresh
+selftest_resources               before=0        fixed=0         |   8/8 — S9 bounds memory, processes, CPU and disk space; I/O bandwidth is not bounded (§7.
+selftest_socket_pinning          before=0        fixed=1          <-- differs  | 5/6 checks passed
+selftest_supervise               before=1        fixed=1         | FAIL  (A) is not up: run `python3 -m confine.house_a up` first
+selftest_t12                     before=0        fixed=0         | 33/33 checks passed
+selftest_udp                     before=0        fixed=0         | 29/29 checks passed
+selftest_ws                      before=0        fixed=0         | 9/9 checks passed
+self-tests whose result the fix changed, other than selftest_pump: 1
+
+Note added after the run (9 Dec 2026). selftest_socket_pinning was the one difference. It does not
+import RealPlatform or the mediator: it tests a kernel property with plain sockets. Rerun by hand:
+fixed code 1 pass, 2 fails (5/6); code before the fix (git archive 3786783) 4 fails out of 4 (5/6).
+The failing check expects the pinned peer to receive exactly "to-the-pinned-peer"; it received
+"to-the-pinned-peerelsewhere", i.e. both sends reached the pinned peer and arrived in one read
+(TCP joins them). The kernel property holds; the check is timing-dependent. Pre-existing, not
+caused by the fix, not fixed here.
+M50 not applying is the gap already reported with the entity-name fix (describe.py changed by F77,
+219d0ce), not this fix.
+
+Q2 HELD: selftest_pump 6/6 in each of 5 runs (q2_five_runs.txt); M52 killed (3/6); every other
+self-test's exit code unchanged, apart from the flaky socket-pinning check above.

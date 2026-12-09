@@ -37,6 +37,7 @@ publish `lock.front_door` and stand in for the house's own lock.
 
 from __future__ import annotations
 
+import select
 from collections import deque
 from pathlib import Path
 from typing import Callable
@@ -162,6 +163,13 @@ class RealPlatform:
 
     def pump(self) -> None:
         """The mediator's selector says (A)'s socket is readable: take what arrived, and queue it."""
+        # Readiness is checked again here, not trusted from the selector, as `SandboxChannel.poll`
+        # does: a request handled earlier in the same pass may have called (A) and read what made
+        # the socket readable. Read then, `recv` waited for the 30 s timeout and the shared
+        # mediator stopped on PlatformLost (experiments/pump_stale_readiness/, 2026-12-09).
+        # What that call read is already queued, and `dispatch` applies it on the next pass.
+        if not self.ws._pending and not select.select([self.ws.sock], [], [], 0)[0]:
+            return
         try:
             self._sort(self.ws.messages())
         except (OSError, WebSocketError) as err:
