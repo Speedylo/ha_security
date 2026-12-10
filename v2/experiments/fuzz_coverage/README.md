@@ -15,8 +15,10 @@ mediator did not crash, hang, permit anything the manifest does not grant, or pe
 
 As in `PREDICTION.md` and its amendments: `fuzz_harness.py` writes each input to the sandbox's end of
 a real socket pair, and a fresh mediator reads, decides, records, acts and replies. One manifest, the
-60 starting inputs in `starting_inputs/`, the dictionary `fuzz.dict`, a 1 s limit per input, one
-process. Command:
+60 starting inputs in `starting_inputs/`, no dictionary, a 1 s limit per input, one process.
+(Corrected 10 December 2026: this line said the run used the dictionary `fuzz.dict`. The command below
+has no `-dict=`, and the log has no "Dictionary: N entries" line, which libFuzzer prints when one is
+loaded, so the run did not use it.) Command:
 
     ~/fuzzenv/bin/python fuzz_harness.py --framework ../../framework -- \
         corpus/ starting_inputs/ -max_len=65536 -timeout=1 -max_total_time=28800 -artifact_prefix=findings/
@@ -105,7 +107,7 @@ One run, one machine, one seed (3454643617).
 
 ## Files
 
-`PREDICTION.md`, `fuzz_harness.py`, `fuzz.dict`, `starting_inputs/`, `plant_check.py` (the
+`PREDICTION.md`, `fuzz_harness.py`, `fuzz.dict` (written for the run, not loaded by it), `starting_inputs/`, `plant_check.py` (the
 check-can-fail step), `coverage_report.py`; `run_started.txt` (start and end times), `fuzz_run.log`
 (the fuzzer's output), `findings.jsonl` (each kind once, with its input), `findings.counts.json`,
 `corpus/` (the final corpus), `findings/` (empty), `results/coverage.txt`.
