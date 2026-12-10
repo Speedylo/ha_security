@@ -1,0 +1,7 @@
+14:19:14  supervising demo_subscribe, demo_flood; durable log /home/younes/r2exp/recbounds-20261210/clone/v2/experiments/subscription_growth/results/run4/s4_audit/decisions-20261210T141914-21382.jsonl; Ctrl-C to stop
+14:19:14  demo_subscribe started (run 1, pid 21396)
+14:19:14  demo_subscribe run 1 folder /tmp/supervise-dwwm7ltw/.confine/demo_subscribe-start1
+14:19:14  demo_flood started (run 1, pid 21402)
+14:19:14  demo_flood run 1 folder /tmp/supervise-dwwm7ltw/.confine/demo_flood-start1
+14:19:17  demo_subscribe cut off by the mediator; killing its sandbox
+14:24:14  stopped
