@@ -238,7 +238,7 @@ class Integration:
                            str(HERE / "egress_shim.py"): "/sandbox/egress_shim.py",
                            str(spec_file): "/sandbox/spec.json", str(self.deps): DEPS},
             env={"PYTHONPATH": DEPS})
-        platform_deps = Path.home() / "r2exp/platform-deps"
+        platform_deps = self.supervisor.platform_deps
         if platform_deps.is_dir():
             spec.runtime_files[str(platform_deps)] = PLATFORM_DEPS
             spec.env["PYTHONPATH"] = f"{DEPS}:{PLATFORM_DEPS}"
@@ -309,7 +309,8 @@ class Supervisor:
     """One mediator, one connection to (A), one durable log, for every integration given."""
 
     def __init__(self, components: list[tuple[Path, dict, Path | None]], python: Path,
-                 audit_dir: Path, hours: float, approvals: Path | None = None) -> None:
+                 audit_dir: Path, hours: float, approvals: Path | None = None,
+                 platform_deps: Path | None = None) -> None:
         # F57: an integration runs from a copy in a temporary directory, whose own configuration
         # root holds no approvals, so the approvals are read from the original's root, where
         # `describe --approve` writes them, unless another file is named. One file for the
@@ -317,6 +318,9 @@ class Supervisor:
         self.approvals = approvals or components[0][0].parent.parent / DEFAULT_LOG
         self.python = python
         self.hours = hours
+        #: The packages Home Assistant's own components need, mounted read-only in every sandbox
+        #: when the directory exists (default as before; `--platform-deps` names another).
+        self.platform_deps = platform_deps or Path.home() / "r2exp/platform-deps"
         self.delegation = Delegation.discover()
         self.root = Path(tempfile.mkdtemp(prefix="supervise-"))
         self.integrations: dict[str, Integration] = {}
@@ -551,6 +555,9 @@ def main() -> int:
                     help=f"where what the integration stores is kept between starts, once per "
                          f"--component in the same order (F59; "
                          f"default: <the component's config root>/{KEPT_ROOT}/<domain>)")
+    ap.add_argument("--platform-deps", type=Path,
+                    help="the packages Home Assistant's own components need, mounted in every "
+                         "sandbox if present (default: ~/r2exp/platform-deps)")
     args = ap.parse_args()
     components = [c.resolve() for c in args.component]
     domains = [c.name for c in components]
@@ -576,7 +583,8 @@ def main() -> int:
     try:
         supervisor = Supervisor([(c, json.loads(p), k)
                                  for c, p, k in zip(components, permissions, keeps)],
-                                args.python, args.audit_dir, args.hours, args.approvals)
+                                args.python, args.audit_dir, args.hours, args.approvals,
+                                args.platform_deps)
     except PredecessorsRemain as err:
         say(str(err))
         return 1
