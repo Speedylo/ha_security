@@ -1,0 +1,152 @@
+20:37:16  supervising demo_subscribe; durable log /home/younes/r2exp/subgrowth-20261209/clone/v2/experiments/subscription_growth/results/s4_audit/decisions-20261209T203716-38460.jsonl; Ctrl-C to stop
+20:37:16  demo_subscribe started (run 1, pid 38474)
+20:37:16  demo_subscribe run 1 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start1
+20:37:19  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+20:37:24  the house's Home Assistant is back; starting demo_subscribe again
+20:37:24  demo_subscribe started (run 2, pid 38490)
+20:37:24  demo_subscribe run 2 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start2
+20:37:27  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+20:37:32  the house's Home Assistant is back; starting demo_subscribe again
+20:37:32  demo_subscribe started (run 3, pid 38516)
+20:37:32  demo_subscribe run 3 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start3
+20:37:35  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+20:37:40  the house's Home Assistant is back; starting demo_subscribe again
+20:37:40  demo_subscribe started (run 4, pid 38531)
+20:37:40  demo_subscribe run 4 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start4
+20:37:43  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+20:37:48  the house's Home Assistant is back; starting demo_subscribe again
+20:37:48  demo_subscribe started (run 5, pid 38546)
+20:37:48  demo_subscribe run 5 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start5
+20:37:51  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+20:37:56  the house's Home Assistant is back; starting demo_subscribe again
+20:37:56  demo_subscribe started (run 6, pid 38562)
+20:37:56  demo_subscribe run 6 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start6
+20:37:59  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+20:38:04  the house's Home Assistant is back; starting demo_subscribe again
+20:38:04  demo_subscribe started (run 7, pid 38578)
+20:38:04  demo_subscribe run 7 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start7
+20:38:07  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+20:38:12  the house's Home Assistant is back; starting demo_subscribe again
+20:38:12  demo_subscribe started (run 8, pid 38593)
+20:38:12  demo_subscribe run 8 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start8
+20:38:15  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+20:38:20  the house's Home Assistant is back; starting demo_subscribe again
+20:38:21  demo_subscribe started (run 9, pid 38609)
+20:38:21  demo_subscribe run 9 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start9
+20:38:23  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+20:38:28  the house's Home Assistant is back; starting demo_subscribe again
+20:38:28  demo_subscribe started (run 10, pid 38634)
+20:38:28  demo_subscribe run 10 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start10
+20:38:31  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+20:38:36  the house's Home Assistant is back; starting demo_subscribe again
+20:38:37  demo_subscribe started (run 11, pid 38650)
+20:38:37  demo_subscribe run 11 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start11
+20:38:39  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+20:38:44  the house's Home Assistant is back; starting demo_subscribe again
+20:38:45  demo_subscribe started (run 12, pid 38668)
+20:38:45  demo_subscribe run 12 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start12
+20:38:48  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+20:38:53  the house's Home Assistant is back; starting demo_subscribe again
+20:38:53  demo_subscribe started (run 13, pid 38684)
+20:38:53  demo_subscribe run 13 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start13
+20:38:56  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+20:39:01  the house's Home Assistant is back; starting demo_subscribe again
+20:39:01  demo_subscribe started (run 14, pid 38699)
+20:39:01  demo_subscribe run 14 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start14
+20:39:04  the house's Home Assistant went away (the connection to (A) failed: [Errno 32] Broken pipe); demo_subscribe is stopped until it is back
+20:39:09  the house's Home Assistant is back; starting demo_subscribe again
+20:39:09  demo_subscribe started (run 15, pid 38717)
+20:39:09  demo_subscribe run 15 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start15
+20:39:12  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+20:39:17  the house's Home Assistant is back; starting demo_subscribe again
+20:39:17  demo_subscribe started (run 16, pid 38782)
+20:39:17  demo_subscribe run 16 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start16
+20:39:20  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+20:39:25  the house's Home Assistant is back; starting demo_subscribe again
+20:39:25  demo_subscribe started (run 17, pid 38807)
+20:39:25  demo_subscribe run 17 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start17
+20:39:28  the house's Home Assistant went away (the connection to (A) failed: [Errno 32] Broken pipe); demo_subscribe is stopped until it is back
+20:39:33  the house's Home Assistant is back; starting demo_subscribe again
+20:39:33  demo_subscribe started (run 18, pid 38823)
+20:39:33  demo_subscribe run 18 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start18
+20:39:36  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+20:39:41  the house's Home Assistant is back; starting demo_subscribe again
+20:39:41  demo_subscribe started (run 19, pid 38838)
+20:39:41  demo_subscribe run 19 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start19
+20:39:44  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+20:39:49  the house's Home Assistant is back; starting demo_subscribe again
+20:39:49  demo_subscribe started (run 20, pid 38853)
+20:39:49  demo_subscribe run 20 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start20
+20:39:52  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+20:39:57  the house's Home Assistant is back; starting demo_subscribe again
+20:39:57  demo_subscribe started (run 21, pid 38869)
+20:39:57  demo_subscribe run 21 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start21
+20:40:00  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+20:40:05  the house's Home Assistant is back; starting demo_subscribe again
+20:40:05  demo_subscribe started (run 22, pid 38884)
+20:40:05  demo_subscribe run 22 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start22
+20:40:08  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+20:40:13  the house's Home Assistant is back; starting demo_subscribe again
+20:40:13  demo_subscribe started (run 23, pid 38900)
+20:40:13  demo_subscribe run 23 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start23
+20:40:16  the house's Home Assistant went away (the connection to (A) failed: [Errno 32] Broken pipe); demo_subscribe is stopped until it is back
+20:40:21  the house's Home Assistant is back; starting demo_subscribe again
+20:40:21  demo_subscribe started (run 24, pid 38925)
+20:40:21  demo_subscribe run 24 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start24
+20:40:24  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+20:40:29  the house's Home Assistant is back; starting demo_subscribe again
+20:40:29  demo_subscribe started (run 25, pid 38940)
+20:40:29  demo_subscribe run 25 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start25
+20:40:32  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+20:40:37  the house's Home Assistant is back; starting demo_subscribe again
+20:40:37  demo_subscribe started (run 26, pid 38955)
+20:40:37  demo_subscribe run 26 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start26
+20:40:40  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+20:40:45  the house's Home Assistant is back; starting demo_subscribe again
+20:40:45  demo_subscribe started (run 27, pid 38970)
+20:40:45  demo_subscribe run 27 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start27
+20:40:48  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+20:40:53  the house's Home Assistant is back; starting demo_subscribe again
+20:40:53  demo_subscribe started (run 28, pid 38985)
+20:40:53  demo_subscribe run 28 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start28
+20:40:56  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+20:41:01  the house's Home Assistant is back; starting demo_subscribe again
+20:41:01  demo_subscribe started (run 29, pid 39000)
+20:41:01  demo_subscribe run 29 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start29
+20:41:04  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+20:41:09  the house's Home Assistant is back; starting demo_subscribe again
+20:41:09  demo_subscribe started (run 30, pid 39015)
+20:41:09  demo_subscribe run 30 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start30
+20:41:12  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+20:41:17  the house's Home Assistant is back; starting demo_subscribe again
+20:41:17  demo_subscribe started (run 31, pid 39042)
+20:41:17  demo_subscribe run 31 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start31
+20:41:20  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+20:41:25  the house's Home Assistant is back; starting demo_subscribe again
+20:41:25  demo_subscribe started (run 32, pid 39057)
+20:41:25  demo_subscribe run 32 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start32
+20:41:28  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+20:41:33  the house's Home Assistant is back; starting demo_subscribe again
+20:41:33  demo_subscribe started (run 33, pid 39072)
+20:41:33  demo_subscribe run 33 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start33
+20:41:36  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+20:41:41  the house's Home Assistant is back; starting demo_subscribe again
+20:41:41  demo_subscribe started (run 34, pid 39087)
+20:41:41  demo_subscribe run 34 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start34
+20:41:44  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+20:41:49  the house's Home Assistant is back; starting demo_subscribe again
+20:41:49  demo_subscribe started (run 35, pid 39102)
+20:41:49  demo_subscribe run 35 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start35
+20:41:52  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+20:41:57  the house's Home Assistant is back; starting demo_subscribe again
+20:41:57  demo_subscribe started (run 36, pid 39117)
+20:41:57  demo_subscribe run 36 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start36
+20:42:00  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+20:42:05  the house's Home Assistant is back; starting demo_subscribe again
+20:42:05  demo_subscribe started (run 37, pid 39133)
+20:42:05  demo_subscribe run 37 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start37
+20:42:08  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+20:42:13  the house's Home Assistant is back; starting demo_subscribe again
+20:42:13  demo_subscribe started (run 38, pid 39150)
+20:42:13  demo_subscribe run 38 folder /tmp/supervise-demo_subscribe-119yuxpg/.confine/demo_subscribe-start38
+20:42:16  stopped
