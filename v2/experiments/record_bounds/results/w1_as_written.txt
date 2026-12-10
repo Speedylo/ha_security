@@ -1,0 +1,29 @@
+
+R1 — a refused subscribe for a 900,000-character name
+
+  FAIL  the record is under 16 KiB  — 1,800,650 bytes
+  FAIL  its target is a prefix, the length and the digest  — a str
+
+R2 — a refused service call for a 500,000-character service
+
+  FAIL  the record is under 16 KiB  — 1,000,635 bytes
+  ok    its reason is at most 1,100 characters  — 49 characters
+
+R3, R4 — controls
+
+  ok    (control) an ordinary refusal records its target exactly  — lock.front_door · nothing is declared at /permissions/entities/read
+  ok    (control) a 1,024-character name is recorded exactly  — str
+
+R5 — huge refusals as fast as they are answered
+
+  ok    the sandbox is cut off  — after 99 sent, 3.5 s
+  FAIL  and the whole log is under 5 MB  — 182,875,359 bytes
+
+R6, R7 — the record as a whole
+
+  ok    (control) the chain verifies and reconciles with memory
+  ok    every in-memory reason and claimed identity is at most 1,100 characters  — longest 69
+
+6/10 checks passed
+exit=1
+15c845f18a153b121421f905c7f7280ade70abed
