@@ -1,0 +1,17 @@
+start 2026-12-10T11:48:38+01:00 uptime up 1 hour, 2 minutes commit e3f986f807fa5acd8f15848c2a477b1424236368 dirty=0 host raspberrypi kernel 6.12.47+rpt-rpi-2712 arch aarch64
+6e63f7216c030a71a58b94ac3a5c122bd7ac1a86aefd13bef00d002faa068a85  supervise.py
+b19c124982df15302b52f876a746250fbab149e775cd88a34b3e2c4eaef2fec9  selftest_supervise_multi.py
+house_a_down exit=0 seconds=1 2026-12-10T11:48:40+01:00
+house_a_up exit=0 seconds=5 2026-12-10T11:48:45+01:00
+preflight exit=0 seconds=0 2026-12-10T11:48:45+01:00
+multi_1 exit=0 seconds=19 2026-12-10T11:49:04+01:00
+multi_2 exit=0 seconds=20 2026-12-10T11:49:24+01:00
+suites_1 exit=0 seconds=310 2026-12-10T11:54:34+01:00
+suites_2 exit=0 seconds=301 2026-12-10T11:59:35+01:00
+suites_1 failed=0 of 38
+suites_2 failed=0 of 38
+attacks_1   BLOCKED 28   DENY 8   EMPTY 11   PERMIT 1
+attacks_2   BLOCKED 28   DENY 8   EMPTY 11   PERMIT 1
+dirty after=0
+end 2026-12-10T11:59:35+01:00
+ALLDONE

@@ -1,0 +1,14 @@
+
+1 — one supervisor starts both, on one mediator
+
+  ok    demo_flood's sandbox started  — pid 2751
+  ok    demo_stubborn's sandbox started  — pid 2757
+  ok    two processes
+  ok    each in its own cgroup, named for this supervisor  — /sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/sup-demo_flood-2737-1, /sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/sup-demo_stubborn-2737-1
+  FAIL  both integrations have published their switch
+
+  stopped at: both integrations have published their switch
+
+  logs: /tmp/selftest-supervise-multi-c5ak56rv
+
+4/5 checks passed

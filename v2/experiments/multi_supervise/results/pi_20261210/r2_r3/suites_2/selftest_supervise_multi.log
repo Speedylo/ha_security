@@ -1,0 +1,65 @@
+
+1 — one supervisor starts both, on one mediator
+
+  ok    demo_flood's sandbox started  — pid 7196
+  ok    demo_stubborn's sandbox started  — pid 7202
+  ok    two processes
+  ok    each in its own cgroup, named for this supervisor  — /sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/sup-demo_flood-7182-1, /sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/sup-demo_stubborn-7182-1
+  ok    both integrations have published their switch
+  ok    one durable log holds both  — 1 file(s)
+
+2 — demo_stubborn is cut off; demo_flood is still served (M89)
+
+  ok    the supervisor is told
+  ok    demo_stubborn's process is gone  — pid 7202
+  ok    and its cgroup
+  ok    demo_flood was not touched: same process, same cgroup
+  ok    a press to demo_flood after the cut-off is decided by the same mediator  — 0 -> 1
+  ok    and demo_flood's sandbox is still running  — pid 7196
+
+3 — demo_stubborn's Repairs issue is submitted; only demo_stubborn starts again
+
+  ok    the house shows its Repairs issue
+  ok    the fix flow completes  — create_entry
+  ok    demo_stubborn run 2 started  — pid 7226
+  ok    demo_flood is the same process
+  ok    the log holds one cut-off and one reinstatement, both for it
+
+4 — (A) restarts; both come back under the same supervisor (M90)
+
+  ok    the supervisor saw (A) go
+  ok    demo_flood started again
+  ok    demo_stubborn started again
+  ok    both running, new processes  — demo_flood 7253, demo_stubborn 7259
+  ok    the same supervisor process
+
+5 — demo_flood's sandbox exits by itself; it is not restarted, demo_stubborn runs on
+
+  ok    the supervisor reports it
+  ok    and starts nothing in its place
+  ok    demo_stubborn still running  — pid 7259
+
+6 — it stops cleanly
+
+  ok    it says it stopped
+  ok    no cgroup of either is left
+
+7 — demo_stubborn not approved: demo_flood runs, demo_stubborn waits for Allow
+
+  ok    demo_flood started  — pid 7281
+  ok    demo_stubborn not started
+  ok    (A) shows demo_stubborn's not_started issue
+  ok    Allow and start: it starts  — create_entry, pid 7294
+  ok    demo_flood is the same process
+  ok    and the issue is gone
+
+8 — the same integration named twice is refused
+
+  ok    the supervisor exits
+  ok    with an error, having started nothing  — exit 2
+  ok    decisions-20261210T115849-7182.jsonl: no sequence, link or hash break
+  ok    decisions-20261210T115907-7268.jsonl: no sequence, link or hash break
+
+  logs: /tmp/selftest-supervise-multi-8ac1zp2g
+
+37/37 checks passed
