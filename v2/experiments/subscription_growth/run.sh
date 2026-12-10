@@ -2,7 +2,7 @@
 # Subscription growth on the Pi (PREDICTION.md with amendments 1 and 2). Run from this directory, with no
 # other experiment using (A). Results in results/run2/; the supervisor's audit in results/run2/s4_audit/.
 set -u
-here=$(cd "$(dirname "$0")" && pwd); fw="$here/../../framework"; out="$here/results/run2"; mkdir "$out" || exit 2   # a fresh directory; run 1 is kept beside it
+here=$(cd "$(dirname "$0")" && pwd); fw="$here/../../framework"; out="$here/results/${RUN:-run2}"; mkdir "$out" || exit 2   # a fresh directory; earlier runs are kept beside it
 P=~/r2exp/ha314/bin/python; S="$out/summary.txt"; : > "$S"
 echo "start $(date -Is) commit $(git -C "$here" rev-parse HEAD) dirty=$(git -C "$here" status --porcelain | wc -l) host $(hostname)" >> "$S"
 ha() { (cd "$fw" && python3 -m confine.house_a "$@"); }

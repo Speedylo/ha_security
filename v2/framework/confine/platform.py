@@ -52,6 +52,16 @@ class PlatformRefused(Exception):
     """
 
 
+def _wildcard(manifest, pointer: str | None) -> bool:
+    """Whether the clause at `pointer` (`/permissions/entities/<member>/<n>`) is `domain.*`."""
+    parts = (pointer or "").strip("/").split("/")
+    if len(parts) != 4 or parts[0] != "permissions" or not parts[3].isdigit():
+        return False
+    clauses = manifest.permissions.get(parts[1], {}).get(parts[2], [])
+    index = int(parts[3])
+    return index < len(clauses) and str(clauses[index]).endswith(".*")
+
+
 def _refusable(act: Callable[[], Decision], clause: str | None) -> Callable[[], Decision]:
     def run() -> Decision:
         try:
@@ -285,6 +295,12 @@ class ActingPolicy:
             entity_id = request.get("entity") or ""
 
             def watch() -> Decision:
+                # Fix B (experiments/subscription_bounds/PREDICTION.md): under a wildcard
+                # clause the house must have the entity, so the subscription cannot grow past
+                # what exists. Refused here, it is recorded and counts toward the flood cut-off.
+                if _wildcard(manifest, decision.clause) and platform.read(entity_id)[0] is None:
+                    return Decision(False, f"{entity_id} matches a wildcard grant, but no such "
+                                           f"entity exists in the house", clause=decision.clause)
                 platform.watch(entity_id)
                 return decision
             return Decision(True, decision.reason, decision.clause,

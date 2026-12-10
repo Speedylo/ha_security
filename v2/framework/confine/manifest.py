@@ -47,6 +47,11 @@ SCHEMA_VERSION = 1
 # (experiments/entity_name_check/PREDICTION.md).
 _SLUG = r"(?!_)[\da-z_]+(?<!_)"
 VALID_ENTITY_ID = re.compile(r"(?!.+__)" + _SLUG + r"\." + _SLUG)
+# And Home Assistant's own limit on its length (`MAX_LENGTH_STATE_ENTITY_ID` in
+# `homeassistant/const.py`, 2026.8.3). Until 2026-12-10 a name was limited only by the 1 MiB frame,
+# and five valid names of 900,000 characters under `binary_sensor.*` ended the mediator's
+# connection to Home Assistant (experiments/subscription_bounds/PREDICTION.md, fix A).
+MAX_ENTITY_ID_LENGTH = 255
 
 
 class Provenance(Enum):
@@ -442,6 +447,9 @@ class Manifest:
                                              and VALID_ENTITY_ID.fullmatch(target)):
             # Before any clause is tried, so a wildcard can only ever cover real entity names.
             return Decision(False, f"{target!r} is not a valid entity id", clause=pointer)
+        if capability == "entities" and len(target) > MAX_ENTITY_ID_LENGTH:
+            return Decision(False, f"an entity id of {len(target)} characters is longer than "
+                                   f"Home Assistant's {MAX_ENTITY_ID_LENGTH}", clause=pointer)
 
         if capability == "config_entries":
             allowed = clauses is True
