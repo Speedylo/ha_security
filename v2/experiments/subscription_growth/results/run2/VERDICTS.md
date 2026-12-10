@@ -19,8 +19,8 @@ and 2: `../../PREDICTION.md`. Every prediction held.
   that period were not answered. In S4 the loss came about 3 s after each start instead.
 - **Memory (G3):** the G1 harness process went from 32.6 MB at n = 100 to 40.6 MB at n = 10,000.
 - **The log grows with the names:** S4's one decision log is 318 MB after 5 minutes (185 permitted
-  subscribes of 900,000-character names, each recorded with its name). It is kept on the Pi
-  (`~/r2exp/subgrowth2-20261210/`), not here; `s4_audit_summary.txt` counts its records and
+  subscribes of 900,000-character names, each recorded with its name). It was kept on the Pi
+  (`~/r2exp/subgrowth2-20261210/`), not here, until 10 December 2026, when it was deleted to free space; `s4_audit_summary.txt` counts its records and
   checks its chain (0 breaks).
 
 ## What it means (amendment 1's terms)

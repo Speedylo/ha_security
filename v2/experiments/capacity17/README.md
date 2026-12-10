@@ -55,5 +55,6 @@ integration doing work would use more. One device, one boot, three rounds back t
 ## Files
 
 `run.sh` (driver), `results/summary.txt` (exit codes and times), `results/count{6,17}_r{1,2,3}.json`
-and `.log` (per-sandbox readings), `results/house_a_after_*.log`. A copy is on the Pi in
-`~/r2exp/cap17-20261208/v2/experiments/capacity17/`.
+and `.log` (per-sandbox readings), `results/house_a_after_*.log`. A copy was on the Pi in
+`~/r2exp/cap17-20261208/v2/experiments/capacity17/` until 10 December 2026, when it was deleted to
+free space.

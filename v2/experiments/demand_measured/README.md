@@ -99,4 +99,4 @@ directory) does not affect the result.
 ## Files
 
 `demand_rate.py`, `analyse.py`; `results/demand.json` (first pass), `results/demand_sub.json`
-(subscribe pass), `results/run*.log`. A copy of the run is on the Pi in `~/r2exp/demand-20261206/`.
+(subscribe pass), `results/run*.log`. A copy of the run was kept on the Pi in `~/r2exp/demand-20261206/` until 10 December 2026, when it was deleted to free space; everything above is committed here.

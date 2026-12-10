@@ -1,4 +1,4 @@
-s4_audit (kept on the Pi only: 1,161,449,053 bytes, one decision log; listing in s4_audit_listing.txt)
+s4_audit (1,161,449,053 bytes, one decision log; listing in s4_audit_listing.txt. Deleted from the Pi on 10 December 2026 to free its disk, with Younes's approval; these counts are what remains)
 Counted on the Pi on 10 December 2026; records grouped by kind, integration, op, allowed, reason:
     645 records, 1,107.6 MB  decision demo_subscribe entity.subscribe refused
                              "an entity id of 900014 characters is longer than Home Assistant's 255"
