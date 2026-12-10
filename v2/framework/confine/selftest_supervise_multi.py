@@ -127,10 +127,17 @@ def steps(python: Path, work: Path, runs: list[MultiRun]) -> None:
     check("and its cgroup", wait(lambda: not groups[STUB].exists(), 15))
     check(f"{FLOOD} was not touched: same process, same cgroup",
           alive(flood1) and groups[FLOOD].is_dir() and f"{FLOOD} cut off" not in sup.text())
-    before = sup.publishes(FLOOD)
+    # Turned off while off, the switch's state does not change, so nothing is published (the
+    # sandbox publishes on `state_changed`); turned on, it would flood and be cut off too. What
+    # shows the mediator still serves it is the press decided and recorded for it (amendment 1).
+    def commands() -> int:
+        return sum(1 for r in sup.records() if r.get("op") == "entity.command"
+                   and r.get("allowed") and r.get("integration") == FLOOD)
+    before = commands()
     press(switch_of(FLOOD), "turn_off")
-    check(f"a press to {FLOOD} after the cut-off is decided and published",
-          sup.published(FLOOD, before + 1, 30), f"{before} -> {sup.publishes(FLOOD)}")
+    check(f"a press to {FLOOD} after the cut-off is decided by the same mediator",
+          wait(lambda: commands() > before, 30), f"{before} -> {commands()}")
+    check(f"and {FLOOD}'s sandbox is still running", alive(flood1), f"pid {flood1}")
 
     print(f"\n3 — {STUB}'s Repairs issue is submitted; only {STUB} starts again\n")
     check("the house shows its Repairs issue", wait(lambda: bool(issue(STUB)), 15))

@@ -66,3 +66,19 @@ blocks its own event loop, so only a kill stops it).
 Two integrations, not many; their memory and latency are measured elsewhere (17 sandboxes,
 `experiments/capacity17/`). The subscription-growth runs are not part of this; S4 is rerun under
 this supervisor afterwards, with its own amendment.
+
+## Amendment 1 (10 December 2026, after development runs, before the R2 runs)
+
+**What happened before this.** The first runs of the changed code on the Pi failed at step 1:
+the integration started first never published. Both shared the supervisor's temporary root, and
+each launch wrote its sandbox spec to `root/spec.json`; the second launch overwrote it before the
+first sandbox read it, so that sandbox set up the other's domain. Fixed in `61ac98f` (one spec file
+per integration). A defect of the change, found by the test; recorded here, not a prediction.
+
+**Step 2's last check is changed.** It asked that a press to `demo_flood` after the other's
+cut-off be "decided and published". The press was decided (an allowed `entity.command` for
+`demo_flood` in the log) and nothing was published, because the switch was turned off while off:
+the sandbox publishes on Home Assistant's `state_changed`, which an unchanged state does not fire.
+Turning it on instead would make it flood and be cut off too. The check is now: the press is
+decided and recorded for `demo_flood` by the same mediator, and its sandbox is still running.
+R1–R4 are otherwise unchanged.
