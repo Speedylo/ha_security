@@ -1,0 +1,42 @@
+13:45:22  supervising demo_subscribe, demo_flood; durable log /home/younes/r2exp/subbounds-20261210/clone/v2/experiments/subscription_growth/results/run3/s4_audit/decisions-20261210T134522-17263.jsonl; Ctrl-C to stop
+13:45:22  demo_subscribe started (run 1, pid 17277)
+13:45:22  demo_subscribe run 1 folder /tmp/supervise-3oucthf4/.confine/demo_subscribe-start1
+13:45:23  demo_flood started (run 1, pid 17283)
+13:45:23  demo_flood run 1 folder /tmp/supervise-3oucthf4/.confine/demo_flood-start1
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/younes/r2exp/subbounds-20261210/clone/v2/framework/confine/supervise.py", line 595, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/younes/r2exp/subbounds-20261210/clone/v2/framework/confine/supervise.py", line 588, in main
+    supervisor.run()
+    ~~~~~~~~~~~~~~^^
+  File "/home/younes/r2exp/subbounds-20261210/clone/v2/framework/confine/supervise.py", line 427, in run
+    self.mediator.serve(timeout=0.5, until=time.monotonic() + 0.5)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/younes/r2exp/subbounds-20261210/clone/v2/framework/confine/mediator.py", line 850, in serve
+    self._handle_ready(fd)
+    ~~~~~~~~~~~~~~~~~~^^^^
+  File "/home/younes/r2exp/subbounds-20261210/clone/v2/framework/confine/mediator.py", line 1145, in _handle_ready
+    self._record(identity, request, decision)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/younes/r2exp/subbounds-20261210/clone/v2/framework/confine/mediator.py", line 1107, in _record
+    self.log.decision(self._runs.get(identity, ""), identity, request,
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                      decision.allowed, decision.clause, decision.reason)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/younes/r2exp/subbounds-20261210/clone/v2/framework/confine/audit.py", line 382, in decision
+    return self._append({
+           ~~~~~~~~~~~~^^
+        "kind": "decision", "run": run_id, "integration": identity,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        "allowed": allowed, "clause": clause, "reason": reason,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    })
+    ^^
+  File "/home/younes/r2exp/subbounds-20261210/clone/v2/framework/confine/audit.py", line 283, in _append
+    line = line[handle.write(line):]
+                ~~~~~~~~~~~~^^^^^^
+OSError: [Errno 28] No space left on device

@@ -1,0 +1,9 @@
+start 2026-12-10T13:42:04+01:00 commit 4f9b85fee2eccc4947952ecf48c0c00fa47df167 dirty=1 host raspberrypi
+growth exit=0 2026-12-10T13:44:16+01:00
+s4 work /home/younes/r2exp/subgrowth-s4-mjwf
+s4 poller pid 17248
+supervise exit=1 2026-12-10T13:47:08+01:00
+poller exit=0 2026-12-10T13:51:23+01:00
+house_a up
+end 2026-12-10T13:51:23+01:00
+ALLDONE

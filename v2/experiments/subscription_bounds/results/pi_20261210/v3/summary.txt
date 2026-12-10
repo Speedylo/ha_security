@@ -1,0 +1,16 @@
+start 2026-12-10T13:31:39+01:00 uptime up 2 hours, 45 minutes commit 4f9b85fee2eccc4947952ecf48c0c00fa47df167 dirty=0 host raspberrypi kernel 6.12.47+rpt-rpi-2712 arch aarch64
+429521ba0139bc912abfd2c8bc42fbd002af2064098a3c0f474c35b7811683a9  manifest.py
+8f1d85d57ca5fb382344153cf82306a6277ea5bb9a92972a4fe46784a74b08bb  platform.py
+74dea2af8b2480a56c0292f1dbc6967b29c6a951abd54b2b6dcbfa710e3bab6c  selftest_subscribe_bounds.py
+house_a_down exit=0 seconds=1 2026-12-10T13:31:41+01:00
+house_a_up exit=0 seconds=5 2026-12-10T13:31:46+01:00
+preflight exit=0 seconds=0 2026-12-10T13:31:46+01:00
+suites_1 exit=0 seconds=315 2026-12-10T13:37:01+01:00
+suites_2 exit=0 seconds=303 2026-12-10T13:42:04+01:00
+suites_1 failed=0 of 39
+suites_2 failed=0 of 39
+attacks_1   BLOCKED 28   DENY 8   EMPTY 11   PERMIT 1
+attacks_2   BLOCKED 28   DENY 8   EMPTY 11   PERMIT 1
+dirty after=0
+end 2026-12-10T13:42:04+01:00
+ALLDONE

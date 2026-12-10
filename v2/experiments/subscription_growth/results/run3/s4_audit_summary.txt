@@ -1,0 +1,9 @@
+s4_audit (kept on the Pi only: 1,161,449,053 bytes, one decision log; listing in s4_audit_listing.txt)
+Counted on the Pi on 10 December 2026; records grouped by kind, integration, op, allowed, reason:
+    645 records, 1,107.6 MB  decision demo_subscribe entity.subscribe refused
+                             "an entity id of 900014 characters is longer than Home Assistant's 255"
+      1                      run demo_subscribe
+      1                      run demo_flood
+      1                      decision demo_flood entity.publish permitted ("its own entity")
+No cutoff record. The supervisor stopped at 13:47:08 with OSError: [Errno 28] No space left on device,
+raised by AuditLog._append while recording the next refusal (s4_supervise.log).
