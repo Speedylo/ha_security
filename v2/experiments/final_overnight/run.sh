@@ -38,6 +38,23 @@ kind_suites() {  # $1 log dir: as run_kind_mutants.sh, (A) fresh from the (mutat
     echo "bridge_types exit=$?" >> "$1/summary.txt" )
 }
 
+own_tmp() {  # $1 family, $2 mutant id: a fresh /tmp/mutfinal-<family>-<id> as TMPDIR, after a space check
+  local free_root free_tmp; free_root=$(df --output=avail / | tail -1); free_tmp=$(df --output=avail /tmp | tail -1)
+  if [ "$free_root" -lt 1048576 ] || [ "$free_tmp" -lt 1048576 ]; then
+    echo "STOPPED before $1/$2: free / ${free_root} KB, /tmp ${free_tmp} KB (under 1 GB) $(date -Is)" >> "$RUN"; echo ALLDONE >> "$RUN"; exit 4
+  fi
+  export TMPDIR="/tmp/mutfinal-$1-$2"; mkdir "$TMPDIR" || { echo "STOPPED: $TMPDIR exists" >> "$RUN"; echo ALLDONE >> "$RUN"; exit 5; }
+}
+
+clear_tmp() {  # deletes exactly the folder own_tmp made, and nothing whose name is not that form
+  case "$TMPDIR" in
+    /tmp/mutfinal-core-M[0-9][0-9]|/tmp/mutfinal-core-M[0-9][0-9][a-c]|/tmp/mutfinal-kinds-M[0-9][0-9]|/tmp/mutfinal-kinds-M[0-9][0-9]b)
+      chmod -R u+rwx -- "$TMPDIR" 2>/dev/null; rm -rf -- "$TMPDIR" ;;
+    *) echo "clear_tmp refused: $TMPDIR" >> "$RUN" ;;
+  esac
+  unset TMPDIR
+}
+
 line() {  # $1 label, $2 log dir
   echo "$1 failed=$(grep -c 'exit=[1-9]' "$2/summary.txt") of $(grep -c 'exit=' "$2/summary.txt") $(date -Is) first: $(grep -l 'FAIL\|Error' "$2"/*.log 2>/dev/null | head -2 | xargs -r -n1 basename | tr '\n' ' ')" >> "$RUN"
 }
@@ -47,16 +64,16 @@ python3 -m confine.house_a down > "$R/house_a_down.log" 2>&1
 python3 -m confine.house_a up --fresh > "$R/house_a_up.log" 2>&1
 echo "house_a_up exit=$?" >> "$RUN"
 
-[ -n "$SKIP_CONTROL" ] || { all_suites "$R/control_core"; line control_core "$R/control_core"; }
+[ -n "$SKIP_CONTROL" ] || { own_tmp core M00; all_suites "$R/control_core"; clear_tmp; line control_core "$R/control_core"; }
 for m in $CORE; do
   $APPLY core "$m" > "$R/apply_core_$m.txt" 2>&1 || { echo "core/$m NOT APPLIED" >> "$RUN"; restore "core/$m"; continue; }
-  all_suites "$R/core/$m"; line "core/$m" "$R/core/$m"; restore "core/$m"
+  own_tmp core "$m"; all_suites "$R/core/$m"; clear_tmp; line "core/$m" "$R/core/$m"; restore "core/$m"
 done
 
-[ -n "$SKIP_CONTROL" ] || { kind_suites "$R/control_kinds"; line control_kinds "$R/control_kinds"; }
+[ -n "$SKIP_CONTROL" ] || { own_tmp kinds M00; kind_suites "$R/control_kinds"; clear_tmp; line control_kinds "$R/control_kinds"; }
 for m in $KINDS; do
   $APPLY kinds "$m" > "$R/apply_kinds_$m.txt" 2>&1 || { echo "kinds/$m NOT APPLIED" >> "$RUN"; restore "kinds/$m"; continue; }
-  kind_suites "$R/kinds/$m"; line "kinds/$m" "$R/kinds/$m"; restore "kinds/$m"
+  own_tmp kinds "$m"; kind_suites "$R/kinds/$m"; clear_tmp; line "kinds/$m" "$R/kinds/$m"; restore "kinds/$m"
 done
 
 ( cd "$T/framework" && python3 -m confine.house_a down && python3 -m confine.house_a up --fresh ) > "$R/restore_house_a.log" 2>&1

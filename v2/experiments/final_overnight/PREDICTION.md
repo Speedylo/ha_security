@@ -52,3 +52,13 @@ line: libFuzzer prints one when `-dict=` is given, and the recorded command has 
 run did **not** load `fuzz.dict`, although its README lists the dictionary among its inputs. To repeat
 it like for like, P7 runs the recorded command unchanged (no `-dict=`), with the seed added as P7
 specifies. A 60-second pilot of this command on the final code ran 687,502 inputs with no finding.
+
+## Note before the mutant campaign (10 December 2026, after its pilot)
+
+The pilot (`core/M11` and `kinds/M53`, both killed, the tree clean after each restore) showed that a
+mutant can leave a suite's temporary files behind: under M11, `selftest_flood` ran to its 300 s limit
+and was killed before it removed 1.4 GB from the Pi's 2 GB `/tmp`. The driver was changed before the
+campaign, and nothing else was: each mutant (and each control) runs with its own `TMPDIR`,
+`/tmp/mutfinal-<family>-<id>`, which is removed after it by a helper that refuses any other path; and
+the run stops, rather than carrying on, if `/` or `/tmp` has under 1 GB free before a mutant. The
+predictions are unchanged. The Pi was cleared first (6.8 GB free on `/`, `/tmp` 1% used).
