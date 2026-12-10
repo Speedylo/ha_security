@@ -1,0 +1,6 @@
+13:57:46  supervising cap_probe_01, cap_probe_02; durable log /home/younes/r2exp/capsup-work-qPGP/count2_r1/audit/decisions-20261210T135746-17643.jsonl; Ctrl-C to stop
+13:57:47  cap_probe_01 started (run 1, pid 17657)
+13:57:47  cap_probe_01 run 1 folder /tmp/supervise-_pn2h4_r/.confine/cap_probe_01-start1
+13:57:47  cap_probe_02 started (run 1, pid 17663)
+13:57:47  cap_probe_02 run 1 folder /tmp/supervise-_pn2h4_r/.confine/cap_probe_02-start1
+13:58:20  stopped

@@ -1,0 +1,56 @@
+{
+ "count": 2,
+ "domains": [
+  "cap_probe_01",
+  "cap_probe_02"
+ ],
+ "platform_deps": "/home/younes/r2exp/t2/platform-deps-aug",
+ "available_before_kb": 3079760,
+ "total_kb": 4146960,
+ "ready": [
+  "cap_probe_01",
+  "cap_probe_02"
+ ],
+ "seconds_to_ready": 4.0,
+ "sandboxes": {
+  "cap_probe_01": {
+   "pid": 17657,
+   "alive": true,
+   "rss_kb": 182192,
+   "pss_kb": 153375
+  },
+  "cap_probe_02": {
+   "pid": 17663,
+   "alive": true,
+   "rss_kb": 182016,
+   "pss_kb": 153199
+  }
+ },
+ "supervisor": {
+  "pid": 17643,
+  "alive": true,
+  "rss_kb": 27296,
+  "pss_kb": 18404
+ },
+ "supervisor_processes": [
+  17643
+ ],
+ "decision_logs": 1,
+ "available_at_reading_kb": 2853680,
+ "restarts": 0,
+ "components_loaded": {
+  "cap_probe_01": {
+   "state": "10",
+   "missing": []
+  },
+  "cap_probe_02": {
+   "state": "10",
+   "missing": []
+  }
+ },
+ "pss_per_sandbox_mb": 149.7,
+ "pss_sandboxes_total_mb": 299.4,
+ "pss_supervisor_mb": 18.0,
+ "pss_total_with_supervisor_mb": 317.4,
+ "supervisor_exit": 0
+}

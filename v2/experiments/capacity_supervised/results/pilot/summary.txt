@@ -1,0 +1,6 @@
+start 2026-12-10T13:57:32+01:00 uptime up 3 hours, 11 minutes commit bab187f0a76186b671d9fe58e9e37b14c4f7d5ae dirty=0 host raspberrypi work /home/younes/r2exp/capsup-work-qPGP
+house_a_up exit=0 2026-12-10T13:57:46+01:00
+count2_r1 exit=0 seconds=34 2026-12-10T13:58:20+01:00
+  house_a status exit=0
+end 2026-12-10T13:58:41+01:00
+ALLDONE
