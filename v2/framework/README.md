@@ -9,7 +9,7 @@
 > Sections 11 and 12.
 
 > **What this file covers.** The tables and commands below describe the core of the framework and its
-> first self-tests. There are now 36 suites; to build the environment and run all of them, follow
+> first self-tests. There are now 40 suites; to build the environment and run all of them, follow
 > `../REPRODUCE.md`. Modules added later (egress, the UDP relay, the push loop, the real Home
 > Assistant, the supervisor) are described in their own docstrings; the main ones are listed at the
 > end of the table.
@@ -45,7 +45,7 @@ it describes can be read side by side.
 | `confine/selftest_audit.py` | §6.8 | Identity's three components, and every form of tampering |
 | `confine/selftest_adversary.py` | §6.9 | A hostile integration, inside a sandbox, trying everything |
 | `confine/selftest_bridge.py` | §6.10 | An unmodified integration running, publishing, and confined |
-| `confine/supervise.py` | — | The supervisor: starts one integration's sandbox and mediator against the real Home Assistant, and handles approval and restarts |
+| `confine/supervise.py` | — | The supervisor: one process for every confined integration, holding the one mediator, its one connection to the real Home Assistant and one durable log. Starts each integration's sandbox (`--component`, repeatable), and handles approval, cut-off and restarts per integration. Tested by `selftest_supervise` and `selftest_supervise_multi` |
 | `confine/capabilities.py` | — | Drops every capability before the integration starts (F76) |
 | `confine/egress.py`, `confine/egress_shim.py` | — | Network access: resolve, check, connect, and hand back the connected socket |
 | `confine/real_platform.py` | — | The mediator's one connection to the real Home Assistant, (A) |

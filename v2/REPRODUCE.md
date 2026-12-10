@@ -211,7 +211,7 @@ bash experiments/selftests/suites_all.sh ~/r2exp/suites
 cat ~/r2exp/suites/summary.txt
 ```
 
-**Check:** the preflight exits 0, and every one of the 36 suite lines in `summary.txt` reads `exit=0`. The
+**Check:** the preflight exits 0, and every one of the 40 suite lines in `summary.txt` reads `exit=0`. The
 whole run takes about five minutes on the Pi 5. One known caveat: `selftest`'s "the user's home directory: ABSENT"
 row fails if `TMPDIR` points under your home directory, because the test's configuration root is then
 itself under home (F10). Leave `TMPDIR` unset.
@@ -239,6 +239,28 @@ results are. Run them from `v2/framework` unless the README says otherwise.
 | `oauth` | §7.42 (needs a Trakt account) |
 | `flood` | §7.44 |
 | `verify` | §7.45, the verification campaign |
+
+Experiments run after the report was submitted. Each README or `PREDICTION.md` states the
+prediction, committed before the run, and each `results/` folder holds the Pi's output.
+
+| Directory | What it measured |
+|---|---|
+| `capacity17`, `fuzz_coverage`, `demand_measured` | Capacity at 17 sandboxes, the protocol fuzzing, and the decisions real integrations make |
+| `entity_name_check`, `pump_stale_readiness` | Entity names checked against Home Assistant's rule; the mediator's connection to (A) under load |
+| `multi_supervise` | One supervisor keeping several integrations on one mediator |
+| `subscription_growth`, `subscription_bounds` | A wildcard subscriber growing its subscription, and the bound on it |
+| `record_bounds` | How much of a request a decision record keeps |
+| `capacity_supervised` | Memory with 6 and 17 integrations under the one supervisor |
+| `latency_supervised` | Decisions a second, the audit write included, as the supervisor serves the mediator |
+
+To run several integrations under the one supervisor, name each with `--component` (and, if their
+configuration roots differ, give `--approvals`):
+
+```bash
+cd ~/ha_security/v2/framework
+systemd-run --user --scope -q python3 -u -m confine.supervise --python ~/r2exp/ha314/bin/python \
+    --component ../experiments/flood/demo_flood --component ../experiments/flood/demo_stubborn
+```
 
 **Credentials, for three runs only.** Nothing else needs an account. Each lives in
 `~/.config/capstone/`, mode 600, and is never printed or committed:
