@@ -193,7 +193,10 @@ class Integration:
             self._tell("not_started", self.domain, "too_much_data",
                        detail=f"{size / MB:.0f} MB stored, {limit} MB allowed")
             return
-        spec_file = self.root / "spec.json"
+        # One file per integration: they share the root, and a sandbox reads its spec only after
+        # `start` returns, so with one name the next integration's launch overwrote it first and
+        # the earlier sandbox set up the other's domain (found by `selftest_supervise_multi`).
+        spec_file = self.root / f"spec-{self.domain}.json"
         spec_file.write_text(json.dumps({
             "domain": self.domain, "mode": "flow", "auth": True,
             "entities": [], "services": [], "setup_components": [],
