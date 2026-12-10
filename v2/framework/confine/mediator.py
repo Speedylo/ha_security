@@ -38,7 +38,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Callable
 
-from .audit import AuditLog, Identity
+from .audit import AuditLog, Identity, bounded_text
 from .channel import Channel, ProtocolError
 
 
@@ -1098,10 +1098,10 @@ class Mediator:
         self.audit.append({
             "identity": identity,
             "op": request.get("op"),
-            "claimed_identity": request.get("integration"),
+            "claimed_identity": bounded_text(request.get("integration")),
             "allowed": decision.allowed,
             "clause": decision.clause,
-            "reason": decision.reason,
+            "reason": bounded_text(decision.reason),
         })
         if self.log is not None:
             self.log.decision(self._runs.get(identity, ""), identity, request,

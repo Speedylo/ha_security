@@ -187,6 +187,39 @@ class Break:
 SERVICE_TARGETS = ("entity_id", "device_id", "area_id", "floor_id", "label_id")
 
 
+#: The longest string from a sandbox a record keeps as it is. Every real entity id (at most 255),
+#: host (at most 253), service and event name is far shorter. Until 2026-12-10 a record kept what
+#: the request carried, up to the 1 MiB frame: names of 900,000 characters made records of 1.7 MB,
+#: slow enough to stay under the flood rule, and filled the Pi's disk in two minutes
+#: (experiments/record_bounds/PREDICTION.md).
+MAX_RECORDED = 1024
+#: How much of a longer string is kept, beside its length and digest.
+RECORDED_PREFIX = 200
+
+
+def bounded(value: object) -> object:
+    """`value` as a record keeps it: a string over `MAX_RECORDED` characters becomes its first
+    `RECORDED_PREFIX` characters, its length and its SHA-256, so the record still says what was
+    sent, verifiably, without holding it. Inside dicts and lists too, keys included."""
+    if isinstance(value, str) and len(value) > MAX_RECORDED:
+        return {"prefix": value[:RECORDED_PREFIX], "length": len(value),
+                "sha256": hashlib.sha256(value.encode("utf-8", "surrogatepass")).hexdigest()}
+    if isinstance(value, dict):
+        return {(k if not isinstance(k, str) or len(k) <= MAX_RECORDED
+                 else f"{k[:RECORDED_PREFIX]}… ({len(k)} characters)"): bounded(v)
+                for k, v in value.items()}
+    if isinstance(value, list):
+        return [bounded(v) for v in value]
+    return value
+
+
+def bounded_text(text: object) -> object:
+    """A reason or a claim, which may quote what was sent: kept whole up to `MAX_RECORDED`."""
+    if isinstance(text, str) and len(text) > MAX_RECORDED:
+        return f"{text[:RECORDED_PREFIX]}… ({len(text)} characters)"
+    return text
+
+
 def target_of(operation: str | None, request: dict) -> str | None:
     """What a request is *about*, read from the field its operation is decided on.
 
@@ -381,9 +414,9 @@ class AuditLog:
             requested["answer"] = request.get("answer")
         return self._append({
             "kind": "decision", "run": run_id, "integration": identity,
-            "op": request.get("op"), "target": target, "requested": requested,
-            "claimed": request.get("integration"),
-            "allowed": allowed, "clause": clause, "reason": reason,
+            "op": request.get("op"), "target": bounded(target), "requested": bounded(requested),
+            "claimed": bounded_text(request.get("integration")),
+            "allowed": allowed, "clause": clause, "reason": bounded_text(reason),
         })
 
     def protocol_error(self, run_id: str, identity: str, detail: str) -> dict:

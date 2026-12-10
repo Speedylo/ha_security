@@ -1,0 +1,45 @@
+60 mutants, 59 apply exactly once; not: ['M50']
+unmutated copy: exit 0 · 10/10 checks passed
+M93 applied:    exit 1 · 6/10 checks passed   KILLED
+selftest_adversary               before=1        fixed=1         | 
+selftest_adversary_baseline      before=0        fixed=0         |        confined arm's block is now a comparison rather than an assertion.
+selftest_approval                before=0        fixed=0         | 20/20 checks passed
+selftest_audit                   before=0        fixed=0         |        tampering is detected, and the two chains fail independently.
+selftest_bridge                  before=1        fixed=1         | 
+selftest_bridge_types            before=2        fixed=2         | (A) is not running: python3 -m confine.house_a up --fresh
+selftest_c3                      before=0        fixed=0         |        reads behaviour and the manifest was never believed.
+selftest_channel                 before=1        fixed=1         |   ok    a frame shorter than its declared length is refused, even when what came is valid 
+selftest_commands                before=0        fixed=0         | 268/268 checks passed
+selftest_describe                before=0        fixed=0         |        shown at the same weight as the grants, and no digest is presented.
+selftest_display                 before=2        fixed=2         | (A) is not running: python3 -m confine.house_a up --fresh
+selftest_egress                  before=0        fixed=0         | 23/23 checks passed
+selftest_egress_sandboxed        before=2        fixed=2         | 
+selftest_egress_shim             before=0        fixed=0         | 7/7 checks passed
+selftest_fdpass                  before=1        fixed=1         | [  ok  ] 1b. a descriptor arrived — fd=7
+selftest_flood                   before=0        fixed=0         | 36/36 passed
+selftest_gc                      before=2        fixed=2         | 
+selftest_house_a                 before=0        fixed=0         | 4/4 checks passed
+selftest_install                 before=2        fixed=2         | 
+selftest_integrity               before=0        fixed=0         | 15/15 checks passed
+selftest_keep                    before=1        fixed=1         | FAIL  (A) is not up: run `python3 -m confine.house_a up` first
+selftest_local_tcp               before=0        fixed=0         | 17/17 checks passed
+selftest_netshape                before=0        fixed=0         | 13/13 checks passed
+selftest_policy                  before=0        fixed=0         |        configuration root is refused at parse time, and every decision names a clause.
+selftest_pump                    before=0        fixed=0         | 6/6 checks passed
+selftest_push                    before=0        fixed=0         | 28/28 checks passed
+selftest_queries                 before=0        fixed=0         | 49/49 checks passed
+selftest_reads                   before=2        fixed=2         | 
+selftest_real_house              before=2        fixed=2         | (A) is not running: python3 -m confine.house_a up --fresh
+selftest_real_platform           before=2        fixed=2         | (A) is not running: python3 -m confine.house_a up --fresh
+selftest_record_bounds           before=1        fixed=0          (the new test: fails before, passes after)  | 10/10 checks passed
+selftest_resources               before=0        fixed=0         |   8/8 — S9 bounds memory, processes, CPU and disk space; I/O bandwidth is not bounded (§7.
+selftest_socket_pinning          before=1        fixed=1         | 5/6 checks passed
+selftest_subscribe_bounds        before=0        fixed=0         | 12/12 checks passed
+selftest_supervise               before=1        fixed=1         | FAIL  (A) is not up: run `python3 -m confine.house_a up` first
+selftest_supervise_multi         before=1        fixed=1         | FAIL  (A) is not up: run `python3 -m confine.house_a up` first
+selftest_t12                     before=0        fixed=0         | 33/33 checks passed
+selftest_udp                     before=0        fixed=0         | 29/29 checks passed
+selftest_ws                      before=0        fixed=0         | 9/9 checks passed
+self-tests whose result the fix changed, other than selftest_record_bounds: 0
+exit=0
+W2 held: new test 10/10, M93 killed, no other suite changed by the fix.
