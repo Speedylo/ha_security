@@ -44,3 +44,11 @@ reported, not judged.
 ## Not covered
 
 The real integrations together under one supervisor (deferred by Younes on 10 December).
+
+## Note before the fuzzing run (10 December 2026)
+
+The 9 December run's log (`experiments/fuzz_coverage/fuzz_run.log`) has no "Dictionary: N entries"
+line: libFuzzer prints one when `-dict=` is given, and the recorded command has no `-dict=`. So that
+run did **not** load `fuzz.dict`, although its README lists the dictionary among its inputs. To repeat
+it like for like, P7 runs the recorded command unchanged (no `-dict=`), with the seed added as P7
+specifies. A 60-second pilot of this command on the final code ran 687,502 inputs with no finding.
