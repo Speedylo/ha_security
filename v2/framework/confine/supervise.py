@@ -1,10 +1,13 @@
-"""Keep one confined integration running against the house's Home Assistant, (A).
+"""Keep confined integrations running against the house's Home Assistant, (A).
 
 Every other entry point in this package is an experiment: it starts a sandbox, measures, and
 exits. The refusal flood's way back needs something that stays: when the mediator cuts an
 integration off, the sandbox must be killed, and when a member of the household confirms the
 Repairs issue, it must be started again (`notes/flood_cutoff_prediction.md` §3). This is that
-supervisor, for **one** integration, kept as small as the job allows:
+supervisor, kept as small as the job allows. One supervisor keeps every confined integration it is
+given (`--component`, repeated) on **one** mediator, with one connection to (A) and one durable
+log, as the architecture has it (`experiments/multi_supervise/PREDICTION.md`); each integration is
+cut off, reinstated, allowed and restarted on its own:
 
   - **The mediator decides; this only acts on what it decided.** A cut-off arrives through
     `Mediator.on_cut_off` and is answered by killing the sandbox through its cgroup. A restart
@@ -57,52 +60,46 @@ MB = 1024 * 1024
 ALLOWED_BY = "an administrator, from the Repairs panel"
 
 
-class Supervisor:
-    def __init__(self, component: Path, permissions: dict, python: Path, audit_dir: Path,
-                 hours: float, approvals: Path | None = None, keep: Path | None = None) -> None:
+class Integration:
+    """One confined integration the supervisor keeps: its copy, its sandbox, its kept folder.
+
+    What every integration shares (the mediator, the connection to (A), the durable log, the
+    temporary root its copy sits in) belongs to the `Supervisor`, and is read from it here.
+    """
+
+    def __init__(self, supervisor: Supervisor, component: Path, permissions: dict,
+                 keep: Path | None = None) -> None:
+        self.supervisor = supervisor
         self.domain = component.name
-        # F57: the integration runs from a copy in a temporary directory, whose own configuration
-        # root holds no approvals, so the approvals are read from the original's root, where
-        # `describe --approve` writes them, unless another file is named.
-        self.approvals = approvals or component.parent.parent / DEFAULT_LOG
         # F59: what the integration stores in `.storage` is kept here between starts, beside the
         # approvals by default, so it outlives this supervisor and a restart of the machine.
         self.keep = keep or component.parent.parent / KEPT_ROOT / self.domain
         self.keep.mkdir(mode=0o700, parents=True, exist_ok=True)
         self.data: Path | None = None
-        self.python = python
-        self.hours = hours
-        self.delegation = Delegation.discover()
         self.cleared = self._clear_predecessors()
-        self.root = Path(tempfile.mkdtemp(prefix=f"supervise-{self.domain}-"))
         self.own = self.root / "custom_components" / self.domain
         shutil.copytree(component, self.own, ignore=shutil.ignore_patterns("__pycache__"))
         # Beside the integration, never inside its manifest.json (§5.9.4).
         (self.own.parent / f"{self.domain}.permissions.json").write_text(json.dumps(permissions))
-        self.deps = self.root / "deps"
+        self.deps = self.root / f"deps-{self.domain}"
         self.deps.mkdir()
-
-        self.platform = RealPlatform()
-        audit_dir.mkdir(parents=True, exist_ok=True)
-        self.audit_dir = audit_dir
-        # One file per supervisor start (verification 4.5, finding F31). A restarted mediator
-        # begins a new chain from genesis, with a new key, and appended to the previous run's
-        # file it made `verify` report breaks that look exactly like deleted records.
-        self.stem = f"{time.strftime('%Y%m%dT%H%M%S')}-{os.getpid()}"
-        self.log_path = audit_dir / f"decisions-{self.stem}.jsonl"
-        self.mediator = Mediator(log=AuditLog(path=self.log_path))
         self.manifest = Manifest.load(self.own, self.root)
-        self.mediator.policy = acting_policy({self.domain: self.manifest}, self.platform,
-                                             approvals=self.approvals)
-        self.mediator.attach_platform(self.platform)
-        self.mediator.on_cut_off.append(self.cut_off)
-        self.mediator.on_reinstate.append(self.reinstated)
-        self._listen(self.platform)
 
         self.sandbox: Sandbox | None = None
         self.cgroup: SandboxCgroup | None = None
         self.wanted = True
         self.starts = 0
+
+    # What every integration shares, held by the supervisor.
+    mediator = property(lambda self: self.supervisor.mediator)
+    platform = property(lambda self: self.supervisor.platform)
+    approvals = property(lambda self: self.supervisor.approvals)
+    root = property(lambda self: self.supervisor.root)
+    python = property(lambda self: self.supervisor.python)
+    hours = property(lambda self: self.supervisor.hours)
+    delegation = property(lambda self: self.supervisor.delegation)
+    audit_dir = property(lambda self: self.supervisor.audit_dir)
+    stem = property(lambda self: self.supervisor.stem)
 
     def _clear_predecessors(self) -> int:
         """Kill every sandbox an earlier supervisor of this integration left running.
@@ -137,21 +134,7 @@ class Supervisor:
                 f"not starting {self.domain} beside it")
         return cleared
 
-    # ---------------------------------------------------------------- what the mediator says
-
-    def cut_off(self, identity: str) -> None:
-        say(f"{identity} cut off by the mediator; killing its sandbox")
-        self.stop()
-
-    def reinstated(self, identity: str) -> None:
-        say(f"{identity} reinstated (recorded); starting it again")
-        self.wanted = True
-
     # ---------------------------------------------------------------- what the house says (F57c)
-
-    def _listen(self, platform: RealPlatform) -> None:
-        platform.approve_handlers.append(self.allowed)
-        platform.retry_handlers.append(self.retry)
 
     def allowed(self, request: dict) -> None:
         """An administrator chose Allow and start on the Repairs screen.
@@ -318,22 +301,86 @@ class Supervisor:
             say(f"could not remove all of {self.data}: {left}")
         self.data = None
 
+
+class Supervisor:
+    """One mediator, one connection to (A), one durable log, for every integration given."""
+
+    def __init__(self, components: list[tuple[Path, dict, Path | None]], python: Path,
+                 audit_dir: Path, hours: float, approvals: Path | None = None) -> None:
+        # F57: an integration runs from a copy in a temporary directory, whose own configuration
+        # root holds no approvals, so the approvals are read from the original's root, where
+        # `describe --approve` writes them, unless another file is named. One file for the
+        # supervisor: `main` refuses components from different roots without `--approvals`.
+        self.approvals = approvals or components[0][0].parent.parent / DEFAULT_LOG
+        self.python = python
+        self.hours = hours
+        self.delegation = Delegation.discover()
+        self.root = Path(tempfile.mkdtemp(prefix="supervise-"))
+        self.integrations: dict[str, Integration] = {}
+        try:
+            for component, permissions, keep in components:
+                self.integrations[component.name] = Integration(self, component, permissions, keep)
+        except BaseException:
+            remove_folder(self.root)
+            raise
+        self.cleared = sum(it.cleared for it in self.integrations.values())
+
+        self.platform = RealPlatform()
+        audit_dir.mkdir(parents=True, exist_ok=True)
+        self.audit_dir = audit_dir
+        # One file per supervisor start (verification 4.5, finding F31). A restarted mediator
+        # begins a new chain from genesis, with a new key, and appended to the previous run's
+        # file it made `verify` report breaks that look exactly like deleted records.
+        self.stem = f"{time.strftime('%Y%m%dT%H%M%S')}-{os.getpid()}"
+        self.log_path = audit_dir / f"decisions-{self.stem}.jsonl"
+        self.mediator = Mediator(log=AuditLog(path=self.log_path))
+        self.mediator.policy = self._policy(self.platform)
+        self.mediator.attach_platform(self.platform)
+        self.mediator.on_cut_off.append(self.cut_off)
+        self.mediator.on_reinstate.append(self.reinstated)
+        self._listen(self.platform)
+
+    def _policy(self, platform: RealPlatform):
+        """Every integration's manifest, decided on by the one mediator."""
+        return acting_policy({d: it.manifest for d, it in self.integrations.items()}, platform,
+                             approvals=self.approvals)
+
+    # ---------------------------------------------------------------- what the mediator says
+
+    def cut_off(self, identity: str) -> None:
+        say(f"{identity} cut off by the mediator; killing its sandbox")
+        self.integrations[identity].stop()
+
+    def reinstated(self, identity: str) -> None:
+        say(f"{identity} reinstated (recorded); starting it again")
+        self.integrations[identity].wanted = True
+
+    # ---------------------------------------------------------------- what the house says (F57c)
+
+    def _listen(self, platform: RealPlatform) -> None:
+        """Each integration answers only the Repairs screens that name it."""
+        for it in self.integrations.values():
+            platform.approve_handlers.append(it.allowed)
+            platform.retry_handlers.append(it.retry)
+
     # ---------------------------------------------------------------- the loop
 
     def platform_lost(self, err: Exception) -> None:
-        """(A) went away: stop the integration, wait for (A), then start it again.
+        """(A) went away: stop every integration, wait for (A), then start them again.
 
         Until 2026-10-06 the `PlatformLost` left `run` as a traceback, the supervisor exited, and
         nothing started the integration again when (A) came back (verification 4.5, finding F29).
-        Stopping it is still the first thing done, because with (A) gone nothing the integration
-        asks for could be acted on or shown. Nobody in the house is asked to do anything: while
-        (A) is down nothing can be shown in it, and once it is back the integration is running
-        again, as it was.
+        Stopping them is still the first thing done, because with (A) gone nothing an integration
+        asks for could be acted on or shown, and the one mediator serves them all. Nobody in the
+        house is asked to do anything: while (A) is down nothing can be shown in it, and once it
+        is back each integration that was running is running again.
         """
-        was_running = self.sandbox is not None or self.wanted
-        say(f"the house's Home Assistant went away ({err}); {self.domain} is stopped until it "
-            f"is back")
-        self.stop()
+        running = {d for d, it in self.integrations.items()
+                   if it.sandbox is not None or it.wanted}
+        for it in self.integrations.values():
+            say(f"the house's Home Assistant went away ({err}); {it.domain} is stopped until it "
+                f"is back")
+            it.stop()
         self.mediator.detach_platform()
         try:
             self.platform.close()
@@ -355,13 +402,13 @@ class Supervisor:
                 continue
             break
         self.platform = platform
-        self.mediator.policy = acting_policy({self.domain: self.manifest}, platform,
-                                             approvals=self.approvals)
+        self.mediator.policy = self._policy(platform)
         self.mediator.attach_platform(platform)
         self._listen(platform)
-        self.wanted = was_running
-        say(f"the house's Home Assistant is back; "
-            f"{'starting ' + self.domain + ' again' if was_running else self.domain + ' was not running'}")
+        for it in self.integrations.values():
+            it.wanted = it.domain in running
+            then = f"starting {it.domain} again" if it.wanted else f"{it.domain} was not running"
+            say(f"the house's Home Assistant is back; {then}")
 
     def run(self) -> None:
         try:
@@ -370,8 +417,9 @@ class Supervisor:
                 idle.register(self.platform, selectors.EVENT_READ)
                 try:
                     while True:
-                        if self.wanted and self.sandbox is None:
-                            self.launch()
+                        for it in self.integrations.values():
+                            if it.wanted and it.sandbox is None:
+                                it.launch()
                         if self.mediator.open_channels:
                             self.mediator.serve(timeout=0.5, until=time.monotonic() + 0.5)
                         else:
@@ -379,12 +427,14 @@ class Supervisor:
                             if idle.select(0.5):
                                 self.platform.pump()
                             self.platform.dispatch()
-                        self.reap()
+                        for it in self.integrations.values():
+                            it.reap()
                 except PlatformLost as err:
                     idle.close()
                     self.platform_lost(err)
         finally:
-            self.stop()
+            for it in self.integrations.values():
+                it.stop()
             self.platform.close()
             remove_folder(self.root)
 
@@ -481,10 +531,12 @@ def say(text: str) -> None:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--component", type=Path, required=True,
-                    help="the integration's directory; its name is the domain")
-    ap.add_argument("--permissions", default='{"schema_version": 1}',
-                    help="the authority manifest, as JSON (default: nothing declared)")
+    ap.add_argument("--component", type=Path, required=True, action="append",
+                    help="an integration's directory; its name is the domain. Repeat it to "
+                         "keep several on the one mediator")
+    ap.add_argument("--permissions", action="append",
+                    help="the authority manifest, as JSON, once per --component in the same "
+                         "order (default: nothing declared)")
     ap.add_argument("--python", type=Path, required=True)
     ap.add_argument("--audit-dir", type=Path,
                     default=Path.home() / "r2exp" / "supervise-audit")
@@ -492,10 +544,22 @@ def main() -> int:
     ap.add_argument("--approvals", type=Path,
                     help=f"where `describe --approve` recorded approvals (default: "
                          f"<the component's config root>/{DEFAULT_LOG})")
-    ap.add_argument("--keep-dir", type=Path,
-                    help=f"where what the integration stores is kept between starts (F59; "
+    ap.add_argument("--keep-dir", type=Path, action="append",
+                    help=f"where what the integration stores is kept between starts, once per "
+                         f"--component in the same order (F59; "
                          f"default: <the component's config root>/{KEPT_ROOT}/<domain>)")
     args = ap.parse_args()
+    components = [c.resolve() for c in args.component]
+    domains = [c.name for c in components]
+    if len(set(domains)) != len(domains):
+        ap.error(f"an integration is named twice: {', '.join(sorted(domains))}")
+    permissions = args.permissions or ['{"schema_version": 1}'] * len(components)
+    keeps = args.keep_dir or [None] * len(components)
+    if len(permissions) != len(components) or len(keeps) != len(components):
+        ap.error("give --permissions and --keep-dir once per --component, or not at all")
+    if args.approvals is None and len({c.parent.parent for c in components}) > 1:
+        ap.error("the components are in different configuration roots: name the one "
+                 "approvals file with --approvals")
 
     require_ready(deep=False)
     become_subreaper()
@@ -507,15 +571,16 @@ def main() -> int:
         raise KeyboardInterrupt
     signal.signal(signal.SIGTERM, terminate)
     try:
-        supervisor = Supervisor(args.component.resolve(), json.loads(args.permissions),
-                                args.python, args.audit_dir, args.hours, args.approvals,
-                                args.keep_dir)
+        supervisor = Supervisor([(c, json.loads(p), k)
+                                 for c, p, k in zip(components, permissions, keeps)],
+                                args.python, args.audit_dir, args.hours, args.approvals)
     except PredecessorsRemain as err:
         say(str(err))
         return 1
     if supervisor.cleared:
         say(f"cleared {supervisor.cleared} sandbox cgroup(s) an earlier supervisor left behind")
-    say(f"supervising {supervisor.domain}; durable log {supervisor.log_path}; Ctrl-C to stop")
+    say(f"supervising {', '.join(supervisor.integrations)}; durable log {supervisor.log_path}; "
+        f"Ctrl-C to stop")
     try:
         supervisor.run()
     except KeyboardInterrupt:
