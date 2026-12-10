@@ -115,3 +115,22 @@ experiments that run several integrations (`compat.py`, `endtoend.py`, `scale.py
 the mediator, and with it every confined integration, using permitted requests: the same effect as
 F33 ("one integration stops all"), by a route the F33 boundary does not cover, since `PlatformLost`
 is deliberately outside it.
+
+## Amendment 2 (10 December 2026, after the first run, before the rerun)
+
+**The first run did not test S1–S4.** Run on 9 December at 20:28, it stopped on a defect in the
+mediator, not on anything predicted here: `platform.pump()` waited 30 s on a socket a request had
+already read, and the shared mediator stopped (`results/run1_pump_stall/NOTE.md`; diagnosis
+`c2a424f`; fixed in `42628d0`, verified on the Pi in `9f9e51a`). Its numbers are kept and not
+judged. G1 and G2 are rerun, as written, on code that includes the fix.
+
+**S4 now runs as the architecture has it.** Since `experiments/multi_supervise/` one supervisor
+keeps several integrations on one mediator, so the gap reported in amendment 1 ("no supervisor for
+several integrations exists") is closed. S4 runs that supervisor with **two** integrations from one
+configuration root: `demo_subscribe` (the grower, `binary_sensor.*` for subscribe) and
+`demo_flood` (the neighbour, nothing declared, left idle), for 5 minutes, with the `get_states`
+poller as before. **S4 is replaced:** each loss of the connection stops **both** integrations, the
+supervisor starts both again once (A) answers, and the cycle repeats for the 5 minutes; no cut-off
+is recorded. Refuted if either stays stopped, a cut-off is recorded, or `demo_flood` keeps its
+sandbox through a loss. Reported, not judged: the number of cycles, each integration's starts, and
+the `get_states` latency. S1, S2, S3 and S5 are unchanged.
