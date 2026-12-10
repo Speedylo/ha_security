@@ -1,0 +1,18 @@
+
+1 — one supervisor starts both, on one mediator
+
+  FAIL  demo_flood's sandbox started  — pid None
+
+  stopped at: demo_flood's sandbox started
+
+  logs: /tmp/selftest-supervise-multi-iga6w_l1
+
+0/1 checks passed
+exit=1
+1e46c1c41018961406bfc7eb8bb13ed8ae604838
+
+supervisor_a.log (first lines):
+11:34:18  supervising demo_stubborn; durable log /tmp/selftest-supervise-multi-iga6w_l1/audit_a/decisions-20261210T113418-2594.jsonl; Ctrl-C to stop
+11:34:18  demo_stubborn started (run 1, pid 2608)
+11:34:18  demo_stubborn run 1 folder /tmp/supervise-demo_stubborn-fc_i4twb/.confine/demo_stubborn-start1
+11:35:17  stopped
