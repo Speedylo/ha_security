@@ -1,0 +1,2 @@
+{"count": 17, "seconds_to_ready": 14.0, "pss_per_sandbox_mb": 135.5, "pss_sandboxes_total_mb": 2303.1, "pss_supervisor_mb": 18.3, "pss_total_with_supervisor_mb": 2321.4, "supervisor_processes": [22929], "decision_logs": 1, "restarts": 0}
+ready 17 of 17 | components ['10']

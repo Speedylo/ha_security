@@ -1,0 +1,36 @@
+14:28:10  supervising cap_probe_01, cap_probe_02, cap_probe_03, cap_probe_04, cap_probe_05, cap_probe_06, cap_probe_07, cap_probe_08, cap_probe_09, cap_probe_10, cap_probe_11, cap_probe_12, cap_probe_13, cap_probe_14, cap_probe_15, cap_probe_16, cap_probe_17; durable log /home/younes/r2exp/capsup-work-xTa9/count17_r1/audit/decisions-20261210T142810-21871.jsonl; Ctrl-C to stop
+14:28:10  cap_probe_01 started (run 1, pid 21886)
+14:28:10  cap_probe_01 run 1 folder /tmp/supervise-glahe7ft/.confine/cap_probe_01-start1
+14:28:10  cap_probe_02 started (run 1, pid 21892)
+14:28:10  cap_probe_02 run 1 folder /tmp/supervise-glahe7ft/.confine/cap_probe_02-start1
+14:28:10  cap_probe_03 started (run 1, pid 21898)
+14:28:10  cap_probe_03 run 1 folder /tmp/supervise-glahe7ft/.confine/cap_probe_03-start1
+14:28:10  cap_probe_04 started (run 1, pid 21908)
+14:28:10  cap_probe_04 run 1 folder /tmp/supervise-glahe7ft/.confine/cap_probe_04-start1
+14:28:11  cap_probe_05 started (run 1, pid 21920)
+14:28:11  cap_probe_05 run 1 folder /tmp/supervise-glahe7ft/.confine/cap_probe_05-start1
+14:28:11  cap_probe_06 started (run 1, pid 21931)
+14:28:11  cap_probe_06 run 1 folder /tmp/supervise-glahe7ft/.confine/cap_probe_06-start1
+14:28:11  cap_probe_07 started (run 1, pid 21941)
+14:28:11  cap_probe_07 run 1 folder /tmp/supervise-glahe7ft/.confine/cap_probe_07-start1
+14:28:11  cap_probe_08 started (run 1, pid 21964)
+14:28:11  cap_probe_08 run 1 folder /tmp/supervise-glahe7ft/.confine/cap_probe_08-start1
+14:28:12  cap_probe_09 started (run 1, pid 21982)
+14:28:12  cap_probe_09 run 1 folder /tmp/supervise-glahe7ft/.confine/cap_probe_09-start1
+14:28:12  cap_probe_10 started (run 1, pid 21997)
+14:28:12  cap_probe_10 run 1 folder /tmp/supervise-glahe7ft/.confine/cap_probe_10-start1
+14:28:13  cap_probe_11 started (run 1, pid 22015)
+14:28:13  cap_probe_11 run 1 folder /tmp/supervise-glahe7ft/.confine/cap_probe_11-start1
+14:28:13  cap_probe_12 started (run 1, pid 22028)
+14:28:13  cap_probe_12 run 1 folder /tmp/supervise-glahe7ft/.confine/cap_probe_12-start1
+14:28:14  cap_probe_13 started (run 1, pid 22044)
+14:28:14  cap_probe_13 run 1 folder /tmp/supervise-glahe7ft/.confine/cap_probe_13-start1
+14:28:14  cap_probe_14 started (run 1, pid 22071)
+14:28:14  cap_probe_14 run 1 folder /tmp/supervise-glahe7ft/.confine/cap_probe_14-start1
+14:28:15  cap_probe_15 started (run 1, pid 22087)
+14:28:15  cap_probe_15 run 1 folder /tmp/supervise-glahe7ft/.confine/cap_probe_15-start1
+14:28:16  cap_probe_16 started (run 1, pid 22118)
+14:28:16  cap_probe_16 run 1 folder /tmp/supervise-glahe7ft/.confine/cap_probe_16-start1
+14:28:17  cap_probe_17 started (run 1, pid 22136)
+14:28:17  cap_probe_17 run 1 folder /tmp/supervise-glahe7ft/.confine/cap_probe_17-start1
+14:28:58  stopped

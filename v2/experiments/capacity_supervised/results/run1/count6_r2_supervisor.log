@@ -1,0 +1,14 @@
+14:29:19  supervising cap_probe_01, cap_probe_02, cap_probe_03, cap_probe_04, cap_probe_05, cap_probe_06; durable log /home/younes/r2exp/capsup-work-xTa9/count6_r2/audit/decisions-20261210T142919-22244.jsonl; Ctrl-C to stop
+14:29:19  cap_probe_01 started (run 1, pid 22264)
+14:29:19  cap_probe_01 run 1 folder /tmp/supervise-emhkbwoq/.confine/cap_probe_01-start1
+14:29:19  cap_probe_02 started (run 1, pid 22270)
+14:29:19  cap_probe_02 run 1 folder /tmp/supervise-emhkbwoq/.confine/cap_probe_02-start1
+14:29:20  cap_probe_03 started (run 1, pid 22276)
+14:29:20  cap_probe_03 run 1 folder /tmp/supervise-emhkbwoq/.confine/cap_probe_03-start1
+14:29:20  cap_probe_04 started (run 1, pid 22282)
+14:29:20  cap_probe_04 run 1 folder /tmp/supervise-emhkbwoq/.confine/cap_probe_04-start1
+14:29:20  cap_probe_05 started (run 1, pid 22288)
+14:29:20  cap_probe_05 run 1 folder /tmp/supervise-emhkbwoq/.confine/cap_probe_05-start1
+14:29:20  cap_probe_06 started (run 1, pid 22294)
+14:29:20  cap_probe_06 run 1 folder /tmp/supervise-emhkbwoq/.confine/cap_probe_06-start1
+14:29:55  stopped

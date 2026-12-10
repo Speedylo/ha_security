@@ -1,0 +1,236 @@
+{
+ "count": 17,
+ "domains": [
+  "cap_probe_01",
+  "cap_probe_02",
+  "cap_probe_03",
+  "cap_probe_04",
+  "cap_probe_05",
+  "cap_probe_06",
+  "cap_probe_07",
+  "cap_probe_08",
+  "cap_probe_09",
+  "cap_probe_10",
+  "cap_probe_11",
+  "cap_probe_12",
+  "cap_probe_13",
+  "cap_probe_14",
+  "cap_probe_15",
+  "cap_probe_16",
+  "cap_probe_17"
+ ],
+ "platform_deps": "/home/younes/r2exp/t2/platform-deps-aug",
+ "available_before_kb": 3271744,
+ "total_kb": 4146960,
+ "ready": [
+  "cap_probe_01",
+  "cap_probe_02",
+  "cap_probe_03",
+  "cap_probe_04",
+  "cap_probe_05",
+  "cap_probe_06",
+  "cap_probe_07",
+  "cap_probe_08",
+  "cap_probe_09",
+  "cap_probe_10",
+  "cap_probe_11",
+  "cap_probe_12",
+  "cap_probe_13",
+  "cap_probe_14",
+  "cap_probe_15",
+  "cap_probe_16",
+  "cap_probe_17"
+ ],
+ "seconds_to_ready": 14.0,
+ "sandboxes": {
+  "cap_probe_01": {
+   "pid": 22944,
+   "alive": true,
+   "rss_kb": 177520,
+   "pss_kb": 138320
+  },
+  "cap_probe_02": {
+   "pid": 22950,
+   "alive": true,
+   "rss_kb": 177824,
+   "pss_kb": 138624
+  },
+  "cap_probe_03": {
+   "pid": 22956,
+   "alive": true,
+   "rss_kb": 177440,
+   "pss_kb": 138240
+  },
+  "cap_probe_04": {
+   "pid": 22967,
+   "alive": true,
+   "rss_kb": 177824,
+   "pss_kb": 138624
+  },
+  "cap_probe_05": {
+   "pid": 22983,
+   "alive": true,
+   "rss_kb": 177792,
+   "pss_kb": 138592
+  },
+  "cap_probe_06": {
+   "pid": 23005,
+   "alive": true,
+   "rss_kb": 177904,
+   "pss_kb": 138704
+  },
+  "cap_probe_07": {
+   "pid": 23012,
+   "alive": true,
+   "rss_kb": 178000,
+   "pss_kb": 138786
+  },
+  "cap_probe_08": {
+   "pid": 23033,
+   "alive": true,
+   "rss_kb": 178016,
+   "pss_kb": 138802
+  },
+  "cap_probe_09": {
+   "pid": 23044,
+   "alive": true,
+   "rss_kb": 178096,
+   "pss_kb": 138896
+  },
+  "cap_probe_10": {
+   "pid": 23060,
+   "alive": true,
+   "rss_kb": 178864,
+   "pss_kb": 138784
+  },
+  "cap_probe_11": {
+   "pid": 23078,
+   "alive": true,
+   "rss_kb": 178368,
+   "pss_kb": 138231
+  },
+  "cap_probe_12": {
+   "pid": 23088,
+   "alive": true,
+   "rss_kb": 179184,
+   "pss_kb": 138999
+  },
+  "cap_probe_13": {
+   "pid": 23108,
+   "alive": true,
+   "rss_kb": 179248,
+   "pss_kb": 138868
+  },
+  "cap_probe_14": {
+   "pid": 23144,
+   "alive": true,
+   "rss_kb": 179216,
+   "pss_kb": 138836
+  },
+  "cap_probe_15": {
+   "pid": 23164,
+   "alive": true,
+   "rss_kb": 179472,
+   "pss_kb": 138927
+  },
+  "cap_probe_16": {
+   "pid": 23175,
+   "alive": true,
+   "rss_kb": 179472,
+   "pss_kb": 138939
+  },
+  "cap_probe_17": {
+   "pid": 23191,
+   "alive": true,
+   "rss_kb": 179792,
+   "pss_kb": 139247
+  }
+ },
+ "supervisor": {
+  "pid": 22929,
+  "alive": true,
+  "rss_kb": 25728,
+  "pss_kb": 18695
+ },
+ "supervisor_processes": [
+  22929
+ ],
+ "decision_logs": 1,
+ "available_at_reading_kb": 822240,
+ "restarts": 0,
+ "components_loaded": {
+  "cap_probe_03": {
+   "state": "10",
+   "missing": []
+  },
+  "cap_probe_01": {
+   "state": "10",
+   "missing": []
+  },
+  "cap_probe_04": {
+   "state": "10",
+   "missing": []
+  },
+  "cap_probe_02": {
+   "state": "10",
+   "missing": []
+  },
+  "cap_probe_05": {
+   "state": "10",
+   "missing": []
+  },
+  "cap_probe_06": {
+   "state": "10",
+   "missing": []
+  },
+  "cap_probe_07": {
+   "state": "10",
+   "missing": []
+  },
+  "cap_probe_08": {
+   "state": "10",
+   "missing": []
+  },
+  "cap_probe_09": {
+   "state": "10",
+   "missing": []
+  },
+  "cap_probe_10": {
+   "state": "10",
+   "missing": []
+  },
+  "cap_probe_11": {
+   "state": "10",
+   "missing": []
+  },
+  "cap_probe_12": {
+   "state": "10",
+   "missing": []
+  },
+  "cap_probe_14": {
+   "state": "10",
+   "missing": []
+  },
+  "cap_probe_13": {
+   "state": "10",
+   "missing": []
+  },
+  "cap_probe_15": {
+   "state": "10",
+   "missing": []
+  },
+  "cap_probe_16": {
+   "state": "10",
+   "missing": []
+  },
+  "cap_probe_17": {
+   "state": "10",
+   "missing": []
+  }
+ },
+ "pss_per_sandbox_mb": 135.5,
+ "pss_sandboxes_total_mb": 2303.1,
+ "pss_supervisor_mb": 18.3,
+ "pss_total_with_supervisor_mb": 2321.4,
+ "supervisor_exit": 0
+}

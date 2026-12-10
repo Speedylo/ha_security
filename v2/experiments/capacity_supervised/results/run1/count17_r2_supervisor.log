@@ -1,0 +1,36 @@
+14:30:16  supervising cap_probe_01, cap_probe_02, cap_probe_03, cap_probe_04, cap_probe_05, cap_probe_06, cap_probe_07, cap_probe_08, cap_probe_09, cap_probe_10, cap_probe_11, cap_probe_12, cap_probe_13, cap_probe_14, cap_probe_15, cap_probe_16, cap_probe_17; durable log /home/younes/r2exp/capsup-work-xTa9/count17_r2/audit/decisions-20261210T143016-22401.jsonl; Ctrl-C to stop
+14:30:16  cap_probe_01 started (run 1, pid 22415)
+14:30:16  cap_probe_01 run 1 folder /tmp/supervise-dqhs52ld/.confine/cap_probe_01-start1
+14:30:16  cap_probe_02 started (run 1, pid 22421)
+14:30:16  cap_probe_02 run 1 folder /tmp/supervise-dqhs52ld/.confine/cap_probe_02-start1
+14:30:16  cap_probe_03 started (run 1, pid 22427)
+14:30:16  cap_probe_03 run 1 folder /tmp/supervise-dqhs52ld/.confine/cap_probe_03-start1
+14:30:16  cap_probe_04 started (run 1, pid 22438)
+14:30:16  cap_probe_04 run 1 folder /tmp/supervise-dqhs52ld/.confine/cap_probe_04-start1
+14:30:17  cap_probe_05 started (run 1, pid 22454)
+14:30:17  cap_probe_05 run 1 folder /tmp/supervise-dqhs52ld/.confine/cap_probe_05-start1
+14:30:17  cap_probe_06 started (run 1, pid 22469)
+14:30:17  cap_probe_06 run 1 folder /tmp/supervise-dqhs52ld/.confine/cap_probe_06-start1
+14:30:17  cap_probe_07 started (run 1, pid 22483)
+14:30:17  cap_probe_07 run 1 folder /tmp/supervise-dqhs52ld/.confine/cap_probe_07-start1
+14:30:18  cap_probe_08 started (run 1, pid 22504)
+14:30:18  cap_probe_08 run 1 folder /tmp/supervise-dqhs52ld/.confine/cap_probe_08-start1
+14:30:18  cap_probe_09 started (run 1, pid 22517)
+14:30:18  cap_probe_09 run 1 folder /tmp/supervise-dqhs52ld/.confine/cap_probe_09-start1
+14:30:18  cap_probe_10 started (run 1, pid 22532)
+14:30:18  cap_probe_10 run 1 folder /tmp/supervise-dqhs52ld/.confine/cap_probe_10-start1
+14:30:19  cap_probe_11 started (run 1, pid 22542)
+14:30:19  cap_probe_11 run 1 folder /tmp/supervise-dqhs52ld/.confine/cap_probe_11-start1
+14:30:19  cap_probe_12 started (run 1, pid 22564)
+14:30:19  cap_probe_12 run 1 folder /tmp/supervise-dqhs52ld/.confine/cap_probe_12-start1
+14:30:20  cap_probe_13 started (run 1, pid 22576)
+14:30:20  cap_probe_13 run 1 folder /tmp/supervise-dqhs52ld/.confine/cap_probe_13-start1
+14:30:20  cap_probe_14 started (run 1, pid 22586)
+14:30:20  cap_probe_14 run 1 folder /tmp/supervise-dqhs52ld/.confine/cap_probe_14-start1
+14:30:20  cap_probe_15 started (run 1, pid 22611)
+14:30:20  cap_probe_15 run 1 folder /tmp/supervise-dqhs52ld/.confine/cap_probe_15-start1
+14:30:21  cap_probe_16 started (run 1, pid 22629)
+14:30:21  cap_probe_16 run 1 folder /tmp/supervise-dqhs52ld/.confine/cap_probe_16-start1
+14:30:22  cap_probe_17 started (run 1, pid 22652)
+14:30:22  cap_probe_17 run 1 folder /tmp/supervise-dqhs52ld/.confine/cap_probe_17-start1
+14:31:00  stopped

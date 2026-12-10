@@ -1,0 +1,16 @@
+start 2026-12-10T14:27:07+01:00 uptime up 3 hours, 41 minutes commit 8a2a52d1801dbaf3c8848d57eb14dac159187215 dirty=0 host raspberrypi work /home/younes/r2exp/capsup-work-xTa9
+house_a_up exit=0 2026-12-10T14:27:13+01:00
+count6_r1 exit=0 seconds=36 2026-12-10T14:27:49+01:00
+  house_a status exit=0
+count17_r1 exit=0 seconds=49 2026-12-10T14:28:58+01:00
+  house_a status exit=0
+count6_r2 exit=0 seconds=36 2026-12-10T14:29:55+01:00
+  house_a status exit=0
+count17_r2 exit=0 seconds=45 2026-12-10T14:31:00+01:00
+  house_a status exit=0
+count6_r3 exit=0 seconds=37 2026-12-10T14:31:57+01:00
+  house_a status exit=0
+count17_r3 exit=0 seconds=44 2026-12-10T14:33:01+01:00
+  house_a status exit=0
+end 2026-12-10T14:33:21+01:00
+ALLDONE

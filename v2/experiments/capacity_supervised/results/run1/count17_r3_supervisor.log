@@ -1,0 +1,36 @@
+14:32:17  supervising cap_probe_01, cap_probe_02, cap_probe_03, cap_probe_04, cap_probe_05, cap_probe_06, cap_probe_07, cap_probe_08, cap_probe_09, cap_probe_10, cap_probe_11, cap_probe_12, cap_probe_13, cap_probe_14, cap_probe_15, cap_probe_16, cap_probe_17; durable log /home/younes/r2exp/capsup-work-xTa9/count17_r3/audit/decisions-20261210T143217-22929.jsonl; Ctrl-C to stop
+14:32:17  cap_probe_01 started (run 1, pid 22944)
+14:32:17  cap_probe_01 run 1 folder /tmp/supervise-3h94_hgc/.confine/cap_probe_01-start1
+14:32:17  cap_probe_02 started (run 1, pid 22950)
+14:32:17  cap_probe_02 run 1 folder /tmp/supervise-3h94_hgc/.confine/cap_probe_02-start1
+14:32:17  cap_probe_03 started (run 1, pid 22956)
+14:32:17  cap_probe_03 run 1 folder /tmp/supervise-3h94_hgc/.confine/cap_probe_03-start1
+14:32:18  cap_probe_04 started (run 1, pid 22967)
+14:32:18  cap_probe_04 run 1 folder /tmp/supervise-3h94_hgc/.confine/cap_probe_04-start1
+14:32:18  cap_probe_05 started (run 1, pid 22983)
+14:32:18  cap_probe_05 run 1 folder /tmp/supervise-3h94_hgc/.confine/cap_probe_05-start1
+14:32:18  cap_probe_06 started (run 1, pid 23005)
+14:32:18  cap_probe_06 run 1 folder /tmp/supervise-3h94_hgc/.confine/cap_probe_06-start1
+14:32:19  cap_probe_07 started (run 1, pid 23012)
+14:32:19  cap_probe_07 run 1 folder /tmp/supervise-3h94_hgc/.confine/cap_probe_07-start1
+14:32:19  cap_probe_08 started (run 1, pid 23033)
+14:32:19  cap_probe_08 run 1 folder /tmp/supervise-3h94_hgc/.confine/cap_probe_08-start1
+14:32:19  cap_probe_09 started (run 1, pid 23044)
+14:32:19  cap_probe_09 run 1 folder /tmp/supervise-3h94_hgc/.confine/cap_probe_09-start1
+14:32:20  cap_probe_10 started (run 1, pid 23060)
+14:32:20  cap_probe_10 run 1 folder /tmp/supervise-3h94_hgc/.confine/cap_probe_10-start1
+14:32:20  cap_probe_11 started (run 1, pid 23078)
+14:32:20  cap_probe_11 run 1 folder /tmp/supervise-3h94_hgc/.confine/cap_probe_11-start1
+14:32:21  cap_probe_12 started (run 1, pid 23088)
+14:32:21  cap_probe_12 run 1 folder /tmp/supervise-3h94_hgc/.confine/cap_probe_12-start1
+14:32:21  cap_probe_13 started (run 1, pid 23108)
+14:32:21  cap_probe_13 run 1 folder /tmp/supervise-3h94_hgc/.confine/cap_probe_13-start1
+14:32:22  cap_probe_14 started (run 1, pid 23144)
+14:32:22  cap_probe_14 run 1 folder /tmp/supervise-3h94_hgc/.confine/cap_probe_14-start1
+14:32:23  cap_probe_15 started (run 1, pid 23164)
+14:32:23  cap_probe_15 run 1 folder /tmp/supervise-3h94_hgc/.confine/cap_probe_15-start1
+14:32:23  cap_probe_16 started (run 1, pid 23175)
+14:32:23  cap_probe_16 run 1 folder /tmp/supervise-3h94_hgc/.confine/cap_probe_16-start1
+14:32:24  cap_probe_17 started (run 1, pid 23191)
+14:32:24  cap_probe_17 run 1 folder /tmp/supervise-3h94_hgc/.confine/cap_probe_17-start1
+14:33:01  stopped

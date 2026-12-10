@@ -1,0 +1,104 @@
+{
+ "count": 6,
+ "domains": [
+  "cap_probe_01",
+  "cap_probe_02",
+  "cap_probe_03",
+  "cap_probe_04",
+  "cap_probe_05",
+  "cap_probe_06"
+ ],
+ "platform_deps": "/home/younes/r2exp/t2/platform-deps-aug",
+ "available_before_kb": 3276352,
+ "total_kb": 4146960,
+ "ready": [
+  "cap_probe_01",
+  "cap_probe_02",
+  "cap_probe_03",
+  "cap_probe_04",
+  "cap_probe_05",
+  "cap_probe_06"
+ ],
+ "seconds_to_ready": 6.0,
+ "sandboxes": {
+  "cap_probe_01": {
+   "pid": 22784,
+   "alive": true,
+   "rss_kb": 180048,
+   "pss_kb": 143195
+  },
+  "cap_probe_02": {
+   "pid": 22790,
+   "alive": true,
+   "rss_kb": 180032,
+   "pss_kb": 143255
+  },
+  "cap_probe_03": {
+   "pid": 22802,
+   "alive": true,
+   "rss_kb": 180112,
+   "pss_kb": 143274
+  },
+  "cap_probe_04": {
+   "pid": 22809,
+   "alive": true,
+   "rss_kb": 180272,
+   "pss_kb": 143406
+  },
+  "cap_probe_05": {
+   "pid": 22826,
+   "alive": true,
+   "rss_kb": 180320,
+   "pss_kb": 143470
+  },
+  "cap_probe_06": {
+   "pid": 22837,
+   "alive": true,
+   "rss_kb": 180400,
+   "pss_kb": 143534
+  }
+ },
+ "supervisor": {
+  "pid": 22770,
+  "alive": true,
+  "rss_kb": 26624,
+  "pss_kb": 19539
+ },
+ "supervisor_processes": [
+  22770
+ ],
+ "decision_logs": 1,
+ "available_at_reading_kb": 2436112,
+ "restarts": 0,
+ "components_loaded": {
+  "cap_probe_03": {
+   "state": "10",
+   "missing": []
+  },
+  "cap_probe_01": {
+   "state": "10",
+   "missing": []
+  },
+  "cap_probe_04": {
+   "state": "10",
+   "missing": []
+  },
+  "cap_probe_02": {
+   "state": "10",
+   "missing": []
+  },
+  "cap_probe_05": {
+   "state": "10",
+   "missing": []
+  },
+  "cap_probe_06": {
+   "state": "10",
+   "missing": []
+  }
+ },
+ "pss_per_sandbox_mb": 140.0,
+ "pss_sandboxes_total_mb": 840.0,
+ "pss_supervisor_mb": 19.1,
+ "pss_total_with_supervisor_mb": 859.1,
+ "supervisor_exit": 0
+}
