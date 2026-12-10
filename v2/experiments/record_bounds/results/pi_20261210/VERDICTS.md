@@ -10,3 +10,12 @@ Clone at `f5ec76b` (records bounded). Driver `../../drivers/run.sh`.
 | W4 S5 | Home Assistant up throughout; `get_states` never failed | **held** |
 
 Run 3 (before the fix, `bab187f`): the same S4 was never cut off and wrote 1.1 GB until the disk was full.
+
+## Rating of the finding (Younes, 10 December 2026)
+
+**Major**, the more serious of the two found on 10 December. Any confined integration, with no grant,
+could fill the disk with refused requests sent under the flood rate, which stopped the supervisor and
+every confined integration with it; the disk stays full and the supervisor does not come back on its
+own, and Home Assistant writes its database and logs to the same card. It realises T19 past the control
+meant for it. Not Critical: availability only, nothing crosses the isolation boundary. Found by
+`experiments/subscription_bounds/` V4 S4; fixed here.

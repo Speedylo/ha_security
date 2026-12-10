@@ -31,3 +31,11 @@ subscribed (S1, S2), and (2) end the mediator's connection to Home Assistant at 
 stops every confined integration; the supervisor then restarts all of them, and the grower does it
 again, every 8 s for as long as it runs (S4). Home Assistant itself stays up and responsive (S5).
 The rating, and whether and how to fix it (the candidates are in the prediction), are Younes's.
+
+## Rating (Younes, 10 December 2026)
+
+**Major.** Like F33, one confined integration could stop the mediator for every sandbox: it stalled
+them all and made the mediator lose its connection to Home Assistant, so every confined integration
+stopped and restarted, 37 times in 5 minutes, through permitted requests the flood rule never counts.
+Home Assistant itself stayed up, and nothing was disclosed or changed. It needs an administrator to
+have approved a wildcard subscribe grant. Fixed: `experiments/subscription_bounds/`.
