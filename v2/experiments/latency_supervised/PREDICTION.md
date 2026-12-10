@@ -48,3 +48,13 @@ not exercised (§7.36 measured it at 10.9 µs, nothing written).
 - **L1 fails low:** the capacity is lower than the paper says; the headroom over the measured
   demand (3.1 a second, `experiments/demand_measured/`) is recomputed from the measurement.
 - **L2 fails:** the supervisor's slicing has a cost the architecture did not account for.
+
+## Run 2 (declared 10 December 2026, after run 1, before run 2)
+
+Run 1 (`fe7570f`) ran with the Pi's root filesystem at 99% (344 MB free); L1 and L2 were refuted.
+Run 2 repeats it unchanged (same clone `4f56550`, same command, a fresh log directory, results in
+`results/run2/`) after four committed-result clones were deleted: the filesystem is at **97%
+(909 MB free)**. The predictions are not changed. If run 2's throughput is clearly higher than run
+1's (above 200 at 6 and 17), the full disk was part of the cause; if it is about the same (160–180),
+the card's sync stalls are, and 165 stands. A run at 97% is still a nearly full card, so a result
+like run 1's does not exclude the fill level as a cause.
