@@ -1,0 +1,302 @@
+13:04:45  supervising demo_subscribe, demo_flood; durable log /home/younes/r2exp/subgrowth2-20261210/clone/v2/experiments/subscription_growth/results/run2/s4_audit/decisions-20261210T130445-12189.jsonl; Ctrl-C to stop
+13:04:45  demo_subscribe started (run 1, pid 12203)
+13:04:45  demo_subscribe run 1 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start1
+13:04:45  demo_flood started (run 1, pid 12209)
+13:04:45  demo_flood run 1 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start1
+13:04:48  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:04:48  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:04:53  the house's Home Assistant is back; starting demo_subscribe again
+13:04:53  the house's Home Assistant is back; starting demo_flood again
+13:04:53  demo_subscribe started (run 2, pid 12231)
+13:04:53  demo_subscribe run 2 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start2
+13:04:53  demo_flood started (run 2, pid 12237)
+13:04:53  demo_flood run 2 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start2
+13:04:56  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:04:56  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:05:01  the house's Home Assistant is back; starting demo_subscribe again
+13:05:01  the house's Home Assistant is back; starting demo_flood again
+13:05:01  demo_subscribe started (run 3, pid 12259)
+13:05:01  demo_subscribe run 3 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start3
+13:05:01  demo_flood started (run 3, pid 12265)
+13:05:01  demo_flood run 3 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start3
+13:05:04  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:05:04  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:05:09  the house's Home Assistant is back; starting demo_subscribe again
+13:05:09  the house's Home Assistant is back; starting demo_flood again
+13:05:09  demo_subscribe started (run 4, pid 12287)
+13:05:09  demo_subscribe run 4 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start4
+13:05:09  demo_flood started (run 4, pid 12293)
+13:05:09  demo_flood run 4 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start4
+13:05:12  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:05:12  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:05:17  the house's Home Assistant is back; starting demo_subscribe again
+13:05:17  the house's Home Assistant is back; starting demo_flood again
+13:05:17  demo_subscribe started (run 5, pid 12317)
+13:05:17  demo_subscribe run 5 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start5
+13:05:17  demo_flood started (run 5, pid 12323)
+13:05:17  demo_flood run 5 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start5
+13:05:20  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:05:20  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:05:25  the house's Home Assistant is back; starting demo_subscribe again
+13:05:25  the house's Home Assistant is back; starting demo_flood again
+13:05:25  demo_subscribe started (run 6, pid 12346)
+13:05:25  demo_subscribe run 6 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start6
+13:05:25  demo_flood started (run 6, pid 12352)
+13:05:25  demo_flood run 6 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start6
+13:05:28  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:05:28  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:05:33  the house's Home Assistant is back; starting demo_subscribe again
+13:05:33  the house's Home Assistant is back; starting demo_flood again
+13:05:33  demo_subscribe started (run 7, pid 12374)
+13:05:33  demo_subscribe run 7 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start7
+13:05:33  demo_flood started (run 7, pid 12380)
+13:05:33  demo_flood run 7 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start7
+13:05:36  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:05:36  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:05:41  the house's Home Assistant is back; starting demo_subscribe again
+13:05:41  the house's Home Assistant is back; starting demo_flood again
+13:05:41  demo_subscribe started (run 8, pid 12402)
+13:05:41  demo_subscribe run 8 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start8
+13:05:41  demo_flood started (run 8, pid 12408)
+13:05:41  demo_flood run 8 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start8
+13:05:44  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:05:44  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:05:49  the house's Home Assistant is back; starting demo_subscribe again
+13:05:49  the house's Home Assistant is back; starting demo_flood again
+13:05:49  demo_subscribe started (run 9, pid 12440)
+13:05:49  demo_subscribe run 9 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start9
+13:05:49  demo_flood started (run 9, pid 12446)
+13:05:49  demo_flood run 9 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start9
+13:05:52  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:05:52  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:05:57  the house's Home Assistant is back; starting demo_subscribe again
+13:05:57  the house's Home Assistant is back; starting demo_flood again
+13:05:57  demo_subscribe started (run 10, pid 12469)
+13:05:57  demo_subscribe run 10 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start10
+13:05:57  demo_flood started (run 10, pid 12475)
+13:05:57  demo_flood run 10 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start10
+13:06:00  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:06:00  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:06:05  the house's Home Assistant is back; starting demo_subscribe again
+13:06:05  the house's Home Assistant is back; starting demo_flood again
+13:06:05  demo_subscribe started (run 11, pid 12497)
+13:06:05  demo_subscribe run 11 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start11
+13:06:06  demo_flood started (run 11, pid 12503)
+13:06:06  demo_flood run 11 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start11
+13:06:08  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:06:08  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:06:13  the house's Home Assistant is back; starting demo_subscribe again
+13:06:13  the house's Home Assistant is back; starting demo_flood again
+13:06:14  demo_subscribe started (run 12, pid 12526)
+13:06:14  demo_subscribe run 12 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start12
+13:06:14  demo_flood started (run 12, pid 12532)
+13:06:14  demo_flood run 12 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start12
+13:06:17  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:06:17  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:06:22  the house's Home Assistant is back; starting demo_subscribe again
+13:06:22  the house's Home Assistant is back; starting demo_flood again
+13:06:22  demo_subscribe started (run 13, pid 12554)
+13:06:22  demo_subscribe run 13 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start13
+13:06:22  demo_flood started (run 13, pid 12560)
+13:06:22  demo_flood run 13 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start13
+13:06:25  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:06:25  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:06:30  the house's Home Assistant is back; starting demo_subscribe again
+13:06:30  the house's Home Assistant is back; starting demo_flood again
+13:06:30  demo_subscribe started (run 14, pid 12583)
+13:06:30  demo_subscribe run 14 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start14
+13:06:30  demo_flood started (run 14, pid 12589)
+13:06:30  demo_flood run 14 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start14
+13:06:33  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:06:33  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:06:38  the house's Home Assistant is back; starting demo_subscribe again
+13:06:38  the house's Home Assistant is back; starting demo_flood again
+13:06:38  demo_subscribe started (run 15, pid 12611)
+13:06:38  demo_subscribe run 15 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start15
+13:06:38  demo_flood started (run 15, pid 12617)
+13:06:38  demo_flood run 15 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start15
+13:06:41  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:06:41  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:06:46  the house's Home Assistant is back; starting demo_subscribe again
+13:06:46  the house's Home Assistant is back; starting demo_flood again
+13:06:46  demo_subscribe started (run 16, pid 12649)
+13:06:46  demo_subscribe run 16 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start16
+13:06:46  demo_flood started (run 16, pid 12655)
+13:06:46  demo_flood run 16 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start16
+13:06:49  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:06:49  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:06:54  the house's Home Assistant is back; starting demo_subscribe again
+13:06:54  the house's Home Assistant is back; starting demo_flood again
+13:06:54  demo_subscribe started (run 17, pid 12678)
+13:06:54  demo_subscribe run 17 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start17
+13:06:54  demo_flood started (run 17, pid 12684)
+13:06:54  demo_flood run 17 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start17
+13:06:57  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:06:57  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:07:02  the house's Home Assistant is back; starting demo_subscribe again
+13:07:02  the house's Home Assistant is back; starting demo_flood again
+13:07:02  demo_subscribe started (run 18, pid 12706)
+13:07:02  demo_subscribe run 18 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start18
+13:07:02  demo_flood started (run 18, pid 12712)
+13:07:02  demo_flood run 18 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start18
+13:07:05  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:07:05  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:07:10  the house's Home Assistant is back; starting demo_subscribe again
+13:07:10  the house's Home Assistant is back; starting demo_flood again
+13:07:10  demo_subscribe started (run 19, pid 12734)
+13:07:10  demo_subscribe run 19 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start19
+13:07:10  demo_flood started (run 19, pid 12740)
+13:07:10  demo_flood run 19 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start19
+13:07:13  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:07:13  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:07:18  the house's Home Assistant is back; starting demo_subscribe again
+13:07:18  the house's Home Assistant is back; starting demo_flood again
+13:07:18  demo_subscribe started (run 20, pid 12762)
+13:07:18  demo_subscribe run 20 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start20
+13:07:18  demo_flood started (run 20, pid 12768)
+13:07:18  demo_flood run 20 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start20
+13:07:21  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:07:21  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:07:26  the house's Home Assistant is back; starting demo_subscribe again
+13:07:26  the house's Home Assistant is back; starting demo_flood again
+13:07:26  demo_subscribe started (run 21, pid 12790)
+13:07:26  demo_subscribe run 21 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start21
+13:07:26  demo_flood started (run 21, pid 12796)
+13:07:26  demo_flood run 21 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start21
+13:07:29  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:07:29  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:07:34  the house's Home Assistant is back; starting demo_subscribe again
+13:07:34  the house's Home Assistant is back; starting demo_flood again
+13:07:34  demo_subscribe started (run 22, pid 12819)
+13:07:34  demo_subscribe run 22 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start22
+13:07:34  demo_flood started (run 22, pid 12825)
+13:07:34  demo_flood run 22 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start22
+13:07:37  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:07:37  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:07:42  the house's Home Assistant is back; starting demo_subscribe again
+13:07:42  the house's Home Assistant is back; starting demo_flood again
+13:07:42  demo_subscribe started (run 23, pid 12847)
+13:07:42  demo_subscribe run 23 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start23
+13:07:42  demo_flood started (run 23, pid 12853)
+13:07:42  demo_flood run 23 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start23
+13:07:45  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:07:45  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:07:50  the house's Home Assistant is back; starting demo_subscribe again
+13:07:50  the house's Home Assistant is back; starting demo_flood again
+13:07:50  demo_subscribe started (run 24, pid 12886)
+13:07:50  demo_subscribe run 24 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start24
+13:07:51  demo_flood started (run 24, pid 12892)
+13:07:51  demo_flood run 24 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start24
+13:07:54  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:07:54  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:07:59  the house's Home Assistant is back; starting demo_subscribe again
+13:07:59  the house's Home Assistant is back; starting demo_flood again
+13:07:59  demo_subscribe started (run 25, pid 12915)
+13:07:59  demo_subscribe run 25 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start25
+13:07:59  demo_flood started (run 25, pid 12921)
+13:07:59  demo_flood run 25 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start25
+13:08:02  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:08:02  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:08:07  the house's Home Assistant is back; starting demo_subscribe again
+13:08:07  the house's Home Assistant is back; starting demo_flood again
+13:08:07  demo_subscribe started (run 26, pid 12944)
+13:08:07  demo_subscribe run 26 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start26
+13:08:07  demo_flood started (run 26, pid 12950)
+13:08:07  demo_flood run 26 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start26
+13:08:10  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:08:10  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:08:15  the house's Home Assistant is back; starting demo_subscribe again
+13:08:15  the house's Home Assistant is back; starting demo_flood again
+13:08:15  demo_subscribe started (run 27, pid 12973)
+13:08:15  demo_subscribe run 27 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start27
+13:08:15  demo_flood started (run 27, pid 12979)
+13:08:15  demo_flood run 27 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start27
+13:08:18  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:08:18  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:08:23  the house's Home Assistant is back; starting demo_subscribe again
+13:08:23  the house's Home Assistant is back; starting demo_flood again
+13:08:23  demo_subscribe started (run 28, pid 13001)
+13:08:23  demo_subscribe run 28 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start28
+13:08:23  demo_flood started (run 28, pid 13007)
+13:08:23  demo_flood run 28 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start28
+13:08:26  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:08:26  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:08:31  the house's Home Assistant is back; starting demo_subscribe again
+13:08:31  the house's Home Assistant is back; starting demo_flood again
+13:08:31  demo_subscribe started (run 29, pid 13029)
+13:08:31  demo_subscribe run 29 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start29
+13:08:31  demo_flood started (run 29, pid 13035)
+13:08:31  demo_flood run 29 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start29
+13:08:34  the house's Home Assistant went away (the connection to (A) failed: [Errno 32] Broken pipe); demo_subscribe is stopped until it is back
+13:08:34  the house's Home Assistant went away (the connection to (A) failed: [Errno 32] Broken pipe); demo_flood is stopped until it is back
+13:08:39  the house's Home Assistant is back; starting demo_subscribe again
+13:08:39  the house's Home Assistant is back; starting demo_flood again
+13:08:39  demo_subscribe started (run 30, pid 13057)
+13:08:39  demo_subscribe run 30 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start30
+13:08:39  demo_flood started (run 30, pid 13063)
+13:08:39  demo_flood run 30 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start30
+13:08:42  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:08:42  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:08:47  the house's Home Assistant is back; starting demo_subscribe again
+13:08:47  the house's Home Assistant is back; starting demo_flood again
+13:08:47  demo_subscribe started (run 31, pid 13095)
+13:08:47  demo_subscribe run 31 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start31
+13:08:47  demo_flood started (run 31, pid 13101)
+13:08:47  demo_flood run 31 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start31
+13:08:50  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:08:50  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:08:55  the house's Home Assistant is back; starting demo_subscribe again
+13:08:55  the house's Home Assistant is back; starting demo_flood again
+13:08:55  demo_subscribe started (run 32, pid 13123)
+13:08:55  demo_subscribe run 32 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start32
+13:08:56  demo_flood started (run 32, pid 13129)
+13:08:56  demo_flood run 32 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start32
+13:08:58  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:08:58  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:09:03  the house's Home Assistant is back; starting demo_subscribe again
+13:09:03  the house's Home Assistant is back; starting demo_flood again
+13:09:03  demo_subscribe started (run 33, pid 13154)
+13:09:03  demo_subscribe run 33 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start33
+13:09:04  demo_flood started (run 33, pid 13160)
+13:09:04  demo_flood run 33 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start33
+13:09:06  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:09:06  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:09:11  the house's Home Assistant is back; starting demo_subscribe again
+13:09:11  the house's Home Assistant is back; starting demo_flood again
+13:09:12  demo_subscribe started (run 34, pid 13231)
+13:09:12  demo_subscribe run 34 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start34
+13:09:12  demo_flood started (run 34, pid 13237)
+13:09:12  demo_flood run 34 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start34
+13:09:14  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:09:14  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:09:19  the house's Home Assistant is back; starting demo_subscribe again
+13:09:19  the house's Home Assistant is back; starting demo_flood again
+13:09:20  demo_subscribe started (run 35, pid 13259)
+13:09:20  demo_subscribe run 35 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start35
+13:09:20  demo_flood started (run 35, pid 13265)
+13:09:20  demo_flood run 35 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start35
+13:09:22  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:09:23  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:09:28  the house's Home Assistant is back; starting demo_subscribe again
+13:09:28  the house's Home Assistant is back; starting demo_flood again
+13:09:28  demo_subscribe started (run 36, pid 13287)
+13:09:28  demo_subscribe run 36 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start36
+13:09:28  demo_flood started (run 36, pid 13293)
+13:09:28  demo_flood run 36 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start36
+13:09:31  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:09:31  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:09:36  the house's Home Assistant is back; starting demo_subscribe again
+13:09:36  the house's Home Assistant is back; starting demo_flood again
+13:09:36  demo_subscribe started (run 37, pid 13316)
+13:09:36  demo_subscribe run 37 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start37
+13:09:36  demo_flood started (run 37, pid 13322)
+13:09:36  demo_flood run 37 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start37
+13:09:39  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_subscribe is stopped until it is back
+13:09:39  the house's Home Assistant went away (the connection to (A) failed: [Errno 104] Connection reset by peer); demo_flood is stopped until it is back
+13:09:44  the house's Home Assistant is back; starting demo_subscribe again
+13:09:44  the house's Home Assistant is back; starting demo_flood again
+13:09:44  demo_subscribe started (run 38, pid 13344)
+13:09:44  demo_subscribe run 38 folder /tmp/supervise-rtcjpdf7/.confine/demo_subscribe-start38
+13:09:44  demo_flood started (run 38, pid 13350)
+13:09:44  demo_flood run 38 folder /tmp/supervise-rtcjpdf7/.confine/demo_flood-start38
+13:09:44  stopped

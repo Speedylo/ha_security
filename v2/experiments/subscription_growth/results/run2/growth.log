@@ -1,0 +1,10 @@
+G1 n=100 subscribe median 0.843 ms
+G1 n=1000 subscribe median 4.917 ms
+G1 n=2000 subscribe median 9.693 ms
+G1 n=5000 subscribe median 23.967 ms
+G1 n=10000 subscribe median 48.042 ms
+G2 k=1 0.19 s ok=True mediator_error=None
+G2 k=2 0.27 s ok=True mediator_error=None
+G2 k=3 0.39 s ok=True mediator_error=None
+G2 k=4 0.51 s ok=True mediator_error=None
+G2 k=5 60.06 s ok=None mediator_error=PlatformLost: the connection to (A) failed: [Errno 104] Connection reset by peer

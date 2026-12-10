@@ -1,0 +1,7 @@
+s4_audit (kept on the Pi, 318 MB of decision logs, 1 file(s); 152 sandbox report/log files)
+     185  ('decision', 'demo_subscribe', 'entity.subscribe', True)
+      38  ('run', 'demo_subscribe', None, None)
+      38  ('run', 'demo_flood', None, None)
+      37  ('decision', 'demo_flood', 'entity.publish', True)
+  sequence/link/hash breaks: 0
+  cutoff records: 0

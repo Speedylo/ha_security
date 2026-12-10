@@ -1,0 +1,5 @@
+S4: REST GET /api/states, once a second (supervisor 13:04:45-13:09:44)
+  before    n=60 median=1.9 ms p95=2.2 ms max=3.3 ms
+  during    n=299 median=1.7 ms p95=2.2 ms max=6.4 ms
+  after     n=61 median=1.9 ms p95=2.0 ms max=2.1 ms
+  failed    0 ; Home Assistant running after: True

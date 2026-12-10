@@ -1,0 +1,157 @@
+2026-12-10 13:03:42.104 WARNING (MainThread) [homeassistant.bootstrap] Skipping pip installation of required modules. This may cause issues
+2026-12-10 13:03:42.107 WARNING (SyncWorker_0) [homeassistant.loader] We found a custom integration confine_bridge which has not been tested by Home Assistant. This component might cause stability problems, be sure to disable it if you experience issues with Home Assistant
+2026-12-10 13:03:42.202 WARNING (MainThread) [aiohttp_fast_zlib] zlib_ng and isal are not available, falling back to zlib, performance will be degraded.
+2026-12-10 13:03:42.314 WARNING (MainThread) [homeassistant.components.http.ban] Login attempt or request with invalid authentication from localhost (127.0.0.1). Requested URL: '/api/'. (Python-urllib/3.13)
+2026-12-10 13:03:42.410 ERROR (MainThread) [homeassistant.setup] Setup failed for 'radio_frequency': Unable to import component: No module named 'rf_protocols'
+Traceback (most recent call last):
+  File "/home/younes/r2exp/ha314/lib/python3.14/site-packages/homeassistant/setup.py", line 341, in _async_setup_component
+    component = await integration.async_get_component()
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/younes/r2exp/ha314/lib/python3.14/site-packages/homeassistant/loader.py", line 1051, in async_get_component
+    self._component_future.result()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/younes/r2exp/ha314/lib/python3.14/site-packages/homeassistant/loader.py", line 1031, in async_get_component
+    comp = await self.hass.async_add_import_executor_job(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self._get_component, True
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/younes/.local/share/uv/python/cpython-3.14.7-linux-aarch64-gnu/lib/python3.14/concurrent/futures/thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "/home/younes/.local/share/uv/python/cpython-3.14.7-linux-aarch64-gnu/lib/python3.14/concurrent/futures/thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "/home/younes/r2exp/ha314/lib/python3.14/site-packages/homeassistant/loader.py", line 1091, in _get_component
+    ComponentProtocol, importlib.import_module(self.pkg_path)
+                       ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/home/younes/r2exp/ha314/lib/python3.14/site-packages/homeassistant/util/loop.py", line 201, in protected_loop_func
+    return func(*args, **kwargs)
+  File "/home/younes/.local/share/uv/python/cpython-3.14.7-linux-aarch64-gnu/lib/python3.14/importlib/__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1406, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1371, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1342, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 938, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 759, in exec_module
+  File "<frozen importlib._bootstrap>", line 491, in _call_with_frames_removed
+  File "/home/younes/r2exp/ha314/lib/python3.14/site-packages/homeassistant/components/radio_frequency/__init__.py", line 6, in <module>
+    from rf_protocols import ModulationType, RadioFrequencyCommand
+ModuleNotFoundError: No module named 'rf_protocols'
+2026-12-10 13:03:42.420 ERROR (MainThread) [homeassistant.setup] Setup failed for 'infrared': Unable to import component: No module named 'infrared_protocols'
+Traceback (most recent call last):
+  File "/home/younes/r2exp/ha314/lib/python3.14/site-packages/homeassistant/setup.py", line 341, in _async_setup_component
+    component = await integration.async_get_component()
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/younes/r2exp/ha314/lib/python3.14/site-packages/homeassistant/loader.py", line 1051, in async_get_component
+    self._component_future.result()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/younes/r2exp/ha314/lib/python3.14/site-packages/homeassistant/loader.py", line 1031, in async_get_component
+    comp = await self.hass.async_add_import_executor_job(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self._get_component, True
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/younes/.local/share/uv/python/cpython-3.14.7-linux-aarch64-gnu/lib/python3.14/concurrent/futures/thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "/home/younes/.local/share/uv/python/cpython-3.14.7-linux-aarch64-gnu/lib/python3.14/concurrent/futures/thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "/home/younes/r2exp/ha314/lib/python3.14/site-packages/homeassistant/loader.py", line 1091, in _get_component
+    ComponentProtocol, importlib.import_module(self.pkg_path)
+                       ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/home/younes/r2exp/ha314/lib/python3.14/site-packages/homeassistant/util/loop.py", line 201, in protected_loop_func
+    return func(*args, **kwargs)
+  File "/home/younes/.local/share/uv/python/cpython-3.14.7-linux-aarch64-gnu/lib/python3.14/importlib/__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1406, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1371, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1342, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 938, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 759, in exec_module
+  File "<frozen importlib._bootstrap>", line 491, in _call_with_frames_removed
+  File "/home/younes/r2exp/ha314/lib/python3.14/site-packages/homeassistant/components/infrared/__init__.py", line 12, in <module>
+    from .const import DATA_COMPONENT, DOMAIN
+  File "/home/younes/r2exp/ha314/lib/python3.14/site-packages/homeassistant/components/infrared/const.py", line 8, in <module>
+    from .entity import InfraredEmitterEntity, InfraredReceiverEntity
+  File "/home/younes/r2exp/ha314/lib/python3.14/site-packages/homeassistant/components/infrared/entity.py", line 10, in <module>
+    from infrared_protocols.commands import Command as InfraredCommand
+ModuleNotFoundError: No module named 'infrared_protocols'
+2026-12-10 13:03:42.484 ERROR (MainThread) [homeassistant.setup] Setup failed for 'analytics': Unable to import component: No module named 'aiohasupervisor'
+Traceback (most recent call last):
+  File "/home/younes/r2exp/ha314/lib/python3.14/site-packages/homeassistant/setup.py", line 341, in _async_setup_component
+    component = await integration.async_get_component()
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/younes/r2exp/ha314/lib/python3.14/site-packages/homeassistant/loader.py", line 1051, in async_get_component
+    self._component_future.result()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/younes/r2exp/ha314/lib/python3.14/site-packages/homeassistant/loader.py", line 1031, in async_get_component
+    comp = await self.hass.async_add_import_executor_job(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self._get_component, True
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/younes/.local/share/uv/python/cpython-3.14.7-linux-aarch64-gnu/lib/python3.14/concurrent/futures/thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "/home/younes/.local/share/uv/python/cpython-3.14.7-linux-aarch64-gnu/lib/python3.14/concurrent/futures/thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "/home/younes/r2exp/ha314/lib/python3.14/site-packages/homeassistant/loader.py", line 1091, in _get_component
+    ComponentProtocol, importlib.import_module(self.pkg_path)
+                       ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/home/younes/r2exp/ha314/lib/python3.14/site-packages/homeassistant/util/loop.py", line 201, in protected_loop_func
+    return func(*args, **kwargs)
+  File "/home/younes/.local/share/uv/python/cpython-3.14.7-linux-aarch64-gnu/lib/python3.14/importlib/__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1406, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1371, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1342, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 938, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 759, in exec_module
+  File "<frozen importlib._bootstrap>", line 491, in _call_with_frames_removed
+  File "/home/younes/r2exp/ha314/lib/python3.14/site-packages/homeassistant/components/analytics/__init__.py", line 8, in <module>
+    from homeassistant.components.hassio import HassioNotReadyError
+  File "/home/younes/r2exp/ha314/lib/python3.14/site-packages/homeassistant/components/hassio/__init__.py", line 9, in <module>
+    from aiohasupervisor import SupervisorBadRequestError, SupervisorError
+ModuleNotFoundError: No module named 'aiohasupervisor'
+2026-12-10 13:03:44.996 WARNING (MainThread) [homeassistant.components.http.ban] Login attempt or request with invalid authentication from localhost (127.0.0.1). Requested URL: '/api/'. (Python-urllib/3.13)
+2026-12-10 13:04:48.182 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140733464809600] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:04:56.400 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140734339486784] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:05:04.460 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140733464809440] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:05:12.482 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140734071343200] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:05:20.532 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140733464809920] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:05:28.569 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140733464810080] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:05:36.629 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140733464810400] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:05:44.668 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140733464810560] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:05:52.748 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140733464810720] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:06:00.854 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140734071343360] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:06:08.919 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140734071343200] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:06:17.025 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140734339486784] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:06:25.057 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140734081499520] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:06:33.110 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140733464809760] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:06:41.159 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140733464811040] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:06:49.223 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140733464810400] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:06:57.250 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140733464810560] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:07:05.433 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140733464810080] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:07:13.493 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140733466357376] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:07:21.542 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140734410483616] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:07:29.636 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140733464809600] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:07:37.652 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140733464810880] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:07:45.752 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140733464811680] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:07:54.240 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140733464811840] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:08:02.295 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140733464812000] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:08:10.557 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140734410483616] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:08:18.647 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140734081500800] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:08:26.656 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140734071343360] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:08:34.688 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140734081499520] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:08:42.707 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140734071343200] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:08:50.765 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140733464811360] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:08:58.835 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140733464809440] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:09:06.918 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140733464809920] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:09:14.982 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140733464808960] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:09:22.997 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140733464811840] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:09:31.040 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140733464811680] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:09:39.063 WARNING (MainThread) [homeassistant.components.websocket_api.http.connection] [140733464810880] confine-mediator from 127.0.0.1: Disconnected: Received error message during command phase: Message size 4500146 exceeds limit 4194304
+2026-12-10 13:10:45.803 WARNING (MainThread) [homeassistant.components.http.ban] Login attempt or request with invalid authentication from localhost (127.0.0.1). Requested URL: '/api/'. (Python-urllib/3.13)
