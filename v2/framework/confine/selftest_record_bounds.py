@@ -44,14 +44,15 @@ def check(claim: str, condition: bool, detail: str = "") -> None:
     print(f"{PASS if condition else FAIL}  {claim}{f'  — {detail}' if detail else ''}")
 
 
-def component(root: Path, domain: str) -> Path:
+def component(root: Path, domain: str, services: list[str] | None = None) -> Path:
     directory = root / "custom_components" / domain
     directory.mkdir(parents=True, exist_ok=True)
     (directory / "__init__.py").write_text("")
     (directory / "manifest.json").write_text(json.dumps(
         {"domain": domain, "name": domain, "version": "1.0.0", "requirements": [],
          "permissions": {"schema_version": 1,
-                         "entities": {"subscribe": ["binary_sensor.*"]}}}))
+                         "entities": {"subscribe": ["binary_sensor.*"]},
+                         **({"services": {"call": services}} if services else {})}}))
     approve_as_experimenter(directory)
     return directory
 
@@ -86,7 +87,9 @@ def last_line(path: Path) -> str:
 def main() -> int:
     with tempfile.TemporaryDirectory() as tmp:
         root = Path(tmp)
-        one, two = component(root, "one"), component(root, "two")
+        # Amendment 1: "one" is granted a service, so a refused call reaches the reason that
+        # quotes its target ("... matches no clause"), which R2b is about.
+        one, two = component(root, "one", ["light.turn_on"]), component(root, "two")
         platform = Platform()
         path = root / "log" / "decisions.jsonl"
         log = AuditLog(path=path)
@@ -114,6 +117,10 @@ def main() -> int:
         check("the record is under 16 KiB", len(line) < 16 * KIB, f"{len(line):,} bytes")
         check("its reason is at most 1,100 characters", len(str(record.get("reason"))) <= 1100,
               f"{len(str(record.get('reason'))):,} characters")
+
+        # Amendment 1: a request whose claimed identity is huge, which R7 is about.
+        ask(mediator, sandbox, {"op": "entity.read", "entity": "lock.front_door",
+                                "integration": "z" * 500_000})
 
         print("\nR3, R4 — controls\n")
         ask(mediator, sandbox, {"op": "entity.read", "entity": "lock.front_door"})

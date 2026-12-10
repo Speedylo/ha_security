@@ -59,3 +59,20 @@ A sandbox can still refuse-loop just under the flood rate with small requests, a
 that costs a few hundred bytes a record (about 2 KB/s at most), not megabytes. Nothing rotates the
 durable log, and a full disk still stops the supervisor (it fails closed): both are existing limits,
 reported, not changed here.
+
+## Amendment 1 (10 December 2026, after W1, before the fix)
+
+**W1 was partly refuted** (`results/w1_as_written.txt`, `507859c`): R1a, R1b, R2a and R5b failed as
+predicted, but R2b and R7 passed, because no request in the test reached the paths they are about.
+The R2 manifest granted no services, so the refusal's reason was the short "nothing is declared at
+/permissions/services/call", not "... matches no clause", which quotes the target; and no request
+claimed an identity. The defect those checks name is still in the code (`Manifest.decide`'s
+"{target!r} matches no clause at {pointer}"; `Mediator._record` and `AuditLog.decision` keep
+`claimed` as sent).
+
+**The test is amended** so both are reached: "one" is granted `light.turn_on`, so the refused
+500,000-character service gets the quoting reason; and one more request, a refused read, claims an
+identity of 500,000 characters before the controls. Nothing else changes.
+
+**W1' (amended test, today's code):** fails exactly R1a, R1b, R2a, R2b, R5b and R7; R3, R4 and R6
+pass. W2–W4 are unchanged.
