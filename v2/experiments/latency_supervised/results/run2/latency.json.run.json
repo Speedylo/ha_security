@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "measure.py",
+    "--log-dir",
+    "/home/younes/r2exp/latsup-20261210/logs2",
+    "--json",
+    "results/run2/latency.json"
+  ],
+  "cwd": "/home/younes/r2exp/latsup-20261210/clone/v2/experiments/latency_supervised",
+  "executable": "/usr/bin/python3",
+  "python": "3.13.5",
+  "host": "raspberrypi",
+  "machine": "aarch64",
+  "time": "2026-12-10T15:36:08+0100",
+  "commit": "4f5655029de2c65fcd7707d74f2c8a26d573fc29",
+  "uncommitted_changes": false,
+  "resolve_before": "2026-10-06T00:00:00Z"
+}
