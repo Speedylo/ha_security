@@ -83,3 +83,19 @@ defect and the fix is Younes's decision.
   pinned peer and arrive in one read. It passed on the Pi on 23 November and 9 December. If it
   fails there now on that check alone, and its output shows both strings at the pinned peer, it is
   recorded as that pre-existing flake, not as a Q3 failure. Any other failure counts.
+
+## Amendment 2 (11 December 2026, before the run): a deviation, one more run of regensburg_transport
+
+Q5 allowed one rerun, and it is spent (`results/q3_q5.txt`): regensburg_transport failed at 23:14, and
+again just after midnight, when it published "unavailable" for its next departure. The likely reason,
+not established, is that no bus left in its window at that hour. Younes decided on one more run, which
+departs from the rule above.
+
+- **What runs:** the same `endtoend_egress` step against the real (A), once, in the daytime, on the Pi
+  (`drivers/rerun_regensburg_daytime.sh`). It runs on `main` as committed with this note, so the
+  record and subscription bounds of 10 December are included, unlike the two earlier attempts.
+- **Prediction:** every check passes (16/16).
+- **If it holds:** Q5 is recorded as confirmed for regensburg_transport, by a run outside the rule, with both
+  failures still reported. **If any check fails,** Q5 stays not confirmed and the failed checks are
+  reported. There is no further rerun either way; a run stopped by a fault of the Pi or the driver
+  before the integration starts does not count.
