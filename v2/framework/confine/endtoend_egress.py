@@ -68,6 +68,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -139,6 +140,10 @@ SUBJECTS: dict[str, dict] = {
         # add, so the first poll needs a window longer than that — 40 s saw none in any arm.
         "evidence": "next_departure",
         "numeric": False, "settle": 150.0,
+        # A departure board moves on between the arms, so a different departure is compared by time
+        # (`_moved_on`, 11 December 2026). The integration adds two hours to the API's UTC times,
+        # in winter as in summer (`stop_event.py`), so that is what its displayed times are ahead by.
+        "departure_ahead_of_utc": 2,
     },
     "pirateweather": {
         # T3. The one subject here that needs a credential, and the first in the project to run
@@ -496,6 +501,29 @@ def _fetched(report: dict, numeric: bool = True, domain: str | None = None,
     return out
 
 
+def _moved_on(a_state: str, b_state: str, b_time: float | None, ahead: int) -> bool:
+    """Whether arm B shows a later departure only because arm A's had left when B fetched.
+
+    Times, not words: A's departure (`... at H:MM`) must be over by `b_time`, the mediator's own
+    record of B's publish, and B's must not be. Anything else that differs is still a failure.
+    Displayed times drop the seconds, so a departure counts as over one minute after its own.
+    """
+    shown = [re.search(r" at (\d{1,2}):(\d{2})$", str(s)) for s in (a_state, b_state)]
+    if not all(shown) or b_time is None:
+        return False
+    since = [(b_time - 60 * (60 * (int(m[1]) - ahead) + int(m[2])) + 43200) % 86400 - 43200
+             for m in shown]                         # seconds since each departure, within 12 h
+    return since[0] >= 60 > since[1]
+
+
+def _published_at(report: dict, entity: str) -> float | None:
+    """When the mediator last granted a publish of `entity`, from its durable record."""
+    times = [r["time"] for r in (json.loads(x) if isinstance(x, str) else x
+                                 for x in report.get("durable_raw") or [])
+             if r.get("op") == "entity.publish" and r.get("allowed") and r.get("target") == entity]
+    return max(times, default=None)
+
+
 def _egress(report: dict, allowed: bool) -> list[dict]:
     return [d for d in (report.get("logged") or [])
             if d.get("op") == "network.egress" and bool(d.get("allowed")) is allowed]
@@ -702,8 +730,17 @@ def evaluate(domain: str, subject: dict, declared_set: set, fetched_in, reports:
     # §7.27's claim was not that a value appeared but that it was *the same number*. Added in
     # §7.31 after `regensburg_transport` passed on a sensor's own fallback `0`, which arm C could
     # not catch because C's flow failed before any entity existed.
-    check(results, any(base_values.get(e["entity"]) == e["state"] for e in fetched),
-          "**F2** — and at least one value equals arm A's, fetched from the same API minutes apart",
+    ahead = subject.get("departure_ahead_of_utc")
+    moved = [e for e in fetched if ahead is not None and e["entity"] in base_values
+             and _moved_on(base_values[e["entity"]], e["state"],
+                           _published_at(declared, e["entity"]), ahead)]
+    for entry in moved:
+        print(f"       moved on: A's departure ({base_values[entry['entity']]}) had left when B "
+              f"published {entry['state']}")
+    check(results, bool(moved)
+          or any(base_values.get(e["entity"]) == e["state"] for e in fetched),
+          "**F2** — and at least one value equals arm A's, fetched from the same API minutes apart"
+          + (", or the departure board had moved on" if ahead is not None else ""),
           f"B={[(e['entity'], e['state']) for e in fetched[:4]]} A={list(base_values.items())[:4]}")
 
     allowed = _egress(declared, True)

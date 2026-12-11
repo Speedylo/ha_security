@@ -38,3 +38,18 @@ was already spent). Final code, a09ec24, 11:05-11:21 (+01:00). Raw output: pi_20
    Everything else passed: the integration loaded confined, fetched from its declared destination and
      published a departure (not "unavailable", as it did just after midnight); nothing it asked for was
      refused; both chains verify; without the clause nothing crossed.
+
+Q5 RE-SCORED, 11 December 2026 (PREDICTION.md, Amendment 3: the check corrected after the results; nothing rerun).
+   The integration shows the API's UTC times plus two hours. The confined publish is timed by the mediator.
+     9 Dec 23:14 run:   A's bus left 22:09 UTC; B published at 22:10:50, a 22:16 bus.  15/16 -> 16/16.
+     9 Dec rerun:       A's bus was due 23:02 UTC; B fetched at 22:59:51 and published no value.
+                        13/16, unchanged: still a failure.
+     11 Dec daytime:    A's bus left 10:15 UTC; B published at 10:17:42, a 10:20 bus.  15/16 -> 16/16.
+   Q5 HELD for regensburg_transport under the corrected check: its first run passes, and so does the daytime
+     one. The midnight rerun, not needed under this check, remains an unexplained failure. Its reading above,
+     and in Amendment 2, as no departure in the window is not supported: arm A had seen a bus still due.
+     The mediator granted both of B's fetches and refused nothing.
+   Checked against cases that must fail (arms swapped, A's bus not yet gone, B's already gone, B unavailable,
+     B an hour wrong, no recorded time): all still fail. Of the ten other saved results, one changes
+     (the entity-name run of 9 December, 15/16 -> 16/16). Three of October and November still fail 15/16:
+     the same bus, with its estimate revised by a minute, which this correction does not cover.

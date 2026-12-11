@@ -99,3 +99,11 @@ departs from the rule above.
   failures still reported. **If any check fails,** Q5 stays not confirmed and the failed checks are
   reported. There is no further rerun either way; a run stopped by a fault of the Pi or the driver
   before the integration starts does not count.
+
+## Amendment 3 (11 December 2026, after the daytime run): the live-value check corrected
+
+Made after the results, at Younes's decision: a value that differs only because the departure board moved
+on is not a failure. `endtoend_egress` now accepts a different departure from regensburg_transport only
+if the confined arm's publish, timed by the mediator's record, came after the unconfined arm's bus
+had left and before its own did. Any other difference, an "unavailable" included, still fails. No run was repeated; the
+saved results were re-scored with `--recheck` (`results/q3_q5.txt`). The scores as first measured stay reported.
