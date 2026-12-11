@@ -27,3 +27,14 @@ Q5 NOT CONFIRMED for one integration; the other fourteen as on 9 December.
      regensburg_transport, pending Younes's decision.
    drivers/rerun_regensburg.sh is a copy of entity_name_check's; its header note about a failed first
    attempt belongs to that run, not this one.
+
+Q5, regensburg_transport, 11 December 2026 (PREDICTION.md, Amendment 2; a deviation: the one rerun allowed
+was already spent). Final code, a09ec24, 11:05-11:21 (+01:00). Raw output: pi_20261211_regensburg_daytime/.
+   15/16. Predicted 16/16: REFUTED, so Q5 stays NOT CONFIRMED for regensburg_transport. No further rerun.
+   The one failed check is the live-value comparison: the confined arm published "2 Graß via Geibelplatz
+     at 12:20" and the unconfined arm, fetched minutes earlier, "1 Pommernstraße at 12:15". Both are
+     departures; the board had moved on between the two arms, or it had not and they differ for another
+     reason: this check cannot tell. The same check failed, alone, at 23:14 on 9 December.
+   Everything else passed: the integration loaded confined, fetched from its declared destination and
+     published a departure (not "unavailable", as it did just after midnight); nothing it asked for was
+     refused; both chains verify; without the clause nothing crossed.
