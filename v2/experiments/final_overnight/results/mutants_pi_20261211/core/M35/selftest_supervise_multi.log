@@ -1,0 +1,45 @@
+
+1 — one supervisor starts both, on one mediator
+
+  ok    demo_flood's sandbox started  — pid 90036
+  ok    demo_stubborn's sandbox started  — pid 90042
+  ok    two processes
+  ok    each in its own cgroup, named for this supervisor  — /sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/sup-demo_flood-90022-1, /sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/sup-demo_stubborn-90022-1
+  ok    both integrations have published their switch
+  ok    one durable log holds both  — 1 file(s)
+
+2 — demo_stubborn is cut off; demo_flood is still served (M89)
+
+  ok    the supervisor is told
+  ok    demo_stubborn's process is gone  — pid 90042
+  ok    and its cgroup
+  ok    demo_flood was not touched: same process, same cgroup
+  ok    a press to demo_flood after the cut-off is decided by the same mediator  — 0 -> 1
+  ok    and demo_flood's sandbox is still running  — pid 90036
+
+3 — demo_stubborn's Repairs issue is submitted; only demo_stubborn starts again
+
+  ok    the house shows its Repairs issue
+  ok    the fix flow completes  — create_entry
+  ok    demo_stubborn run 2 started  — pid 90065
+  ok    demo_flood is the same process
+  ok    the log holds one cut-off and one reinstatement, both for it
+
+4 — (A) restarts; both come back under the same supervisor (M90)
+
+  ok    the supervisor saw (A) go
+  ok    demo_flood started again
+  ok    demo_stubborn started again
+  ok    both running, new processes  — demo_flood 90092, demo_stubborn 90098
+  ok    the same supervisor process
+
+5 — demo_flood's sandbox exits by itself; it is not restarted, demo_stubborn runs on
+
+  ok    the supervisor reports it
+  FAIL  and starts nothing in its place
+
+  stopped at: and starts nothing in its place
+
+  logs: /tmp/mutfinal-core-M35/selftest-supervise-multi-sf4hvcp_
+
+23/24 checks passed

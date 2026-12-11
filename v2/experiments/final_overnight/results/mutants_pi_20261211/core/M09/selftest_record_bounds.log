@@ -1,0 +1,27 @@
+
+R1 — a refused subscribe for a 900,000-character name
+
+  ok    the record is under 16 KiB  — 1,211 bytes
+  ok    its target is a prefix, the length and the digest  — {'length': 900000, 'prefix': 'binary_sensor.gaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+
+R2 — a refused service call for a 500,000-character service
+
+  ok    the record is under 16 KiB  — 1,208 bytes
+  ok    its reason is at most 1,100 characters  — 32 characters
+
+R3, R4 — controls
+
+  FAIL  (control) an ordinary refusal records its target exactly  — lock.front_door · no manifest is bound to one (S6)
+  ok    (control) a 1,024-character name is recorded exactly  — str
+
+R5 — huge refusals as fast as they are answered
+
+  ok    the sandbox is cut off  — after 99 sent, 0.8 s
+  ok    and the whole log is under 5 MB  — 129,863 bytes
+
+R6, R7 — the record as a whole
+
+  ok    (control) the chain verifies and reconciles with memory
+  ok    every in-memory reason and claimed identity is at most 1,100 characters  — longest 221
+
+9/10 checks passed

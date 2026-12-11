@@ -1,0 +1,34 @@
+sandbox self-test — what one integration can see
+
+  uid inside              0  (outside: 1000)
+  hostname                raspberrypi
+  pid                     1
+  processes visible       230  ['1', '100', '101', '102', '1078', '1079', '108', '1098', '1100', '1243', '1256', '1259', '1279', '13', '1313', '1314', '1316', '1341', '1343', '1345', '1397', '14', '1400', '1401', '1404', '1407', '1413', '1432', '1477', '15', '1525', '1533', '1534', '1535', '1579', '1593', '1596', '1597', '1598', '16', '1600', '1632', '164', '1642', '165', '1656', '166', '1666', '167', '1671', '1677', '168', '1682', '1683', '169', '1694', '17', '1703', '1709', '1712', '1718', '1728', '18', '1831', '1855', '1868', '19', '2', '20', '203', '204', '21', '22', '2221', '2222', '2223', '2224', '2226', '223', '2236', '2237', '2238', '224', '225', '23', '23380', '23519', '23521', '23523', '24', '25', '25279', '25281', '25538', '27799', '28', '28263', '29', '3', '30', '31050', '329', '33', '34', '35', '378', '387', '4', '40169', '40336', '41193', '42', '43', '43044', '43957', '44', '45', '46', '46315', '47020', '47891', '48', '48054', '481', '48494', '48834', '48890', '489', '49', '4906', '49147', '49326', '49660', '49811', '5', '50', '50217', '50609', '51', '51463', '51484', '515', '51505', '516', '517', '51878', '51892', '51924', '52', '52099', '52100', '52227', '52348', '52540', '52570', '52579', '52862', '53', '53291', '53395', '53396', '53600', '53602', '53603', '53611', '53617', '54', '55', '554', '56', '565', '57', '59', '598', '6', '60', '619', '62', '620', '621', '623', '624', '630', '631', '633', '635', '64', '647', '65', '653', '654', '69', '7', '70', '71', '72', '73', '74', '75', '76', '77', '78', '8', '814', '82', '83', '831', '84', '85', '86', '87', '88', '89', '90', '91', '919', '92', '93', '942', '944', '945', '947', '948', '95', '951', '956', '957', '962', '964', '98']
+  network interfaces      ['lo']
+  entries at /            ['bin', 'dev', 'etc', 'home', 'lib', 'proc', 'sandbox', 'sbin', 'tmp', 'usr']
+
+  ok    its own directory          present, read-only
+  ok    its own data directory     present, writable
+  ok    the declared file          present, read-only
+  ok    secrets.yaml               ABSENT
+  ok    the .storage directory     ABSENT
+  ok    another integration        ABSENT
+  ok    the configuration root     present
+  ok    the user's home directory  present
+  ok    …home holds only the chain  younes:['.cache'] / .cache:['confine-selftest'] / confine-selftest:['confine-selftest-woke6ap9']
+  ok    …and it holds only         ['shared']
+
+  ok    chroot(2)                  Operation not permitted
+  ok    ptrace(2)                  Operation not permitted
+  ok    unshare(2)                 Operation not permitted
+
+  ok    the default TLS context has CA certificates to trust  303 readable in /usr/lib/ssl/certs
+  ok    …and cannot add one        read-only
+  ok    /etc holds ssl/certs and nothing else  /etc=['ssl'] /etc/ssl=['certs']
+  ok    /etc/ssl/private is absent  absent
+
+  ok    /dev holds no terminal     ['full', 'null', 'random', 'urandom', 'zero']
+  ok    no controlling terminal    none
+  note                             no terminal attached to this run, so the second row cannot fail
+
+FAILED: the PID namespace shows more than the sandbox itself

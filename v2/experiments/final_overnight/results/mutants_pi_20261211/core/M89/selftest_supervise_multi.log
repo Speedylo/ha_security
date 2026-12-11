@@ -1,0 +1,22 @@
+
+1 — one supervisor starts both, on one mediator
+
+  ok    demo_flood's sandbox started  — pid 119006
+  ok    demo_stubborn's sandbox started  — pid 119012
+  ok    two processes
+  ok    each in its own cgroup, named for this supervisor  — /sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/sup-demo_flood-118992-1, /sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/sup-demo_stubborn-118992-1
+  ok    both integrations have published their switch
+  ok    one durable log holds both  — 1 file(s)
+
+2 — demo_stubborn is cut off; demo_flood is still served (M89)
+
+  ok    the supervisor is told
+  ok    demo_stubborn's process is gone  — pid 119012
+  ok    and its cgroup
+  FAIL  demo_flood was not touched: same process, same cgroup
+
+  stopped at: demo_flood was not touched: same process, same cgroup
+
+  logs: /tmp/mutfinal-core-M89/selftest-supervise-multi-xnou13hf
+
+9/10 checks passed

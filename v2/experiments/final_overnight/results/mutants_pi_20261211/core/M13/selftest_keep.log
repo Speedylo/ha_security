@@ -1,0 +1,10 @@
+
+1 — the first start logs in, and the kept folder holds its entry
+
+  FAIL  1. the sensor reads refresh-1  — refresh-4
+
+  stopped at: 1. the sensor reads refresh-1
+
+  logs: /tmp/mutfinal-core-M13/selftest-keep-2wgyvzii
+
+0/1 checks passed

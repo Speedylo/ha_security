@@ -1,0 +1,99 @@
+core/M01 applied to framework/confine/manifest.py: default deny becomes allow: a request matching no clause is granted
+core/M02 applied to framework/confine/mediator.py: identity is taken from the request's own `integration` field, not the socket
+core/M03 applied to framework/confine/manifest.py: an egress clause matches on the host and ignores the port
+core/M04 applied to framework/confine/egress.py: `is_public` accepts RFC 1918 addresses
+core/M05 applied to framework/confine/egress.py: `is_lan` accepts public addresses (§7.43's exfiltration)
+core/M06 applied to framework/confine/egress.py: the address resolved at request time is not re-checked before connecting
+core/M07 applied to framework/confine/mediator.py: an acting decision is recorded after it acts (§7.36.1)
+core/M08a applied to framework/confine/audit.py: the keyed MAC chain is not checked
+core/M08b applied to framework/confine/audit.py: the hash chain's link is not checked
+core/M09 applied to framework/confine/mediator.py: the manifest is not re-read at registration
+core/M10 applied to framework/confine/mediator.py: the subscription filter is bypassed: every subscriber gets every push
+core/M11 applied to framework/confine/mediator.py: the flood cut-off counts nothing
+core/M12 applied to framework/confine/mediator.py: a cut-off integration may register again
+core/M13 applied to framework/confine/seccomp.py: the seccomp filter allows the calls it lists instead of refusing them
+core/M14 applied to framework/confine/sandbox.py: the integration's own directory is mounted read-write
+core/M15 applied to framework/confine/sandbox.py: `/proc` is the host's, bound in, not a fresh mount of the sandbox's PID namespace
+core/M16 applied to framework/confine/mediator.py: a command's answer is accepted from a channel it was not sent to
+core/M17 applied to framework/confine/manifest.py: a wildcard in `services.call` (`lock.*`) is accepted at parse
+core/M18a applied to framework/ha_bridge/confine_bridge/__init__.py: the bridge's gate admits every authenticated user
+core/M18b applied to framework/ha_bridge/confine_bridge/__init__.py: the bridge's gate admits every user once some mediator is designated
+core/M18c applied to framework/ha_bridge/confine_bridge/__init__.py: any user may designate the mediator, not only an admin
+core/M19 applied to framework/confine/manifest.py: a declared config_entries clause grants whatever its value
+core/M20 applied to framework/confine/manifest.py: an events clause matches every event
+core/M21 applied to framework/confine/manifest.py: policy_for permits an identity with no manifest bound
+core/M22 applied to framework/confine/mediator.py: an act that raises is reported as permitted
+core/M23 applied to framework/confine/mediator.py: an act that fails does not count toward the cut-off
+core/M24 applied to framework/confine/mediator.py: a granted datagram decision's relay socket is not watched
+core/M25 applied to framework/confine/egress.py: is_lan does not unwrap IPv4-mapped IPv6 (predicted equivalent)
+core/M26 applied to framework/confine/egress.py: open_local ignores a refused decision
+core/M27 applied to framework/confine/channel.py: a declared frame length over MAX_FRAME is believed
+core/M28 applied to framework/confine/channel.py: more than MAX_FDS descriptors in one frame are accepted
+core/M29 applied to framework/confine/channel.py: a frame that is not a JSON object is accepted
+core/M30 applied to framework/confine/channel.py: the sending side frames a message over MAX_FRAME
+core/M31 applied to framework/confine/supervise.py: a cut-off does not stop the sandbox
+core/M32 applied to framework/confine/supervise.py: a reinstatement does not ask for a start
+core/M33 applied to framework/confine/supervise.py: after (A) returns, the supervisor forgets the integration was running
+core/M34 applied to framework/confine/supervise.py: a dead supervisor's sandboxes are not cleared
+core/M35 applied to framework/confine/supervise.py: a sandbox that exits by itself is restarted
+core/M36 applied to framework/confine/channel.py: a truncated length prefix is not caught
+core/M37 applied to framework/confine/channel.py: a frame shorter than its declared length is accepted
+core/M38 applied to framework/confine/egress.py: `is_public` accepts the shared address space, 100.64.0.0/10
+core/M39 applied to framework/confine/manifest.py: a manifest no one approved is registered
+core/M40 applied to framework/confine/manifest.py: an approval admits a grant other than the one approved
+core/M41 applied to framework/confine/supervise.py: a refused start is not told to the house
+core/M42 applied to framework/confine/supervise.py: a start does not remove the not-started issue
+core/M43 applied to framework/confine/describe.py: Allow approves a grant other than the one the screen showed
+core/M44 applied to framework/confine/describe.py: Allow approves code other than the code the screen was shown for
+core/M45 applied to framework/confine/supervise.py: the whole configuration directory is kept, so planted code loads
+core/M46 applied to framework/confine/supervise.py: the kept folder is not held to its limit
+core/M47 applied to framework/confine/sandbox_runtime.py: a stored entry is not set up; the setup dialog runs again
+core/M48 applied to framework/confine/supervise.py: a start's throwaway folder is not deleted
+core/M49 applied to framework/confine/supervise.py: an unreadable directory stops the deletion
+core/M50 applied to framework/confine/describe.py: describe's banner ignores the grant digest, as before F60
+core/M51 applied to framework/confine/manifest.py: a wildcard entity clause matches names that are not entity names
+core/M52 applied to framework/confine/real_platform.py: pump reads (A)'s socket without checking it is still readable
+core/M89 applied to framework/confine/supervise.py: a cut-off stops every integration, not only the one cut off
+core/M90 applied to framework/confine/supervise.py: after (A) returns, only the first integration is started again
+core/M91 applied to framework/confine/manifest.py: an entity name longer than Home Assistant's 255 characters is accepted
+core/M92 applied to framework/confine/platform.py: a wildcard subscribe to an entity the house does not have is accepted
+core/M93 applied to framework/confine/audit.py: a record keeps a string from the sandbox of any length
+kinds/M51 applied to framework/confine/mediator.py: a command's data may carry keys the shape does not list
+kinds/M51b applied to framework/confine/mediator.py: a command's data may carry keys the shape does not list, skipped
+kinds/M52 applied to framework/confine/mediator.py: every key of a shape is optional
+kinds/M53 applied to framework/confine/mediator.py: a colour may have any number of values
+kinds/M54 applied to framework/confine/mediator.py: a light's flash may be any string
+kinds/M55 applied to framework/confine/mediator.py: a light's white may not be empty (decision B1-3 undone)
+kinds/M56 applied to framework/confine/mediator.py: an alarm or lock code may be 1024 characters
+kinds/M57 applied to framework/confine/mediator.py: vacuum parameters, media extras and remote commands sixteen times larger
+kinds/M58 applied to framework/confine/mediator.py: a notification's text is written to the log
+kinds/M59 applied to framework/confine/mediator.py: a time of day is not parsed
+kinds/M60 applied to framework/confine/mediator.py: a light's toggle is forwarded, though (A) works it out
+kinds/M61 applied to framework/confine/mediator.py: an update's skip is forwarded, though (A) keeps it
+kinds/M62 applied to framework/confine/mediator.py: a media player's join is forwarded
+kinds/M63 applied to framework/ha_bridge/confine_bridge/event.py: an event republished by the sandbox fires again
+kinds/M64 applied to framework/ha_bridge/confine_bridge/event.py: an event type the entity does not list raises in (A)
+kinds/M65 applied to framework/ha_bridge/confine_bridge/media_player.py: a media player shows the sandbox's own picture link
+kinds/M66 applied to framework/ha_bridge/confine_bridge/media_player.py: a media player offers browsing, searching and grouping
+kinds/M67 applied to framework/ha_bridge/confine_bridge/media_player.py: an id (A) cannot resolve makes play_media fail
+kinds/M68 applied to framework/ha_bridge/confine_bridge/media_player.py: (A)'s own media is never resolved in (A)
+kinds/M69 applied to framework/ha_bridge/confine_bridge/media_player.py: volume_up is worked out in (A) instead of forwarded
+kinds/M70 applied to framework/ha_bridge/confine_bridge/update.py: an update offers release notes
+kinds/M71 applied to framework/ha_bridge/confine_bridge/siren.py: a siren's tone goes on by key, not by name
+kinds/M72 applied to framework/ha_bridge/confine_bridge/water_heater.py: a water heater forwards the whole service data
+kinds/M73 applied to framework/ha_bridge/confine_bridge/water_heater.py: away mode on is sent as off
+kinds/M74 applied to framework/ha_bridge/confine_bridge/valve.py: a valve never reports its position
+kinds/M75 applied to framework/ha_bridge/confine_bridge/fan.py: a fan's speed count is ignored
+kinds/M76 applied to framework/ha_bridge/confine_bridge/fan.py: a fan's on/off follows Home Assistant's rule, not what was published
+kinds/M77 applied to framework/ha_bridge/confine_bridge/lock.py: a lock's code format is not checked to compile
+kinds/M78 applied to framework/ha_bridge/confine_bridge/device_tracker.py: a GPS tracker shows the sandbox's state, not (A)'s zones
+kinds/M79 applied to framework/ha_bridge/confine_bridge/device_tracker.py: every tracker is built as a GPS tracker, scanners included
+kinds/M80 applied to framework/ha_bridge/confine_bridge/entity.py: the sandbox's picture link is passed on for every kind
+kinds/M81 applied to framework/confine/mediator.py: a picture's bytes need not begin as its type does
+kinds/M82 applied to framework/confine/mediator.py: a picture may be 1 MiB, not 512 KiB
+kinds/M83 applied to framework/confine/mediator.py: image/svg+xml is a listed picture type
+kinds/M84 applied to framework/ha_bridge/confine_bridge/camera.py: a camera keeps the stream feature
+kinds/M85 applied to framework/ha_bridge/confine_bridge/camera.py: a camera asks for every picture
+kinds/M86 applied to framework/ha_bridge/confine_bridge/image.py: an image asks again after 2 s even if its published time is the same
+kinds/M87 applied to framework/confine/mediator.py: an answer is recorded in full, pictures included
+kinds/M88 applied to framework/ha_bridge/confine_bridge/camera.py: a camera passes on the sandbox's access token

@@ -251,6 +251,7 @@ prediction, committed before the run, and each `results/` folder holds the Pi's 
 | `subscription_growth`, `subscription_bounds` | A wildcard subscriber growing its subscription, and the bound on it |
 | `record_bounds` | How much of a request a decision record keeps |
 | `capacity_supervised` | Memory with 6 and 17 integrations under the one supervisor |
+| `final_overnight` | The mutants and the fuzzing, repeated on the final code |
 | `latency_supervised` | Decisions a second, the audit write included, as the supervisor serves the mediator |
 
 To run several integrations under the one supervisor, name each with `--component` (and, if their

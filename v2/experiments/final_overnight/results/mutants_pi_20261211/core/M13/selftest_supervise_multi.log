@@ -1,0 +1,10 @@
+
+1 — one supervisor starts both, on one mediator
+
+  FAIL  demo_flood's sandbox started  — pid None
+
+  stopped at: demo_flood's sandbox started
+
+  logs: /tmp/mutfinal-core-M13/selftest-supervise-multi-truftq6s
+
+0/1 checks passed

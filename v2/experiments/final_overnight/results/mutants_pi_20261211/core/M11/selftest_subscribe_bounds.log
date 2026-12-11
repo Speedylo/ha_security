@@ -1,0 +1,23 @@
+
+A — a name longer than Home Assistant's 255 characters is denied
+
+  ok    entity.read of a 264-character name is DENIED  — deny · /permissions/entities/read · an entity id of 264 characters is longer than Home Assistant's 255
+  ok    entity.subscribe of a 264-character name is DENIED  — deny · /permissions/entities/subscribe · an entity id of 264 characters is longer than Home Assistant's 255
+  ok    entity.write of a 264-character name is DENIED  — deny · /permissions/entities/write · an entity id of 264 characters is longer than Home Assistant's 255
+  ok    (control) a 255-character name is permitted  — permit · declared
+
+B — a wildcard subscription covers only entities that exist
+
+  ok    (control) subscribe binary_sensor.door (exists) is permitted and held  — {'id': None, 'ok': True, 'reason': 'declared', 'clause': '/permissions/entities/subscribe/
+  ok    subscribe binary_sensor.ghost (absent) is refused, recorded as refused, and not held  — False · binary_sensor.ghost matches a wildcard grant, but no such entity exist
+  ok    (control) subscribe sensor.not_yet (absent, exact grant) is permitted  — {'id': None, 'ok': True, 'reason': 'declared', 'clause': '/permissions/entities/subscribe/
+  ok    (control) read binary_sensor.ghost (wildcard, absent) is permitted, with no state  — {'id': None, 'ok': True, 'reason': 'declared', 'clause': '/permissions/entities/read/0', '
+  ok    (control) once binary_sensor.ghost exists, its subscribe is permitted  — {'id': None, 'ok': True, 'reason': 'declared', 'clause': '/permissions/entities/subscribe/
+
+B6 — invented names under a wildcard: cut off at the flood limit (100)
+
+  FAIL  the integration inventing names is cut off  — sent 200, never stopped
+  ok    and its neighbour was answered throughout  — 445 answered, 0 not
+  ok    the durable log's chain verifies
+
+11/12 checks passed

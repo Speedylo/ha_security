@@ -1,0 +1,16 @@
+replayed 301 inputs, 0 failed a check
+audit.py     target_of                    branches  11/14   78.6%   lines 15/19
+             not reached: 241->242, 243->249, 251->261
+channel.py   (whole file)                 branches  24/36   66.7%   lines 88/116
+             not reached: 78->79, 98->99, 98->102, 105->-82, 105->106, 145->146, 146->147, 146->148, 157->158, 167->170, 183->184, 234->235
+manifest.py  Manifest._matches            branches   7/8    87.5%   lines 10/11
+             not reached: 484->489
+manifest.py  Manifest._target_of          branches   0/0   100.0%   lines 1/1
+manifest.py  Manifest.decide              branches  17/20   85.0%   lines 23/27
+             not reached: 430->431, 450->451, 454->455
+mediator.py  Mediator._handle_ready       branches  14/20   70.0%   lines 34/45
+             not reached: 1120->1121, 1146->1147, 1157->1158, 1163->1164, 1171->1172, 1171->1173
+mediator.py  Mediator._record             branches   1/2    50.0%   lines 2/3
+             not reached: 1106->1107
+platform.py  ActingPolicy.__call__        branches  20/28   71.4%   lines 44/57
+             not reached: 170->171, 239->240, 252->253, 254->255, 254->258, 268->270, 271->272, 271->274

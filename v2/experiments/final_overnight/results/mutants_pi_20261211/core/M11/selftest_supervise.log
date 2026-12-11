@@ -1,0 +1,17 @@
+
+1 — it starts
+
+  ok    run 1's sandbox started  — pid 49198
+  ok    in its own cgroup  — /sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/sup-demo_flood-49185-1
+  ok    its switch is in (A)
+  ok    and the integration inside has published it
+
+2 — the mediator cuts it off, and the sandbox is killed (M31)
+
+  FAIL  the supervisor is told
+
+  stopped at: the supervisor is told
+
+  logs: /tmp/mutfinal-core-M11/selftest-supervise-ev341ma2
+
+4/5 checks passed

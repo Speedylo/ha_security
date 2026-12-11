@@ -1,0 +1,14 @@
+
+K1, K2, K4 — the request first, then (A)'s change
+
+  FAIL  request first: the read is answered and the mediator does not wait on (A)  — served 3.00 s, error=PlatformLost: the connection to (A) failed: timed out, answers=[{'id': None, 'ok': True, 'reason': 'declared', 'clause': '/permissions/entities/read/0', 'state': '22.0', 'attributes': {}}]
+  FAIL  request first: (A)'s change reaches the subscribed sandbox  — pushes=[]
+  FAIL  request first: the mediator still serves another sandbox afterwards  — the mediator had stopped
+
+K3 — (A)'s change first, then the request
+
+  ok    change first: the read is answered and the mediator does not wait on (A)  — served 0.05 s, error=None, answers=[{'id': None, 'ok': True, 'reason': 'declared', 'clause': '/permissions/entities/read/0', 'state': '22.0', 'attributes': {}}]
+  ok    change first: (A)'s change reaches the subscribed sandbox  — pushes=[('sensor.pump_test', '22.0')]
+  ok    change first: the mediator still serves another sandbox afterwards  — {'id': None, 'ok': True, 'reason': 'declared', 'clause': '/permissions/entities/read/0', 'state': '22.0', 'attributes': {}}
+
+3/6 checks passed

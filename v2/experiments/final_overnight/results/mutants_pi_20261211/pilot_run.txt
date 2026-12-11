@@ -1,0 +1,6 @@
+start 2026-12-10T20:00:21+01:00 commit 940f79b96d81664528ad1a197aaa217281726bc2 dirty=0 host raspberrypi df 620876
+house_a_up exit=0
+core/M11 failed=6 of 40 2026-12-10T20:11:08+01:00 first: selftest_adversary_baseline.log selftest_adversary.log 
+kinds/M53 failed=1 of 4 2026-12-10T20:13:12+01:00 first: bridge_types.log commands.log 
+end 2026-12-10T20:13:18+01:00
+ALLDONE

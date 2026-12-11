@@ -1,0 +1,1 @@
+{ "op": "entity.subscribe", "entity":"sensor.a"}

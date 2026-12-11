@@ -105,6 +105,23 @@ As stated in `PREDICTION.md`: the standard library's JSON parser is not visible 
 descriptors are not fuzzed; acts run against the stand-in platform, not Home Assistant; one manifest.
 One run, one machine, one seed (3454643617).
 
+## Run 2: repeated on the final code (P7), 10–11 December 2026
+
+P7 of `experiments/entity_name_check/PREDICTION.md`: the same harness, 60 starting inputs, budget and
+seed, from an empty corpus, on `915b4c2`, after the entity-name fix and the request bounds. As on
+9 December, no dictionary was loaded. Output in `results/p7_20261210/`.
+
+101,015,222 inputs in 28,801 s (3,507 per second on average). `findings/` is empty and no check
+flagged anything: P1, P2, P4 and P5 **held**, and K3 flagged nothing, so **P7 held**. The
+`binary_sensor` case of run 1, 14,660 flags, did not recur. Run 2 made about half as many inputs as
+run 1 in the same time; the cause was not investigated. The fuzzer's corpus ended at 139 inputs
+(43 KB), with 241 files written; memory rose from 54 MB to 139 MB.
+
+Branch coverage, reported and not judged (301 inputs replayed, none failing a check): as in run 1,
+except `Manifest.decide`, which gained branches and is at 17/20 (85.0%). Its branches not reached are
+the two of run 1 (no manifest bound; a `config_entries` grant) and the denial of a name over 255
+characters, which `framework/confine/selftest_subscribe_bounds.py` tests. The framing stays at 66.7%.
+
 ## Files
 
 `PREDICTION.md`, `fuzz_harness.py`, `fuzz.dict` (written for the run, not loaded by it), `starting_inputs/`, `plant_check.py` (the
