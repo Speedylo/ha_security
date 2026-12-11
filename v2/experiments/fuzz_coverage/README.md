@@ -114,13 +114,31 @@ seed, from an empty corpus, on `915b4c2`, after the entity-name fix and the requ
 101,015,222 inputs in 28,801 s (3,507 per second on average). `findings/` is empty and no check
 flagged anything: P1, P2, P4 and P5 **held**, and K3 flagged nothing, so **P7 held**. The
 `binary_sensor` case of run 1, 14,660 flags, did not recur. Run 2 made about half as many inputs as
-run 1 in the same time; the cause was not investigated. The fuzzer's corpus ended at 139 inputs
+run 1 in the same time (see "Why run 2 made fewer inputs" below). The fuzzer's corpus ended at 139 inputs
 (43 KB), with 241 files written; memory rose from 54 MB to 139 MB.
 
 Branch coverage, reported and not judged (301 inputs replayed, none failing a check): as in run 1,
 except `Manifest.decide`, which gained branches and is at 17/20 (85.0%). Its branches not reached are
 the two of run 1 (no manifest bound; a `config_entries` grant) and the denial of a name over 255
 characters, which `framework/confine/selftest_subscribe_bounds.py` tests. The framing stays at 66.7%.
+
+### Why run 2 made fewer inputs
+
+Most likely because the fuzzer drifted further into long inputs, not because the code changed. Checked
+on 11 December 2026 on the same laptop, awake: the code of each run was fuzzed for 20 minutes from the
+starting inputs with the same seed, and one input in 500 was timed. Both slowed within about two minutes.
+
+| 20 minutes | Run 2's code | Run 1's code |
+|---|---|---|
+| Inputs per second, first 2 minutes | 8,094 | 7,356 |
+| Inputs per second, last 2 minutes | 3,379 | 3,009 |
+| Inputs over 1,000 bytes, last 2 minutes | 60% | 60% |
+| Time spent on them | 84% | 89% |
+
+From the same saved inputs, in 100-second runs, run 2's code was 6–13% slower, too little to explain
+the halving. The same seed does not give the same path, so the number of inputs is not a measure of how
+thorough a run was. Two limits: neither 8-hour run logged its input sizes, so that run 1 drifted less is
+inferred; and run 2's later fall to about 2,900 a second was not reproduced.
 
 ## Files
 
